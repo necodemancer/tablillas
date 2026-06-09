@@ -1,0 +1,378 @@
+.sievert, .sievert * {
+  --dbckg0:#fafafa;
+  --dbckg1:#fff;
+  --border1:1px solid var(--border1-c);
+  --border1-2: 2px solid var(--border1-c);
+  --border1-c:#000;
+  --accent1:#fd9b8c;
+  --accent2:#aae2ca;
+  --accent3:#f5a5c0;
+  --shadow:#fff;
+  --text:#000;
+}
+
+.sievert .svtabs span:before, .sievert .svtabs span:after {
+  content:attr(data-text);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:absolute;
+  width:100%;
+  height:100%;
+  color:var(--accent3);
+  font:12px 'Source Code Pro';
+  font-weight:700;
+  text-transform:uppercase;
+  z-index:-2;
+  text-shadow:1px 1px var(--shadow);
+}
+
+.sievert .svtabs span:after {
+  background:var(--accent3);
+  color:transparent;
+  z-index:-1;
+  left:-100%;
+  text-shadow:0px 0px var(--border1-c);
+  transition:left 0.3s ease 0s, color .3s ease .15s;
+}
+
+.sievert .svtabs span:hover:after, .sievert input[id="svcont1"]:checked ~ .svtabs label[for="svcont1"] span:after, .sievert input[id="svcont2"]:checked ~ .svtabs label[for="svcont2"] span:after, .sievert input[id="svcont3"]:checked ~ .svtabs label[for="svcont3"] span:after {
+  left:0;
+  color:var(--shadow);
+  text-shadow:1px 1px var(--border1-c);
+}
+
+.sievert .svtabs label[for="svcont2"] span:after {
+  background:var(--accent2);
+}
+
+.sievert .svtabs label[for="svcont3"] span:after {
+  background:var(--accent1);
+}
+
+.sievert .svtabs label[for="svcont2"] span:before {
+  color:var(--accent2);
+}
+
+.sievert .svtabs label[for="svcont3"] span:before {
+  color:var(--accent1);
+}
+
+.sievert {
+  border:var(--border1);
+  width:500px;
+  padding:20px;
+  margin:10px auto;
+  background:var(--dbckg0);
+  font-family:'Source Sans Pro';
+  color:var(--text);
+}
+
+.sievert br, .sievert input {
+  display:none;
+}
+
+.sievert .svtop, .sievert .svdeco, .sievert .svlinks, .sievert .svinfo, .sievert .svinfo b, .sievert .svimage, .sievert .svtabs, .sievert .svtabs span {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.sievert .svtop {
+  margin:-20px -20px 20px;
+  border-bottom:var(--border1-2);
+  position:relative;
+  background:var(--accent3);
+  gap:10px;
+  padding:0 0 0 60px;
+  height:55px;
+  justify-content:space-between;
+}
+
+.sievert .svtop:before {
+  content:'\f005';
+  font:30px 'Font Awesome 5 Free';
+  font-weight:700;
+  -webkit-text-stroke:2px var(--border1-c);
+  color:transparent!important;
+  position:absolute;
+  left:10px;
+}
+
+.sievert .svdeco {
+  background:var(--dbckg0);
+  position:absolute;
+  right:0;
+  top:0;
+  border:var(--border1-2);
+  border-top:0;
+  border-right:0;
+  padding:7px 10px;
+  font-size:12px;
+  gap:5px;
+}
+
+.sievert .svdeco em, .sievert .svlinks em {
+  cursor:pointer;
+  text-shadow:0px 0px transparent;
+  transition:ease .5s;
+}
+
+.sievert .svdeco em:hover, .sievert .svlinks em:hover {
+  text-shadow:2px 2px var(--shadow);
+}
+
+.sievert .svlinks {
+  align-self:flex-end;
+  height:27px;
+  width:64px;
+  justify-content:flex-end;
+  font-size:15px;
+  flex-shrink:0;
+  gap:10px;
+  padding-right:5px;
+  box-sizing:border-box;
+}
+
+.sievert .svlinks .svdatos {
+  position:relative;
+  height:100%;
+  line-height:26px;
+}
+
+.sievert .svdatos ul {
+  position:absolute;
+  right:-5px;
+  top:14px;
+  display:block;
+  z-index:4;
+  max-width:250px;
+  min-height:30px;
+  padding:5px;
+  text-align:right;
+  list-style-type:none;
+}
+
+.sievert .svdatos ul li {
+  width:fit-content;
+  display:block;
+  background:var(--border1-c);
+  font:10px 'Source Code Pro';
+  padding:4px 6px;
+  box-shadow:0px 0px transparent;
+  display:none;
+  color:var(--shadow);
+}
+
+.sievert .svdatos ul li:hover {
+  box-shadow:2px 2px var(--accent3);
+}
+
+.sievert .svdatos ul li:not(:last-of-type) {
+  margin-bottom:5px;
+}
+
+.sievert .svdatos:hover ul li, .sievert .svdatos ul:hover li {
+  display:block;
+}
+
+.sievert .svdatos ul b {
+  text-transform:uppercase;
+  margin-right:3px;
+}
+
+.sievert .svdatos ul i {
+  font-style:normal;
+}
+
+.sievert .svinfo {
+  min-width:0;
+  align-self:stretch;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:flex-end;
+  flex-grow:1;
+  margin-right:11px;
+}
+
+.sievert .svinfo span {
+  word-break:keep-all;
+  white-space:pre;
+  text-overflow:ellipsis;
+  overflow:hidden;
+  display:block;
+  width:100%;
+  background:var(--dbckg1);
+  border:var(--border1);
+  font-size:9px;
+  line-height:10px;
+  font-family:'Source Code Pro';
+  padding:5px 10px;
+  margin-bottom:-1px;
+  align-self:stretch;
+}
+
+.sievert .svinfo b {
+  flex-grow:1;
+  font-size:14px;
+  padding-top:5px;
+  gap:5px;
+}
+
+.sievert .svinfo span:before {
+  content:attr(data-link);
+}
+
+.sievert .svimage {
+  position:relative;
+  isolation:isolate;
+  margin-bottom:20px;
+}
+
+.sievert .svimage:before, .sievert .svimage:after {
+  content:'';
+  background:var(--accent1);
+  width:500px;
+  height:250px;
+  position:absolute;
+  z-index:-1;
+}
+
+.sievert .svimage:before {
+  top:-10px;
+  left:-10px;
+  background:var(--accent2);
+}
+
+.sievert .svimage:after {
+  bottom:-10px;
+  right:-10px;
+}
+
+.sievert .svimage img {
+  border:var(--border1-2);
+  width:500px;
+  height:250px;
+  margin:-2px;
+}
+
+.sievert .svimage fieldset {
+  position:absolute;
+  border-color:var(--shadow);
+}
+
+.sievert .svimage fieldset legend, .sievert .svimage fieldset i {
+  display:block;
+  will-change: transform;
+  -webkit-font-smoothing: antialiased;
+  color:var(--shadow)!important;
+  text-shadow:2px 2px var(--border1-c);
+}
+
+.sievert .svimage fieldset legend {
+  font:11px 'Source Code Pro';
+  text-align:center;
+  margin:0 auto;
+  text-transform:uppercase;
+  text-shadow:1px 1px var(--border1-c);
+}
+
+.sievert .svimage i {
+  font-size:20px;
+  text-transform:uppercase;
+  font-style:normal;
+  font-weight:900;
+  padding:0 30px;
+}
+
+.sievert .svtabs {
+  height:40px;
+  gap:10px;
+}
+
+.sievert .svtabs span {
+  background:var(--dbckg1);
+  outline:var(--border1-2);
+  outline-offset:-2px;
+  position:relative;
+  width:100%;
+  height:100%;
+  overflow:hidden;
+  isolation:isolate;
+}
+
+.sievert .svtabs label {
+  width:100%;
+  cursor:pointer;
+  height:100%;
+}
+
+.sievert .svboxes {
+  margin:20px -20px -20px -20px;
+  border-top:var(--border1);
+  padding:20px 15px 20px 20px;
+}
+
+.sievert .svcont {
+  display:none;
+  padding-right:5px;
+  overflow:auto;
+  max-height:400px;
+  text-align:justify;
+  font-size:13px;
+  line-height:16px;
+}
+
+.sievert .svcont br {
+  display:inline;
+}
+
+.sievert input[id="svcont1"]:checked ~ .svboxes .svcont1, .sievert input[id="svcont2"]:checked ~ .svboxes .svcont2, .sievert input[id="svcont3"]:checked ~ .svboxes .svcont3 {
+  display:block;
+}
+
+.sievert .svcont::-webkit-scrollbar {
+  width:3px;
+  background:var(--border1-c);
+}
+
+.sievert .svcont::-webkit-scrollbar-thumb {
+  background:var(--accent2);
+}
+
+.sievert *::selection {
+  background:var(--accent3);
+  text-shadow:0 0 transparent;
+  color:var(--text)!important;
+}
+
+.sievert .svcont b, .sievert .svcont strong {
+  color:var(--accent1)!important;
+}
+
+.sievert .svcont i, .sievert .svcont em {
+  color:var(--accent2)!important;
+}
+
+.sievert .svcont a {
+  color:var(--accent3)!important;
+}
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color:#aaa;
+}
+
+.sugary + br + .ncredit {
+  margin-top: -15px;
+}
+
+.ncredit:before {
+  content: "©";
+}

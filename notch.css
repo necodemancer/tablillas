@@ -1,0 +1,133 @@
+.notch {
+  background-image:var(--img);
+  background-position:center;
+  background-size:cover;
+  width:480px;
+  height:480px;
+  border:var(--border2);
+  outline:var(--border1);
+  outline-offset:-21px;
+  margin:20px auto;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.notch br { display:none; }
+.notch .ntexto br { display:block; }
+.ntdeco {
+  width:478px;
+  height:478px;
+  position:absolute;
+  top:0;
+  left:0;
+  overflow:hidden;
+}
+.ntdeco:before, .ntdeco:after {
+  content:"";
+  border-top:var(--border3);
+  display:block;
+  position:absolute;
+  width:160px;
+  transform:rotate(45deg);
+  transition:ease 1s;
+}
+
+.ntdeco:before {
+  left:-24px;
+  top:56px;
+}
+.ntdeco:after {
+  right:-24px;
+  bottom:56px;
+}
+
+.notch:hover .ntdeco:before, .notch:hover .ntdeco:after { 
+  transform:rotate(-45deg);
+}
+
+.notch:hover .ntdeco:before {
+  top:464px;
+  left:-65px;
+}
+
+.notch:hover .ntdeco:after {
+  bottom:464px;
+  right:-67px;
+}
+
+.ntitle {
+  border-radius:100%;
+  width:250px;
+  height:250px;
+  border:var(--border3);
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  transition:ease 1s;
+  transform:scale(1) rotate(0deg);
+  transition-delay:0s;
+}
+
+.ntitle h {
+  font:90px 'Astronout';
+  line-height:40px;
+  text-transform:lowercase;
+  color:var(--title1);
+}
+
+.ntitle m {
+  font:9px 'Calibri';
+  text-transform:uppercase;
+  font-weight:700;
+  letter-spacing:1px;
+  color:var(--title2);
+}
+
+.notch:hover .ntitle {
+  transform:scale(0) rotate(360deg);
+}
+
+.ntexto {
+  position:absolute;
+  color:var(--text);
+  background:var(--bckg1);
+  backdrop-filter:var(--backdrop);
+  outline:var(--border1);
+  outline-offset:-1px;
+  width:300px;
+  height:300px;
+  box-sizing:border-box;
+  border:11px solid rgba(0,0,0,0.01);
+  padding-right:5px;
+  border-right-width:6px;
+  transition:ease 1s;
+  transform:scale(0);
+  overflow:auto;
+  text-align:justify;
+  font:12px 'Cambria';
+  line-height:14px;
+}
+
+.notch:hover .ntexto {
+  transform:scale(1);
+  transition-delay:0.8s;
+}
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color:#aaa;
+}
+.notch + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

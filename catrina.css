@@ -1,0 +1,237 @@
+.catrina {
+  background:var(--bckg1);
+  width:500px;
+  border:var(--border1);
+  margin:0 auto;
+}
+
+.catrina br { display:none; }
+.catrina h br, .catrina .ctexto1 br { display:block; }
+
+.cthead {
+  background:var(--accent2);
+  border-bottom:var(--border3);
+  height:90px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+}
+
+.cthead em {
+  font-size:140px;
+  transform:rotate(-20deg);
+  flex-shrink:0;
+  margin:-10px 0 0 -20px;
+  color:var(--title);
+  text-shadow:var(--shadow-d);
+}
+
+.cthead h {
+  background:var(--accent1);
+  flex-grow:1;
+  font:66px 'Poppins';
+  font-weight:900;
+  font-style:italic;
+  text-transform:uppercase;
+  color:var(--title);
+  overflow:hidden;
+  text-align:justify;
+  line-height:45px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  align-self:stretch;
+  text-align:justify;
+  text-align-last:justify;
+  letter-spacing:-5px;
+  clip-path: polygon(5% 0%, 100% 0, 100% 100%, 0% 100%);
+  text-shadow:var(--shadow-a);
+}
+
+.ctexp {
+  display:flex;
+  justify-content:center;
+  align-items:center;  
+}
+
+.ctexp .ctexto {
+  width:60%;
+  box-sizing:border-box;
+  background:var(--bckg2);
+  border-right:var(--border3);
+  border-bottom:var(--border3);
+  align-self:stretch;
+  max-height:250px;
+}
+
+.ctexto1, .ctpj .ctexto {
+  margin:20px 15px 20px 20px;
+  padding-right:5px;
+  text-align:justify;
+  font:12px 'Roboto';
+  color:var(--text);
+  line-height:16px;
+}
+
+.ctexp .ctleyenda {
+  width:40%;
+  box-sizing:border-box;
+  background:var(--bckg3);
+  border-bottom:var(--border3);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  align-self:stretch;
+  flex-direction:column;
+  padding:10px;
+  max-height:250px;
+}
+
+.ctexp .ctleyenda span {
+  flex-grow:1;
+  align-self:stretch;
+  border-radius:5px;
+  overflow:hidden;
+  background:var(--bckg1);
+  border:1px solid var(--ctacento);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin-bottom:10px;
+  padding:5px;
+}
+
+.ctexp .ctleyenda span:last-of-type {
+  margin-bottom:0;
+}
+
+.ctexp .ctleyenda span em {
+  border-radius:100%;
+  background:var(--ctacento);
+  width:6px;
+  height:6px;
+  margin:5px;
+  flex-shrink:0;
+}
+
+.ctexp .ctleyenda span strong {
+  color:var(--ctacento);
+  font:10px 'Roboto';
+  text-transform:uppercase;
+  flex-grow:1;
+  font-weight:700;
+}
+
+.ctbody {
+  padding:20px 20px 0;
+}
+
+.ctpj {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin-bottom:20px;
+  box-sizing:border-box;
+  border:var(--border3);
+}
+
+.ctimagen {
+  width:150px;
+  height:200px;
+  clip-path: polygon(0 0, 95% 0, 100% 100%, 0% 100%);
+  flex-shrink:0;
+  background-blend-mode:screen;
+  background-color:var(--ctacento);
+}
+
+.ctpj:nth-of-type(even) {
+  flex-direction:row-reverse;
+}
+
+.ctpj:nth-of-type(even) .ctimagen {
+  clip-path: polygon(5% 0, 100% 0, 100% 100%, 0% 100%);
+  margin-right:-1px;
+}
+
+.ctpjbody {
+  width:calc(100% - 35px);
+  overflow:hidden;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  height:200px;
+  margin-left:-15px;
+}
+
+.ctpj:nth-of-type(even) .ctpjbody {
+  margin-right:-15px;
+  margin-left:0;
+}
+
+.ctpj .ctitle {
+  background:var(--ctacento);
+  color:var(--title);
+  font:35px 'Poppins';
+  font-weight:900;
+  font-style:italic;
+  text-transform:uppercase;
+  align-self:stretch;
+  height:25px;
+  line-height:25px;
+  overflow:hidden;
+  white-space:nowrap;
+  box-sizing:border-box;
+  letter-spacing:-3px;
+  flex-shrink:0;
+  text-shadow:var(--shadow-d);
+}
+
+.ctpj .ctexto {
+  margin:0;
+  border:25px solid var(--bckg3);
+  align-self:stretch;
+  flex-grow:1;
+  background:var(--bckg3);
+  padding-right:5px;
+  border-left-width:30px;
+  overflow:auto;
+}
+
+.ctpj:nth-of-type(even) .ctexto {
+  border-left-width:20px;
+  border-right-width:30px;
+}
+
+.ctexto1::-webkit-scrollbar, .ctpj .ctexto::-webkit-scrollbar {
+  width:1px;
+}
+
+.ctexto1::-webkit-scrollbar-track, .ctpj .ctexto::-webkit-scrollbar-track {
+  background:transparent;
+}
+
+.ctexto1::-webkit-scrollbar-thumb {
+  background:var(--accent1);
+}
+
+.ctpj .ctexto::-webkit-scrollbar-thumb {
+  background:var(--ctacento);
+}
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color: #aaa;
+}
+.catrina + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

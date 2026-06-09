@@ -1,0 +1,121 @@
+.mysterious {
+  width:400px;
+  border-radius:var(--bradius);
+  border: 1px solid var(--border);
+  background:var(--bckg);
+  box-sizing:border-box;
+  padding:20px;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  flex-wrap:wrap;
+  margin:20px auto;
+  color:var(--txt);
+}
+.mysterious input{
+  display:none;
+}
+.mysterious .mimg{
+  background-image:var(--img);
+  height:200px;
+  background-size:cover;
+  border-radius: var(--bradius) var(--bradius) 0 0;
+  width:356px;
+  border:1px solid var(--border);
+}
+.mysterious .mheader{
+  background:var(--header);
+  height:40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:0 20px;
+  font:12px raleway;
+  font-weight:700;
+  border-radius: 0 0 var(--bradius) var(--bradius);
+  border:1px solid var(--border);
+  border-top:0;
+  width:316px;
+  transition:ease 1s;
+}
+.mysterious .mheader m{
+  color:var(--accent-2);
+}
+.mysterious label{
+  background:var(--accent);
+  color:var(--button);
+  border-radius:100%;
+  height:40px;
+  width:40px;
+  display:flex;
+  justify-content:center;
+  text-align:center;
+  flex-direction:column;
+  position:absolute;
+  align-self:center;
+  top:200px;
+  border:5px solid var(--header);
+  cursor:pointer;
+}
+.mysterious .mtext{
+  background:var(--accent);
+  width:358px;
+  box-sizing:border-box;
+  height:0;
+  transition:ease 1s;
+  border-radius: 0 0 var(--bradius) var(--bradius);
+  border:0px solid var(--accent-2);
+  padding:0px;
+  overflow:hidden;
+}
+.mysterious p{
+  margin:0px;
+  border:10px solid var(--bckg);
+  background:var(--bckg);
+  height:239px;
+  border-radius:var(--bradius);
+  text-align:justify;
+  font:11px 'Tahoma';
+  line-height:14px;
+  overflow:auto;
+  padding-right:5px;
+}
+.mysterious p strong, .mysterious p b{
+  color:var(--accent);
+}
+.mysterious p i, .mysterious p em{
+  color:var(--accent-2);
+}
+.mysterious input:checked ~ .mtext{
+  height:300px;
+  border-width:1px;
+  border-top:0;
+  padding:20px;
+}
+.mysterious input:checked ~ .mheader{
+  border-radius:0;
+}
+.mysterious br{
+  display:none;
+}
+.mysterious p br{
+  display:block;
+}
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color: #aaa;
+}
+.mysterious + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

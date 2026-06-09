@@ -1,0 +1,99 @@
+.heydemons {
+  background:var(--bckg);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  border:var(--border);
+  width:var(--width);
+  margin:20px auto;
+  font:13px 'Helvetica', 'Source Sans Pro', 'Arial', sans-serif;
+  font-weight:700;
+  position:relative;
+  left:50px;
+  color:var(--txt);
+}
+.heydemons:before {
+  content:"";
+  position:absolute;
+  width:80px;
+  height:80px;
+  left:-100px;
+  background-image:var(--icon);
+  border-radius:var(--iconradius);
+  background-position:center;
+  background-size:cover;
+}
+.hdheader, .hdbottom {
+  height:40px;
+  display:flex;
+  justify-content:flex-start;
+  align-items:center;
+  position:relative;
+  box-sizing:border-box;
+  padding-left:15px;
+}
+.hdbottom {
+  justify-content:space-between;
+  padding:0 15px;
+}
+.hdbottom em {
+  margin-left:5px;
+  display:inline-block;
+  vertical-align:top;
+  font-size:15px;
+}
+.hdheader > *, .hdbottom > * {cursor:pointer;}
+.hdheader n {
+  margin-left:10px;
+  color:var(--link);
+}
+.hdgif {
+  background-color:#000;
+  background-image:var(--image);
+  height:var(--height);
+  display:flex;
+  justify-content:center;
+  align-items:flex-end;
+  box-sizing:border-box;
+  padding-bottom:var(--sep-subtitle);
+}
+.hdgif h {
+  font:var(--sub-size) 'Myriad Pro', 'Arial';
+  color:var(--subtitle);
+  text-align:center;
+  font-weight:700;
+  text-shadow:var(--shadow-subtitle);
+}
+.hdgif h strong{
+  color:var(--subtitle2);
+}
+.hdcaption {
+  padding:10px;
+  font-weight:normal;
+}
+.hdcaption:empty {
+  display:none;
+}
+.hdcaption .block {
+  border-left:var(--blockquoteborder);
+  margin-left:10px;
+  padding-left:10px;
+  color:var(--blockquote);
+}
+.heydemons br { display:none; }
+.heydemons .hdcaption br, .heydemons .hdgif h br {display:block;}
+.ncredit {
+  width: var(--width);
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color:#aaa;
+}
+.heydemons + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

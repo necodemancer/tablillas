@@ -1,0 +1,159 @@
+﻿.spell {
+  border:8px solid var(--border-1);
+  width:300px;
+  height:500px;
+  border-radius:15px;
+  margin:10px auto;
+  box-sizing:border-box;
+  background-size:cover;
+  transform:rotateY(-180deg);
+  transition:1s ease;
+  transition-delay:0.2s;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  overflow:hidden;
+}
+.spell:before{
+  content:"";
+  border:1px solid var(--border-2);
+  width:270px;
+  height:470px;
+  display:block;
+  position:absolute;
+  transition:1s ease;
+  transform:rotateY(-180deg);
+  border-radius:10px;
+  transition-delay:0.2s;
+  z-index:1;
+}
+.spell:after{
+  content:"";
+  border:1px solid var(--border-2);
+  width:250px;
+  height:450px;
+  display:block;
+  position:absolute;
+  border-radius:5px;
+  transition:1s ease;
+  transform:rotateY(-180deg);
+  transition-delay:0.2s;
+  z-index:1;
+}
+.sbody{
+  opacity:0;
+  transition:0.4s ease;
+  transition-delay:0.3s;
+  width:295px;
+  border-radius:0px;
+  height:485px;
+  z-index:0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.senv{
+  background:var(--bckg-1);
+  width:230px;
+  height:430px;
+  border-radius:2px;
+  box-sizing:border-box;
+  border:3px solid var(--border-1);
+  position:absolute;
+  z-index:10;
+  opacity:0;
+  transition:0.4s ease;
+  transition-delay:0.3s;
+}
+.stitle, .ssubtitle, .slvl{
+  background:var(--bckg-2);
+  border:3px solid var(--border-1);
+  box-shadow: inset 0px 0px 1px white, inset 0 0 8px black;
+  margin:-5px -5px 0px;
+  border-radius:5px;
+  height:40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-sizing:border-box;
+  padding:0 5px;
+  font:15px 'andara kapital';
+  font-weight:700;
+}
+.stitle {
+  padding:0 10px;
+}
+.stitle i{
+  color:var(--accent);
+}
+.ssubtitle{
+  font-size:9px;
+  font-family:'Times New Roman';
+  font-weight:900;
+  text-transform:uppercase;
+  height:30px;
+  margin-top:0px;
+}
+.simg{
+  background-size:cover;
+  height:200px;
+  box-shadow: inset 0px 0px 1px white, inset 0 0 8px black;
+}
+.stext {
+  background:var(--bckg-1);
+  padding:10px;
+  height:139px;
+  font:11px 'Times New Roman';
+  line-height:16px;
+  text-align:justify;
+  color:var(--border-1);
+  box-shadow: inset 0px 0px 1px white, inset 0 0 8px black;
+}
+.stext p{
+  height:139px;
+  overflow:auto;
+  padding-right:5px;
+  margin:0;
+}
+.stext strong, .stext b {
+  font-weight:900;
+}
+.stext em, .stext i{
+  color:var(--accent);
+}
+.slvl {
+  position:absolute;
+  background:var(--bckg-3);
+  bottom:-15px;
+  right:-15px;
+  margin:0;
+  height:30px;
+}
+.spell:hover, .spell:hover:before, .spell:hover:after{
+  transform:rotateY(0deg);
+  transition-delay:0s;
+}
+.spell:hover .sbody, .spell:hover .senv{
+  opacity:1;
+}
+.spell br { display:none; }
+.spell .stext p br { display:block; }
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color: #aaa;
+}
+.spell + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}
+@font-face { font-family: "andara kapital"; src: url('https://dl.dropboxusercontent.com/s/lucqhbpdzuk2uns/andara%20sans%20-%20kapital.ttf'); format("truetype");}

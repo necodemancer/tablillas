@@ -1,0 +1,128 @@
+﻿.harry{
+  background:var(--bckg-1);
+  margin: 10px auto;
+  width:500px;
+  border:10px solid var(--border-1);
+  outline:1px solid var(--border-2);
+  box-sizing:border-box;
+}
+.harry br {
+  display:none;
+}
+.harry p br {
+  display:block;
+}
+.harry .hbody{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  padding:10px;
+  border:1px solid var(--border-2);
+  border-bottom:0;
+}
+.hbody .himg{
+  width:250px;
+  height:400px;
+  margin-right:10px;
+  border:5px solid var(--border-1);
+  box-sizing:border-box;
+  outline:1px solid var(--accent-1);
+}
+.hbody .htext{
+  width:198px;
+  text-align:center;
+  max-height:400px;
+  overflow:hidden;
+}
+.hbody .htext h{
+  font:120px 'Signerica';
+  font-weight:700;
+  margin-bottom:-80px;
+  margin-top:-20px;
+  display:block;
+  color:transparent;
+  -webkit-text-stroke: 1px var(--accent-1);
+}
+.hbody .htext p{
+  margin: 0 auto;
+  text-align:justify;
+  text-align-last:justify;
+  font:11px 'Times New Roman';
+  width:140px;
+  max-height:130px;
+  color:var(--txt);
+  overflow:hidden;
+}
+.harry .hheader {
+  background:var(--bckg-2);
+  border:1px solid var(--border-2);
+  padding:10px 15px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  height:40px;
+}
+.harry .hheader h{
+  font:20px 'Montserrat';
+  font-weight:900;
+  line-height:25px;
+  text-transform:uppercase;
+  color:transparent;
+  -webkit-text-stroke: 1px var(--accent-2);
+}
+.harry .hlinks{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.harry .hlinks a{
+  text-decoration:none!important;
+  margin-left:10px;
+  background:var(--accent-1);
+  color:var(--shadow);
+  text-shadow:1px 1px var(--accent-2), -1px 1px var(--accent-2), 1px -1px var(--accent-2), -1px -1px var(--accent-2);
+  border:1px solid var(--accent-2);
+  height:30px;
+  width:30px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:15px;
+  border-radius:100%;
+  transition:1s ease;
+  transform: scaleX(1);
+}
+.harry .hlinks a:hover{
+  animation: pulse 1s infinite;
+}
+.harry .hlinks i:before{
+  line-height:30px!important;
+}
+@keyframes pulse {
+0% {
+    transform: scaleX(1);
+}
+50% {
+    transform: scale3d(1.2,1.2,1.2);
+}
+100% {
+    transform: scaleX(1);
+}
+}
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color: #aaa;
+}
+.harry + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

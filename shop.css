@@ -1,0 +1,144 @@
+﻿.shop{
+  background:var(--bckg1);
+  color:var(--txt);
+  width:408px;
+  height:500px;
+  padding:10px;
+  border:1px solid var(--border);
+  margin:0 auto;
+  position:relative;
+  overflow:hidden;
+}
+.shop br, .shop input{
+  display:none;
+}
+.shop p br { display:block; }
+.shop label{
+  background:red;
+  width:130px;
+  display:inline-flex;
+  vertical-align:top;
+  align-items:center;
+  justify-content:center;
+  height:40px;
+  margin-right:5px;
+  font:10px 'Source Code Pro';
+  text-transform:uppercase;
+  font-weight:900;
+  letter-spacing:1px;
+  text-shadow:1px 1px 0px rgba(0,0,0,0.1), 1px -1px 0px rgba(0,0,0,0.1), -1px 1px 0px rgba(0,0,0,0.1), -1px -1px 0px rgba(0,0,0,0.1);
+  cursor:pointer;
+}
+.shop label[for="shop1"]{
+  background:var(--accent1);
+}
+.shop label[for="shop2"]{
+  background:var(--accent2);
+}
+.shop label[for="shop3"]{
+  margin-right:0;
+  background:var(--accent3);
+}
+.shop .txt{
+  background:var(--bckg2);
+  width:408px;
+  height:450px;
+  position:absolute;
+  bottom:-461px;
+  box-sizing:border-box;
+  border:1px solid var(--border);
+  transition:ease 1s;
+  display:flex;
+  justify-content:flex-start;
+  align-items:center;
+  flex-direction:column;
+}
+.shop .item{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-grow:1;
+  flex-direction:row;
+  align-self:stretch;
+  background:var(--bckg1);
+  border:1px solid var(--border);
+  margin:0 5px 5px;
+}
+.shop .item:first-of-type{
+  margin-top:5px;
+}
+.shop p{
+  margin: 0;
+  background:var(--bckg2);
+  flex-grow:2;
+  align-self:stretch;
+  border:10px solid var(--bckg2);
+  font:11px 'Tahoma';
+  max-width:275px;
+  box-sizing:border-box;
+  overflow:auto;
+  text-align:justify;
+}
+.shop div {
+  display:flex;
+  flex-direction:column;
+  flex-grow:1;
+  align-self:stretch;
+  justify-content:center;
+  align-items:center;
+  border-left:1px solid var(--border);
+}
+
+.shop .item img{
+  background:var(--bckg2);
+  height:24px;
+  border-radius:4px;
+  padding:3px;
+  border:1px solid var(--border);
+}
+.shop .item m{
+  background:var(--accent3);
+  font:10px 'Calibri';
+  font-weight:900;
+  text-shadow:1px 1px 0px rgba(0,0,0,0.1), 1px -1px 0px rgba(0,0,0,0.1), -1px 1px 0px rgba(0,0,0,0.1), -1px -1px 0px rgba(0,0,0,0.1);
+  align-self:stretch;
+  margin:5px 20% 0;
+  text-align:center;
+  padding:2px 0;
+  border-radius:4px;
+}
+.shop .item.oferta m{
+  background:var(--oferta);
+}
+.shop .item.oferta x{
+  text-decoration:line-through;
+}
+.shop .item.agotado m{
+  background:var(--agotado);
+}
+.shop .item.agotado img{
+  filter:var(--agotado-img);
+}
+
+.shop input#shop1:checked ~ .txt1, .shop input#shop2:checked ~ .txt2, .shop input#shop3:checked ~ .txt3 {
+  bottom:10px;
+}
+.shop input#shop1:checked ~ label[for="shop1"], .shop input#shop2:checked ~ label[for="shop2"], .shop input#shop3:checked ~ label[for="shop3"] {
+  background:var(--accent4);
+}
+.ncredit {
+ width: 400px;
+ text-align: center;
+ margin: 0 auto;
+ display: block;
+ font-size: 10px;
+ text-decoration: none;
+ font: 8px verdana;
+ color:#aaa; 
+}
+.shop + br + .ncredit {
+ margin-top: -15px;
+}
+.ncredit:before {
+ content: "©"; 
+}

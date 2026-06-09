@@ -1,0 +1,195 @@
+.shopping {
+  background:var(--bckg4);
+  border:var(--border2);
+  width:550px;
+  margin:10px auto;
+  font:14px 'Source Sans Pro';
+  color:var(--text);
+}
+
+.shopping input, .shopping br { display:none; }
+
+.shopping .shhead, .shopping .shhead i, .shopping .shfilters, .shopping label, .shopping .shitem, .shopping .shitemicon i {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.shopping .shhead {
+  border-bottom:var(--border1);
+  background:var(--bckg1);
+  justify-content:flex-start;
+  padding:20px;
+}
+
+.shopping .shhead i {
+  background:var(--bckg4);
+  border:var(--border1);
+  width:50px;
+  height:50px;
+  border-radius:100%;
+  font-size:30px;
+  margin-right:20px;
+}
+
+.shopping .shhead i:before, .shopping .shitemicon i:before {
+  background:var(--gbckg1);
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:transparent;
+  filter: var(--shadow);
+}
+
+.shopping .shhead b {
+  background:var(--gbckg2);
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:transparent;
+  font:16px 'Kanit';
+  font-weight:700;
+  text-transform:uppercase;
+  -webkit-filter: var(--shadow);
+  filter: var(--shadow);
+}
+
+.shopping .shfilters {
+  border-bottom:var(--border1);
+  background:var(--bckg3);
+  flex-wrap:wrap;
+  padding:5px;
+}
+
+.shopping label {
+  background:var(--bckg3);
+  color:var(--text);
+  cursor:pointer;
+  font:14px 'Kanit';
+  text-transform:uppercase;
+  flex-grow:1;
+  box-sizing:border-box;
+  border:var(--border1);
+  margin-right:5px;
+  border-radius:999px;
+  padding:5px 10px;
+  justify-content:flex-start;
+}
+
+.shopping label[for="resetshopping"] {
+  width:100%;
+  border-width:0 0 1px;
+  background:var(--bckg2);
+  border-radius:0;
+  margin:-5px -5px 5px;
+  justify-content:center;
+}
+
+.shopping label:last-of-type { margin-right:0; }
+
+.shopping label i {
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:var(--text2);
+  font-size:20px;
+  margin-right:5px;
+}
+
+.shopping .shitems {
+  padding:10px 20px 20px;
+}
+
+.shopping .shitem {
+  background:var(--bckg3);
+  border:var(--border1);
+  margin-top:10px;
+}
+
+.shopping .shitemicon {
+  padding:21px;
+  width:52px;
+  height:52px;
+  border-right:var(--border1);
+  background:var(--bckg2);
+  flex-shrink:0;
+}
+
+.shopping .shitemicon i {
+  border:var(--border1);
+  width:50px;
+  height:50px;
+  border-radius:100%;
+  background:var(--bckg4);
+  font-size:30px;
+}
+
+.shopping .shitembody {
+  flex-grow:1;
+  align-self:stretch;
+  padding:5px;
+}
+
+.shopping .shtit {
+  background:var(--bckg4);
+  border:var(--border1);
+  margin-bottom:5px;
+  border-radius:5px;
+  padding:3px 10px;
+  font:14px 'Kanit';
+  text-transform:uppercase;
+}
+
+.shopping .shtit i {
+  margin-top:3px;
+  display:inline-block;
+  vertical-align:top;
+  color:var(--text2);
+}
+
+.shopping .shtext {
+  background:var(--bckg4);
+  border-radius:5px;
+  border:6px solid var(--bckg4);
+  border-right-width:3px;
+  box-shadow:0 0 0 1px var(--border1-c);
+  overflow:auto;
+  padding-right:3px;
+  height:50px;
+  font-size:12px;
+  box-sizing:border-box;
+  text-align:justify;
+  line-height:12px;
+}
+
+.shopping .shtext br { display:inline; }
+
+.shopping .shtext::-webkit-scrollbar{
+  width:2px;
+  height:2px;
+}
+
+.shopping .shtext::-webkit-scrollbar-thumb {
+  background:var(--gbckg1);
+}
+
+.shopping::selection, .shopping *::selection {
+  background:var(--accent1);
+  color:var(--title);
+}
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color:#aaa;
+}
+
+.shopping + br + .ncredit {
+  margin-top: -15px;
+}
+
+.ncredit:before {
+  content: "©";
+}

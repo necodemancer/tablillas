@@ -1,0 +1,123 @@
+.reynasig, .reynasig *, .reynasig *:before, .reynasig *:after {
+  --bckg:#0a0a0a;
+  --side:#151515;
+  --border:1px solid #222;
+  --accent:#752d2d;
+  --color:#fff;
+  --color2:#ddd;
+  --width:280px;
+  --height:220px;
+}
+
+.reynasig {
+  width:var(--width);
+  height:var(--height);
+  margin:10px auto;
+  padding:10px;
+  background:var(--bckg);
+  border-block:2px solid var(--accent);
+  position:relative;
+  color:var(--color);
+}
+
+.reynasig br { display:none; }
+
+.reynasig>img {
+  position:absolute;
+  width:var(--width);
+  height:var(--height);
+  object-fit:cover;
+  object-position:center;
+  filter:grayscale(0);
+  opacity:1;
+  transition:ease 1s;
+  transition-delay:1s;
+}
+
+.reynasig:hover>img {
+  filter:grayscale(1);
+  opacity:.4;
+  transition-delay:0s;
+}
+
+.reynasig .rs-text {
+  display:flex;
+  justify-content:flex-start;
+  align-items:center;
+  flex-direction:column;
+  position:relative;
+  width:var(--width);
+  height:var(--height);
+  overflow:hidden;
+}
+
+.reynasig .rs-text b {
+  font:12px 'PT Serif';
+  line-height:14px;
+  font-weight:700;
+  font-style:italic;
+  width:var(--width);
+  height:var(--height);
+  flex-shrink:0;
+  display:flex;
+  justify-content:flex-end;
+  align-items:flex-end;
+  box-sizing:border-box;
+  padding:20px;
+  transition:ease 1s;
+  transition-delay:1s;
+}
+
+.reynasig .rs-text b:after {
+  content:'';
+  width:2px;
+  height:15px;
+  background:var(--accent);
+  margin-left:5px;
+  top:1px;
+  position:relative;
+}
+
+.reynasig .rs-text p {
+  margin:0!important;
+  font:8px 'PT Serif'!important;
+  line-height:8px!important;
+  text-transform:uppercase;
+  font-weight:700!important;
+  height:100%;
+  flex-shrink:0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  width:var(--width);
+  height:var(--height);
+  box-sizing:border-box;
+  padding:40px;
+  text-align:justify;
+  text-align-last:center;
+  color:var(--color2);
+  position:relative;
+  isolation:isolate;
+  transition-delay:1s;
+}
+
+.reynasig:hover .rs-text b {
+  margin-top:calc(var(--height) * -1);
+  transition-delay:0s;
+}
+
+.reynasig .rs-text p:before {
+  content:'';
+  background:var(--accent);
+  position:absolute;
+  width:var(--width);
+  height:var(--height);
+  z-index:-1;
+  opacity:0;
+  transition:ease 1s;
+}
+
+.reynasig:hover .rs-text p:before {
+  opacity:.5;
+  transition-delay:1s;
+}

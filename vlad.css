@@ -1,0 +1,57 @@
+﻿.vlad {
+  background: var(--color-fondo);
+  width: 350px;
+  height: auto;
+  margin: 0 auto;
+  position: relative;
+}
+.vlad:before {
+  content: "";
+  position: absolute;
+  top: -4px;
+  bottom: -4px;
+  left: -4px;
+  right: -4px;
+  border: 1px solid var(--color-acento);
+}
+
+.vlad .header {
+  background: var(--color-acento);
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.2), -1px 1px 0px rgba(0, 0, 0, 0.2),
+    1px -1px 0px rgba(0, 0, 0, 0.2), -1px -1px 0px rgba(0, 0, 0, 0.2);
+}
+.vlad h1 {
+  margin: 0 20px 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font: 30px "Satisfy";
+}
+.vlad .header span {
+  font: 9px cambria;
+  text-transform: uppercase;
+}
+.vlad .text {
+  font: 12px cambria;
+  text-align: justify;
+  border: 20px solid var(--color-fondo);
+  margin: 1px;
+}
+.vlad br{display:none;}
+.vlad .text br{display:block;}
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+}
+.vlad + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

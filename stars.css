@@ -1,0 +1,220 @@
+﻿.stars {
+  background:var(--bckg-1);
+  width:454px;
+  height:504px;
+  margin:0 auto;
+  position:relative;
+  border:2px solid var(--txt-1);
+  outline:5px solid var(--accent);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  box-sizing:border-box;
+  padding-bottom:50px;
+  padding-top:2px;
+}
+.stars h{
+  position:absolute;
+  left:2px;
+  bottom:2px;
+  width:446px;
+  height:50px;
+  border-top:1px solid var(--border-2);
+  font:32px 'chuck noon';
+  text-align:center;
+  line-height:50px;
+  background:var(--bckg-2);
+  overflow:hidden;
+  letter-spacing:-1px;
+  text-transform:uppercase;
+  text-shadow:2px 2px 0px rgba(0,0,0,0.1);
+  color:var(--txt-1);
+}
+.stars h strong{
+  color:var(--accent);
+}
+.stars .sico{
+  width:80px;
+  height:80px;
+  border:5px solid var(--border-1);
+  border-radius:100%;
+  background-size:cover;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  cursor:pointer;
+}
+.stars .sico:before {
+  content:attr(name);
+  position:absolute;
+  background:var(--txt-1);
+  color:var(--txt-2);
+  border:1px solid var(--border-3);
+  font:10px 'Calibri';
+  text-transform:uppercase;
+  padding:5px 10px;
+  border-radius:5px;
+  font-weight:900;
+  letter-spacing:1px;
+  transform:scale(0);
+  transition:ease 1s;
+}
+.stars > label:hover .sico:before{
+  transform:scale(1);
+}
+.stars > label{
+  background:var(--bckg-3);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  width:148px;
+  height:148px;
+  outline:1px solid var(--border-3);
+}
+.stars > label:nth-of-type(odd){
+  background:var(--bckg-3);
+}
+.stars > label:nth-of-type(even){
+  background:var(--bckg-4);
+}
+.scont{
+  position:absolute;
+  background:var(--bckg-5);
+  border:1px solid var(--border-3);
+  width:380px;
+  height:225px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  padding:10px;
+  transform:scale(0);
+  transition:1s ease;
+}
+.scont m{
+  background:var(--accent);
+  color:var(--txt-1);
+  font:20px 'Chuck noon';
+  text-transform:uppercase;
+  width:380px;
+  height:30px;
+  margin-bottom:10px;
+  line-height:30px;
+  text-align:center;
+}
+.sleft {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  width:165px;
+}
+.sleft .sico{
+  margin-bottom:10px;
+  border-color:var(--accent);
+}
+.sprev {
+  width:165px;
+  display:flex;
+  justify-content:space-evenly;
+  align-items:center;
+  flex-wrap:wrap;
+}
+.sprev:before{
+  content:attr(titulo);
+  width:160px;
+  background:var(--accent);
+  font:10px 'Calibri';
+  font-weight:bold;
+  height:25px;
+  border-radius:5px;
+  display:flex;
+  margin-bottom:10px;
+  justify-content:center;
+  align-items:center;
+  color:var(--txt-1);
+  text-shadow:1px 1px 0px rgba(0,0,0,0.1);
+  text-transform:uppercase;
+}
+.sprev img{
+  border-radius:100%;
+  border:1px solid var(--accent);
+  background:var(--accent);
+  width:50px;
+  height:50px;
+}
+.sright{
+  background:var(--bckg-3);
+  margin:1px 1px 1px 10px;
+  width:203px;
+  height:186px;
+  box-sizing:border-box;
+  border-bottom:5px solid var(--accent);
+  outline:1px solid var(--border-3);
+}
+.stext{
+  margin:10px 5px 10px 10px;
+  height:161px;
+  overflow:auto;
+  text-align:justify;
+  font:10px 'Tahoma';
+  padding-right:5px;
+  line-height:12px;
+}
+.stext b, .stext strong, .stext em, .stext i {
+  color:var(--accent);
+}
+.stars input{
+  display:none;
+}
+.stars input#s1:checked ~ .s1 {
+  transform:scale(1);
+}
+.stars input#s2:checked ~ .s2 {
+  transform:scale(1);
+}
+.stars input#s3:checked ~ .s3 {
+  transform:scale(1);
+}
+.stars input#s4:checked ~ .s4 {
+  transform:scale(1);
+}
+.stars input#s5:checked ~ .s5 {
+  transform:scale(1);
+}
+.stars input#s6:checked ~ .s6 {
+  transform:scale(1);
+}
+.stars input#s7:checked ~ .s7 {
+  transform:scale(1);
+}
+.stars input#s8:checked ~ .s8 {
+  transform:scale(1);
+}
+.stars input#s9:checked ~ .s9 {
+  transform:scale(1);
+}
+.stars br{
+  display:none;
+}
+.stars .stext br{
+  display:block;
+}
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color:#aaa;
+}
+.stars + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}
+@font-face { font-family: "chuck noon"; src: url('https://dl.dropboxusercontent.com/s/o7gl9vc1qtwrq07/Chuck%20Noon%202.ttf'); format("truetype");}

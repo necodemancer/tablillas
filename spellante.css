@@ -1,0 +1,401 @@
+:root {
+    --border1: 1px solid #303030;
+    --border2: 1px solid #222;
+    --dbckg0: #101010;
+    --dbckg1: #121212;
+    --dbckg2: #141414;
+    --dbckg3: #161616;
+    --dbckg4: #181818;
+    --accent1: #8B523E;
+    --accent2: #774331;
+    --shadow-b: 1px 1px black, -1px 1px black, 1px -1px black, -1px -1px black, 1px 0px black, -1px 0px black, 0px -1px black, 0px 1px black;
+    --shadow-d: 1px 1px rgba(0,0,0,0.2),-1px 1px rgba(0,0,0,0.2),1px -1px rgba(0,0,0,0.2),-1px -1px rgba(0,0,0,0.2), 1px 0px rgba(0,0,0,0.2),-1px 0px rgba(0,0,0,0.2),0px 1px rgba(0,0,0,0.2),0px -1px rgba(0,0,0,0.2);
+    --filter: grayscale(1) contrast(0.9) brightness(0.7);
+    --nofilter: grayscale(0) contrast(1) brightness(1);
+    --groupbody: var(--nuevos);
+    --group: var(--nuevos);
+    --group-50: #66666680;
+    --groups: var(--nuevos);
+    --staff: #8B523E;
+    --gry: #8B453E;
+    --huf: #8B783E;
+    --rav: #3E418B;
+    --sly: #3E8B45;
+    --hogwarts: #553e8b;
+    --mdm: #5c3f76;
+    --sanmungo: #3e8b6c;
+    --callejones: #768b3e;
+    --otrosempleos: #8b3e59;
+    --criaturas: #6c433e;
+    --squibs: #3e828b;
+    --muggles: #3E6E8B;
+    --fantasmas: #4d4d4d;
+    --nuevos: #666666;
+}
+
+*::selection{
+background:var(--accent1);
+color:white;
+text-shadow:var(--shadow-d);
+}
+::-webkit-scrollbar {
+width: 1px;
+height: 1px;
+}
+::-webkit-scrollbar-thumb {
+background: var(--accent);
+}
+::-webkit-scrollbar-track {
+background:transparent;
+}
+body::-webkit-scrollbar {
+background:var(--dbckg0);
+width:7px;
+}
+body::-webkit-scrollbar-thumb {
+background:#222;
+border:1px solid var(--dbckg0);
+}
+body::-webkit-scrollbar-track {
+background:#222;
+border:3px solid var(--dbckg0);
+}
+
+/*Tooltip*/
+#s-m-t-tooltip {
+display:block;
+position: absolute!important;
+/* basic */
+max-width:300px;
+z-index: 999;
+margin:14px 14px 7px 12px;
+/* style and design */
+padding:10px;
+background:var(--dbckg0);
+border:var(--border2);
+/* font */
+font-family:Open Sans, sans-serif;
+font-size:10px;
+font-weight:900;
+text-transform:uppercase;
+line-height:13px;
+color:#777;
+}
+
+em.cp,a.cp{font-family:'cappuccicons'!important;font-style:normal;font-weight:normal;font-variant:normal;text-transform:none;line-height:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
+    
+body {
+    background-attachment: fixed;
+    background-color: #111;
+    background-image: url(https://2img.net/i.imgur.com/foEgvEU.png);
+    font:12px 'Open Sans';
+    color:#999;
+}
+
+#wrap {
+    width:90vw;
+    margin:50px auto;
+}
+
+#inicio h1 {
+    background-color:var(--dbckg0);
+    border:var(--border1);
+    padding:30px;
+    font-size:14px;
+    color:#ccc;
+    text-transform:uppercase;
+}
+
+#inicio p {
+    background-color:var(--dbckg1);
+    border:var(--border1);
+    padding:20px;
+    text-align:justify;
+    margin: 10px 0 0;
+}
+
+section#filtradoenv, article#otros .listado, article#tipos ul, #tipos li, #tipos li:before, article#otros, section#hechizos, .spell, article#otros .listado a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+section#filtradoenv {
+    align-items: flex-start;
+    margin-top: 20px;
+}
+
+article#tipos, article#otros {
+    width: 60%;
+    align-self:stretch;
+}
+
+h2 {
+    background: var(--dbckg0);
+    border: var(--border1);
+    margin: 0 0 10px;
+    padding: 10px;
+    font: 12px 'Open Sans';
+    font-weight: 700;
+    color: #ccc;
+}
+
+article#tipos {
+    margin-right: 20px;
+    width:40%;
+}
+
+.listado {
+    background: var(--dbckg1);
+    border: var(--border1);
+    padding: 20px;
+}
+
+article#otros {
+    flex-wrap:wrap;
+}
+
+article#otros .box + .box {
+    margin-left: 20px;
+}
+
+article#tipos ul {
+    padding-left: 0;
+    margin: 0;
+    flex-wrap: wrap;
+}
+
+article#otros .listado {
+    flex-wrap: wrap;
+    box-sizing:border-box;
+    height:calc(100% - 49px);
+}
+
+article#otros .listado a, article#tipos li {
+    width: calc(50% - 5px);
+    flex-grow: 1;
+    text-align: center;
+}
+
+article#otros .listado a:nth-of-type(even), article#tipos li:nth-of-type(even) {
+    margin-left: 10px;
+}
+
+#edad, #estamina, #alfabeto {
+    width: 28%;
+    flex-grow:1;
+    align-self:stretch;
+}
+
+#alfabeto {
+    margin-right:0;
+    width: 40%;
+}
+
+#tipos li {
+    list-style: none;
+    border: var(--border2);
+    box-sizing: border-box;
+    padding: 10px;
+    justify-content: flex-start;
+    align-self:stretch;
+    margin-top:10px;
+}
+
+#tipos li:nth-of-type(-n+2) {
+    margin-top:0;
+}
+
+#tipos li:before {
+    font-size: 30px;
+    color: var(--accent);
+    margin-right: 5px;
+    width:40px;
+    height:40px;
+}
+
+#tipos a {
+    font: 12px 'Open Sans';
+    font-weight: 700;
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+}
+
+#tipos i {
+    font: 12px 'Open Sans';
+    margin-left: 3px;
+    flex-grow: 1;
+    text-align: left;
+    line-height: 12px;
+}
+
+article#otros .listado a {
+    border: var(--border2);
+    background: var(--dbckg2);
+    box-sizing: border-box;
+    margin-top: 10px;
+    padding: 10px;
+    font: 12px 'Open Sans';
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #bbb;
+    align-self:stretch;
+}
+
+article#otros .listado a:nth-of-type(-n+2) {
+    margin-top: 0;
+}
+
+article#otros .listado a:nth-of-type(even) {
+    margin-left: 10px;
+}
+
+article#otros .listado a:hover {
+    color: white;
+}
+
+article#otros #alfabeto .listado a {
+    width: calc(14% - 10px);
+    margin-right: 10px;
+    margin-top: 10px;
+    margin-left: 0;
+}
+
+article#otros #alfabeto .listado a:nth-of-type(7n+0), article#otros #alfabeto .listado a:last-of-type {
+    margin-right: 0;
+}
+
+article#otros #alfabeto .listado a:nth-of-type(-n+7) {
+    margin-top: 0;
+}
+
+#tipos .listado {
+    height: calc(100% - 49px);
+    box-sizing: border-box;
+}
+
+#tipos .listado ul {
+    height: 100%;
+}
+
+#tipos .listado b {
+    flex-grow:1;
+    justify-content:flex-start;
+    text-align:left;
+    margin-left:10px;
+}
+
+#hechizos {
+    margin-inline:-5px;
+    margin-top:10px;
+}
+
+.spell {
+    transition:ease 1s;
+    flex-direction:column;
+    height:300px;
+    width:calc(24.99% - 10px);
+    margin-top:10px;
+    margin-inline:5px;
+    box-sizing: border-box;
+    border: var(--border1);
+    background: var(--dbckg2);
+    --accent: var(--accent2);
+}
+
+.spell::selection, .spell *::selection{
+background:var(--accent);
+}
+
+.hechizo { --accent:#553e8b; }
+.encantamiento { --accent:#8B523E; }
+.maleficio { --accent:#8B3E59; }
+.maldicion { --accent:#8B453E; }
+.sortilegio { --accent:#3E6E8B; }
+.embrujo { --accent:#3E8B6C; }
+
+h3 {
+    background: var(--dbckg1);
+    border-bottom: var(--border2);
+    align-self: stretch;
+    padding: 20px;
+    font: 12px 'Open Sans';
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 0;
+    position: relative;
+}
+
+.desc {
+    align-self: stretch;
+    flex-grow: 1;
+    border: 10px solid var(--dbckg2);
+    border-right-width: 5px;
+    padding-right: 5px;
+    overflow: auto;
+    font: 13px 'Open Sans';
+    line-height: 18px;
+    text-align:justify;
+}
+
+.estamina {
+    border-top: var(--border2);
+    background: var(--dbckg3);
+    align-self: stretch;
+    padding: 5px;
+    font: 11px 'Open Sans';
+    font-weight: 800;
+    text-align: center;
+    text-transform: uppercase;
+    color: var(--accent);
+}
+
+h3:after {content: '\e900';font: 30px 'RPGAWESOME';position: absolute;right: 13px;top: 13px;color: var(--accent);}
+
+.hechizo h3:after { content: '\eabc'; }
+.encantamiento h3:after { content: '\e99c'; }
+.maleficio h3:after { content: '\e983'; }
+.maldicion h3:after { content: '\e9c0'; }
+.sortilegio h3:after { content: '\ea0e'; }
+.embrujo h3:after { content: '\e950'; }
+
+.desc blockquote {
+    margin: 15px 0 0 10px;
+    padding: 0 0 0 8px;
+    border-left: 3px solid var(--accent);
+}
+
+.desc p {
+    margin: 0;
+}
+
+.desc blockquote b {
+    text-transform: uppercase;
+    color: #ccc;
+}
+
+.desc b {
+    color: var(--accent);
+}
+
+.maldicion h3+p:first-of-type:before {content: '[EL USO SIN APROBACIÓN DEL PERSONAJE AFECTADO Y SIN SER INFORMADO AL STAFF PREVIAMENTE SERÁ SANCIONADO GRAVEMENTE]';}
+
+.maldicion h3+p:first-of-type {
+    background: var(--dbckg3);
+    border-bottom: var(--border2);
+    padding: 10px;
+    font: 14px 'Open Sans';
+    font-weight: 700;
+    color: white;
+    text-align: justify;
+    text-align-last: center;
+    margin:0;
+}
+
+.selected {
+    text-decoration:underline!important;
+    font-style:italic!important;
+    color:white!important;
+}

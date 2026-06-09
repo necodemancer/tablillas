@@ -1,0 +1,101 @@
+.owlery {
+  width:500px;
+  border:var(--border);
+  background:var(--bckg1);
+  margin:10px auto;
+  border-radius:var(--bradius1);
+  overflow:hidden;
+  padding:20px 0 0;
+  color:var(--txt);
+}
+
+.owlery br { display:none; }
+
+.owlery .owltext br { display:block; }
+
+.owlery *::selection {
+  background:var(--accent);
+  color:var(--title);
+}
+
+.owlery>div {
+  border:var(--border);
+  background:var(--bckg2);
+}
+
+.owlery .owl1 {
+  margin-right:20px;
+  border-radius: 0 var(--bradius1) var(--bradius1) 0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:10px 10px 10px 20px;
+  margin-bottom:20px;
+  border-left:0;
+}
+
+.owlery .owlimg {
+  background-position:center;
+  background-size:cover;
+  width:50px;
+  height:50px;
+  border-radius:var(--bradius2);
+  flex-shrink:0;
+  border:var(--border);
+}
+
+.owlery .owltit {
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  flex-direction:column;
+}
+
+.owlery .owltit strong {
+  color:var(--title);
+  font:25px 'Old Standard TT';
+  text-transform:uppercase;
+  font-weight:700;
+  line-height:20px;
+  margin-top:5px;
+}
+
+.owlery .owltit em {
+  font:8px 'Roboto';
+  text-transform:uppercase;
+  letter-spacing:3px;
+}
+
+.owlery .owl2 {
+  margin-left:20px;
+  border-radius:var(--bradius1) 0 0 0;
+  border-width:1px 0 0 1px;
+  padding:20px;
+}
+
+.owlery .owltext {
+  text-align:justify;
+  font:12px 'Roboto';
+  line-height:16px;
+}
+
+.owlery .owltext strong, .owlery .owltext a, .owlery .owltext em {
+  color:var(--accent);
+}
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color:#aaa;
+}
+.owlery + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

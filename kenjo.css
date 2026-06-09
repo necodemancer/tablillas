@@ -1,0 +1,24 @@
+@font-face {
+    font-family: 'Kenjo II';
+    src: url('https://dl.dropbox.com/s/joaz6b0wdmktjsu/KenjoII.eot');
+    src: local('Kenjo II'), local('KenjoII'),
+        url('https://dl.dropbox.com/s/joaz6b0wdmktjsu/KenjoII.eot?#iefix') format('embedded-opentype'),
+        url('https://dl.dropbox.com/s/4i8xrrwvulkcbg1/KenjoII.woff2') format('woff2'),
+        url('https://dl.dropbox.com/s/c3xh9fkcaea5u4m/KenjoII.woff') format('woff'),
+        url('https://dl.dropbox.com/s/ma247ltv6m6dfu3/KenjoII.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Kenjo I';
+    src: url('https://dl.dropbox.com/s/rl331ksd9hn0myd/KenjoI.eot');
+    src: local('Kenjo I'), local('KenjoI'),
+        url('https://dl.dropbox.com/s/rl331ksd9hn0myd/KenjoI.eot?#iefix') format('embedded-opentype'),
+        url('https://dl.dropbox.com/s/bn63polok0vmhec/KenjoI.woff2') format('woff2'),
+        url('https://dl.dropbox.com/s/mum5a579nrvhgb7/KenjoI.woff') format('woff'),
+        url('https://dl.dropbox.com/s/hutc6rjpgjc6qbg/KenjoI.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+

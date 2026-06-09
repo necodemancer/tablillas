@@ -1,0 +1,157 @@
+﻿.relas {
+  width: 500px;
+  padding: 10px;
+  margin: 20px auto;
+}
+.relas h {
+  display: block;
+  font-family: playfair display;
+  text-transform: lowercase;
+  font-weight: bold;
+  text-align: center;
+  color: white;
+  text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.2), -1px 1px 0px rgba(0, 0, 0, 0.2),
+    1px -1px 0px rgba(0, 0, 0, 0.2), -1px -1px 0px rgba(0, 0, 0, 0.2);
+}
+.relas > h {
+  background: var(--color-acento);
+  font-size: 20px;
+  height: 50px;
+  line-height: 50px;
+  margin: -10px -10px 10px;
+}
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.tabs label {
+  order: 1;
+  display: block;
+  width: 50px;
+  height: 50px;
+  border: 5px solid #3f3f3f;
+  outline: 1px solid var(--color-acento);
+  margin: 10px;
+  cursor: pointer;
+  background-position: top center;
+  background-size: 100% auto;
+  padding: 0px;
+}
+.tabs label.gry {
+  outline: 1px solid var(--color-gry);
+}
+.tabs label.huf {
+  outline: 1px solid var(--color-huf);
+}
+.tabs label.rav{
+  outline: 1px solid var(--color-rav);
+}
+.tabs label.sly {
+  outline: 1px solid var(--color-sly);
+}
+.tabs label.adultos {
+  outline: 1px solid var(--color-adultos);
+}
+.tabs label.mdm {
+  outline: 1px solid var(--color-mdm);
+}
+.tabs label.sanmungo {
+  outline: 1px solid var(--color-sanmungo);
+}
+.tabs label.desempleados {
+  outline: 1px solid var(--color-desempleados);
+}
+.tabs label.criminales {
+  outline: 1px solid var(--color-criminales);
+}
+.tabs .tab {
+  order: 99;
+  flex-grow: 1;
+  width: 100%;
+  display: none;
+  padding: 1rem;
+  background: #3f3f3f;
+  color: #cbcbcb;
+  outline: 1px solid #222;
+  font: 11px verdana;
+  margin: 0px 10px 10px;
+}
+.tabs input[type="radio"] {
+  display: none;
+}
+.tabs input[type="radio"]:checked + label + .tab {
+  display: block;
+}
+.relas .tab img,
+.relas .datos {
+  float: left;
+}
+.relas .tab:after {
+  content: "";
+  clear: both;
+}
+.relas .tab img {
+  border: 1px solid #222;
+  margin-right: 10px;
+  width: 150px;
+  height: 200px;
+}
+.relas .tab .datos {
+  width: 286px;
+}
+.relas .tab h {
+  background: var(--color-acento);
+  font-size: 15px;
+  font-style: italic;
+  font-weight: normal;
+  height: 30px;
+  line-height: 30px;
+}
+.relas .gry + .tab h {
+  background: var(--color-gry);
+}
+.relas .huf + .tab h {
+  background: var(--color-huf);
+}
+.relas .rav + .tab h {
+  background: var(--color-rav);
+}
+.relas .sly + .tab h {
+  background: var(--color-sly);
+}
+.relas .adultos + .tab h {
+  background: var(--color-adultos);
+}
+.relas .hogwarts + .tab h {
+  background: var(--color-hogwarts);
+}
+.relas .mdm + .tab h {
+  background: var(--color-mdm);
+}
+.relas .sanmungo + .tab h {
+  background: var(--color-sanmungo);
+}
+.relas .desempleados + .tab h {
+  background: var(--color-desempleados);
+}
+.relas .criminales + .tab h {
+  background: var(--color-criminales);
+}
+.relas p {
+  background: #333;
+  display: block;
+  height: 172px;
+  margin: 0;
+  box-sizing: border-box;
+  border: 10px solid #333;
+  overflow: auto;
+  padding-right: 3px;
+  text-align: justify;
+}
+.relas br {
+  display: none;
+}
+.relas p br {
+  display: block;
+}

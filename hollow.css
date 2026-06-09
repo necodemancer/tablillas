@@ -1,0 +1,337 @@
+.hollowwinter {
+  background:var(--bckg);
+  border-block:10px solid var(--border-color);
+  position:relative;
+  isolation:isolate;
+  height:var(--image-height);
+  overflow:hidden;
+  font-family: 'Fira Sans Condensed';
+  color:var(--text);
+}
+
+.hollowwinter br {
+  display:none;
+}
+
+.hollowwinter .hwtitle p br {
+  display:inline;
+}
+
+.hollowwinter input {
+  display:none;
+}
+
+.hollowwinter * {
+  transition: .75s;
+}
+
+.hollowwinter .hwover, .hollowwinter .hwtitle, .hollowwinter .hwtitleenv, .hollowwinter .hwdatos span, .hollowwinter .hwdatosenv, .hollowwinter .hwappear, .hollowwinter .hwrela {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.hollowwinter .hwover {
+  position:absolute;
+  width:100%;
+  height:100%;
+  z-index:-1;
+  top:0;
+  left:0;
+}
+
+.hollowwinter .hwimg {
+  width:100%;
+  height:var(--image-height);
+  position:absolute;
+  top:0;
+  left:0;
+  z-index:-3;
+}
+
+.hollowwinter .hwimg img {
+  width:100%;
+  height:var(--image-height);
+  position:absolute;
+  top:0;
+  left:0;
+  object-fit:cover;
+  object-position:var(--image-position);
+}
+
+.hollowwinter .hwimg:before, .hollowwinter .hwimg:after {
+  content:'';
+  position:absolute;
+  width:100%;
+  height:100%;
+  top:0;
+  left:0;
+}
+
+.hollowwinter .hwimg:before {
+  background:var(--bckg);
+  z-index:1;
+  mix-blend-mode:var(--blendmode1);
+}
+
+.hollowwinter .hwimg:after {
+  background:var(--accent);
+  z-index:2;
+  mix-blend-mode:var(--blendmode2);
+}
+
+.hollowwinter .hwtitle, .hollowwinter .hwdatos {
+  width:100%;
+}
+
+.hollowwinter .hwtitle {
+  height:calc(var(--image-height)/4);
+  padding-inline:5%;
+  box-sizing:border-box;
+}
+
+.hollowwinter .hwtitle p {
+  overflow:auto;
+  margin:10px -5px 0 0;
+  font-size:var(--text-size);
+  text-align:justify;
+  padding-right:5px;
+  opacity:.5;
+}
+
+.hollowwinter .hwtitleenv {
+  flex-direction:column;
+  height:100%;
+  margin-left:3%;
+  padding-left:3%;
+  border-left:2px solid var(--border-color);
+}
+
+.hollowwinter .hwtitle > label {
+  cursor:pointer;
+}
+
+.hollowwinter .hwtitle > label i {
+  font-size:var(--icon-size1);
+  color:var(--icon);
+}
+
+.hollowwinter .hwtitleenv>h {
+  font:var(--title-size1) 'Noto Serif Display';
+  color:var(--title);
+  align-self:stretch;
+  font-style:italic;
+  text-transform:lowercase;
+  line-height:calc(var(--title-size1) - 5px);
+}
+
+.hollowwinter .hwdatos {
+  --height:calc(100% - 3%);
+  height:var(--height);
+  overflow:auto;
+  position:relative;
+  bottom:100%;
+  margin-right:1%;
+  padding-right:1%;
+  box-sizing:border-box;
+}
+
+.hollowwinter .hwdatosenv {
+  flex-wrap:wrap;
+  height:100%;
+  width:100%;
+}
+
+.hollowwinter .hwdatos span {
+  justify-content:flex-start;
+  width:50%;
+  margin-bottom:10px;
+  flex-grow:1;
+  min-height:10%;
+}
+
+.hollowwinter .hwdatos span b {
+  text-transform:uppercase;
+  color:var(--title);
+  background:var(--accent-50);
+  font-size:var(--small-size);
+  padding:10px;
+  margin-right:10px;
+}
+
+.hollowwinter .hwdatos span i {
+  font-size:var(--text-size);
+  font-style:normal;
+}
+
+.hollowwinter:hover .hwdatos {
+  bottom:0;
+}
+
+.hollowwinter *::-webkit-scrollbar {
+  width:2px;
+}
+
+.hollowwinter *::-webkit-scrollbar-track {
+  background:transparent;
+}
+
+.hollowwinter *::-webkit-scrollbar-thumb {
+  background:var(--scroll);
+}
+
+.hollowwinter input#hwinput:checked ~ .hwover {
+  height:calc(var(--image-height) * 0.1);
+  top:2%;
+}
+
+.hollowwinter input#hwinput:checked ~ .hwover .hwtitle {
+  height:80%;
+  justify-content:flex-start;
+  padding-left:1.5%;
+}
+
+.hollowwinter input#hwinput:checked ~ .hwover .hwtitle p {
+  display:none;
+}
+
+.hollowwinter input#hwinput:checked ~ .hwover .hwdatos {
+  margin-bottom:100%!important;
+}
+
+.hollowwinter input#hwinput:checked ~ .hwover label > i {
+  font-size:var(--icon-size2);  
+}
+
+.hollowwinter input#hwinput:checked ~ .hwover h {
+  font-size:var(--title-size2);
+  line-height:var(--title-size2);
+  font-style:normal;
+  text-transform:uppercase;
+}
+
+.hollowwinter .hwappear {
+  --height:calc((var(--image-height) * 0.1) + 4%);
+  position:absolute;
+  inset:2%;
+  top:var(--height);
+  transform:translateY(var(--image-height));
+}
+
+.hollowwinter input#hwinput:checked ~ .hwappear {
+  transform:translateY(0);
+}
+
+.hollowwinter .hwcrono, .hollowwinter .hwrelas {
+  width:100%;
+  height:100%;
+  box-sizing:border-box;
+  overflow:auto;
+  padding-right:2%;
+}
+
+.hollowwinter .hwcrono {
+  margin-right:1%;
+  padding-right:1%;
+}
+
+.hollowwinter .hwcrono span {
+  margin-bottom:2%;
+  display:block;
+  font-size:var(--text-size);
+}
+
+.hollowwinter .hwcrono strong {
+  background:var(--accent-50);
+  padding:5px;
+  display:inline-block;
+  margin-right:1%;
+  color:var(--title);
+  font:var(--small-size);
+  font-weight:700;
+}
+
+.hollowwinter .hwcrono .hwcerrado strong {
+  background:var(--closed);
+}
+
+.hollowwinter .hwcrono a {
+  text-decoration:none;
+  color:var(--title);
+  text-transform:uppercase;
+  font-weight:700;
+}
+
+.hollowwinter .hwcrono i {
+  font-style:normal;
+}
+
+.hollowwinter .hwrela {
+  width:100%;
+  margin-bottom:2%;
+}
+
+.hollowwinter .hwrela img {
+  width:var(--rela-icon);
+  height:var(--rela-icon);
+  object-fit:cover;
+  object-position:center;
+  flex-shrink:0;
+}
+
+.hollowwinter .hwrelaenv {
+  border-left:2px solid var(--border-color);
+  margin-left:1%;
+  padding-left:1%;
+  max-height:var(--rela-icon);
+  flex-grow:1;
+}
+
+.hollowwinter .hwrelaenv b {
+  font:var(--title-size2) 'Noto Serif Display';
+  text-transform:uppercase;
+  color:var(--title);
+  display:block;
+  line-height:var(--title-size2);
+  
+}
+
+.hollowwinter .hwrelaenv i {
+  font-size:var(--small-size);
+  font-style:normal;
+  max-height:calc(var(--rela-icon) - var(--title-size2));
+  display:block;
+  overflow:auto;
+  text-align:justify;
+}
+
+.hollowwinter .hwrela:last-of-type, .hollowwinter .hwcrono span:last-of-type, .hollowwinter .hwdatos span:last-of-type {
+  margin-bottom:0;
+}
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color:#aaa;
+}
+.derolo + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}
+
+/*smaller type changes*/
+
+.hollowwinter.hwsmaller .hwdatosenv {
+  display:block;
+}
+
+.hollowwinter.hwsmaller .hwdatos span {
+  width:100%;
+}

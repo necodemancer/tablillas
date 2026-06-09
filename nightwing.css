@@ -1,0 +1,186 @@
+﻿.nightwing{
+  background:var(--accent1);
+  width:500px;
+  height:500px;
+  position:relative;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:flex-start;
+  margin:20px auto;
+  border:1px solid var(--accent2);
+}
+.nightwing br{
+  display:none;
+}
+.nightwing .ncita br, .nightwing .ntext br {
+  display:block;
+}
+.nightwing .nimg{
+  width:500px;
+  height:225px;
+  background-image:var(--img);
+  background-position:center;
+  background-size:cover;
+  filter:var(--imgedit);
+}
+.nightwing .ntitle{
+  position:absolute;
+  z-index:2;
+  width:500px;
+  height:225px;
+  display:flex;
+  justify-content:center;
+  align-center:center;
+  flex-direction:column;
+  text-align:center;
+}
+.nightwing .ntitle h, .nightwing .ntitle n{
+  color:var(--title);
+  text-shadow:1px 1px 0 var(--accent2), -1px 1px 0 var(--accent2), 1px -1px 0 var(--accent2), -1px -1px 0 var(--accent2);
+}
+.nightwing .ntitle h{
+  font:200px 'Astronout';
+  line-height:80px;
+}
+.nightwing .ntitle n{
+  font:8px 'Arial';
+  text-transform:uppercase;
+  font-weight:700;
+  letter-spacing:4px;
+  margin-bottom:-35px;
+}
+.nightwing hr{
+  width:500px;
+  margin-top:0;
+  border-width: 0 0 5px 0;
+  border-bottom:5px solid var(--bckg2);
+}
+.nightwing .n1 {
+  background:var(--bckg1);
+  margin:20px;
+  height:230px;
+  width:200px;
+  box-sizing:border-box;
+  padding:14px;
+  border:1px solid var(--accent2);
+  display:flex;
+  justify-content:flex-start;
+  align-items:center;
+  flex-direction:column;
+  border-radius:5px;
+}
+.nightwing .n2 {
+  background:var(--bckg1);
+  margin: 20px 20px 20px 0;
+  height:230px;
+  width:240px;
+  box-sizing:border-box;
+  padding:10px;
+  border:1px solid var(--accent2);
+  border-radius:5px;
+}
+.nightwing:before{
+  content:"";
+  display:block;
+  width:500px;
+  height:225px;
+  position:absolute;
+  background:var(--accent1);
+  mix-blend-mode:var(--blendmode);
+  z-index:1;
+}
+.nightwing .nico {
+  border-radius:100%;
+  background:var(--bckg2);
+  width:100px;
+  height:100px;
+  overflow:hidden;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:absolute;
+  top:175px;
+  left:10px;
+  border:5px solid var(--bckg2);
+  z-index:1;
+}
+.nightwing .nico:before{
+  content:"";
+  display:block;
+  width:100px;
+  height:100px;
+  position:absolute;
+  background:var(--accent1);
+  mix-blend-mode:var(--blendmode);  z-index:1;  z-index:1;  z-index:1;
+}
+.nightwing .nico m {
+  width:100px;
+  height:100px;
+  background-image:var(--icon);
+  background-size:cover;
+  background-position:center;
+  filter:var(--iconedit);
+  border-radius:100%;
+}
+.nightwing .ncita{
+  font:12px 'Times New Roman';
+  font-style:italic;
+  text-align:justify;
+  text-align-last:right;
+  padding-left:70px;
+  color:var(--txt);
+  flex-grow:1;
+  align-self:stretch;
+  max-height:50px;
+}
+.nightwing .ndatos{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  flex-grow:1;
+  align-self:stretch;
+}
+.nightwing .ndatos n{
+  margin-top:10px;
+  background:var(--accent1);
+  align-self:stretch;
+  flex-grow:1;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:var(--title);
+  font:8px 'Arial';
+  text-transform:uppercase;
+  font-weight:700;
+  text-shadow:1px 1px 0 var(--accent2), -1px 1px 0 var(--accent2), 1px -1px 0 var(--accent2), -1px -1px 0 var(--accent2);
+  border:1px solid var(--accent2);
+  border-radius:3px;
+}
+.nightwing .ntxt{
+  color:var(--txt);
+  font:11px 'Arial';
+  text-align:justify;
+  height:208px;
+  overflow:auto;
+}
+.nightwing *::selection{
+  background:var(--accent1);
+}
+.ncredit {
+ width: 400px;
+ text-align: center;
+ margin: 0 auto;
+ display: block;
+ font-size: 10px;
+ text-decoration: none;
+ font: 8px verdana;
+ color:#aaa; 
+}
+.nightwing + br + .ncredit {
+ margin-top: -15px;
+}
+.ncredit:before {
+ content: "©"; 
+}

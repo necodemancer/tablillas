@@ -1,0 +1,271 @@
+.blackwatch {
+  width:625px;
+  margin:20px auto;
+  color:var(--text);
+}
+
+.blackwatch .bwform, .blackwatch .bwfp1, .blackwatch .bwphotos .bwphoto, .blackwatch .bwbhead, .blackwatch .bwbcontent {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.blackwatch .bwdeco {
+  width:300px;
+  height:420px;
+  margin:0 auto;
+  position:relative;
+  transition:ease 1s;
+}
+
+.blackwatch:hover .bwdeco {
+  width:600px;
+}
+
+.blackwatch .bwfp {
+  position:absolute;
+  width:300px;
+  height:420px;
+  transform:rotateY(0deg);
+  transform-style: preserve-3d;
+  transform-origin:left;
+  transition:ease 1s;
+  z-index:2;
+  right:0;
+}
+.blackwatch:hover .bwfp {
+  transform:rotateY(-180deg);
+}
+.blackwatch .bwfp1 {
+  position:absolute;
+  background:var(--fbckg1);
+  width:300px;
+  height:420px;
+  transform:rotateY(0deg);
+  z-index:2;
+  flex-direction:column;
+  backface-visibility: hidden;
+  border-radius:5px 10px 0px 5px;
+}
+.blackwatch .bwfp2 {
+  position:absolute;
+  background:var(--fbckg2);
+  width:300px;
+  height:420px;
+  transform:rotateY(180deg);
+  backface-visibility: hidden;
+  border-radius:10px 5px 5px 0px;
+}
+
+.blackwatch .bwbody {
+  background:var(--fbckg3);
+  position:absolute;
+  width:300px;
+  height:420px;
+  overflow:hidden;
+  border-radius:5px 10px 10px 5px;
+  right:0;
+}
+
+.blackwatch .bwbod {
+  background:var(--pbckg1);
+  position:absolute;
+  padding:20px;
+  box-sizing:border-box;
+  top:20px;
+  left:20px;
+  width:260px;
+  height:380px;
+  box-shadow:0 0 5px rgba(0,0,0,0.1);
+}
+
+.blackwatch .bwform {
+  background:var(--fbckg1);
+  position:absolute;
+  right:-25px;
+  width:25px;
+  height:200px;
+  bottom:0px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  transition:ease 1s;
+  clip-path: polygon(70% 0, 100% 5%, 100% 95%, 70% 100%, 0 100%, 0 50%, 0 0);
+  transform-style: preserve-3d;
+  transition:ease 0.1s;
+  transition-delay:0.4s;
+}
+.blackwatch:hover .bwform {
+  background:var(--fbckg2);
+}
+.blackwatch .bwform span {
+  transform:rotateZ(90deg);
+  width:200px;
+  font:11px 'Roboto Slab';
+  text-transform:uppercase;
+  font-weight:700;
+  line-height:25px;
+  position:absolute;
+  text-align:center;
+  opacity:1;
+  transition:ease 0.1s;
+  transition-delay:0.4s;
+}
+.blackwatch:hover .bwform span {
+  opacity:0;
+}
+.blackwatch .bwfp1 img {
+  width:120px;
+  height:120px;
+  margin:40px auto;
+  object-fit:cover;
+  object-position:center;
+}
+
+.blackwatch .bwfp1 span.bwtp {
+  font:30px 'Stardos Stencil';
+  font-weight:700;
+  line-height:20px;
+}
+
+.blackwatch .bwfp1 strong {
+  font:10px 'Roboto Slab';
+  text-transform:uppercase;
+  text-align:center;
+  display:block;
+  margin:0 20px;
+  font-weight:700;
+}
+
+.blackwatch .bwfp1 strong em {
+  display:block;
+  border-bottom:1px dashed rgba(0,0,0,0.5);
+  margin-top:10px;
+  font:30px 'Reenie Beanie';
+  text-transform:capitalize;
+}
+
+.blackwatch .bwphotos {
+  position:relative;
+  width:calc(100% - 40px);
+  height:calc(100% - 40px);
+  margin:20px;
+  box-sizing:border-box;
+}
+
+.blackwatch .bwphotos .bwphoto {
+  box-shadow:0 0 6px rgba(0,0,0,0.1);
+  background-size:cover;
+  border:5px solid #fff;
+  position:absolute;
+  background-position:center;
+}
+
+.blackwatch .bwphotos .bwnota {
+  background:var(--pbckg1);
+  position:absolute;
+  font:15px 'Reenie Beanie';
+  padding:10px;
+  text-align:justify;
+}
+
+.blackwatch .bwphotos .bwphoto:before, .blackwatch .bwphotos .bwnota:before {
+  content:"";
+  display:block;
+  position:absolute;
+  top:-8%;
+  left:40%;
+  width:8%;
+  height:15%;
+  background:rgba(255,255,255,0.8);
+  box-shadow:0 0 5px rgba(0,0,0,0.1);
+  transform:rotate(4deg);
+}
+
+.blackwatch .bwbhead img {
+  width:60px;
+  height:60px;
+  object-fit:cover;
+  object-position:center;
+  margin-right:10px;
+}
+
+.blackwatch .bwbhead strong {
+  display:block;
+  font:20px 'Roboto Slab';
+  font-weight:700;
+  text-transform:capitalize;
+  border-bottom:1px dashed rgba(0,0,0,0.2);
+  margin-bottom:5px;
+}
+
+.blackwatch .bwbhead em {
+  font:8px 'Roboto Slab';
+  text-transform:uppercase;
+  line-height:10px;
+  display:block;
+  font-weight:700;
+  text-align:justify;
+}
+
+.blackwatch .bwbcontent {
+  height:258px;
+  margin-top:20px;
+  flex-direction:column;
+}
+
+.blackwatch .bwbtext {
+  overflow:auto;
+  font:11px 'Roboto Slab';
+  text-align:justify;
+  line-height:12px;
+  margin-bottom:10px;
+  padding-right:5px;
+  margin-right:-5px;
+}
+
+.blackwatch .bwbtext::-webkit-scrollbar {
+  width:3px;
+}
+
+.blackwatch .bwbtext:hover::-webkit-scrollbar-thumb {
+  background:rgba(0,0,0,0.2);
+}
+
+.blackwatch .bwbtext:last-of-type {
+  margin-bottom:0;
+}
+
+.blackwatch .bwbcontent h {
+  font:14px 'Roboto Slab';
+  text-transform:uppercase;
+  align-self:stretch;
+  font-weight:700;
+}
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color:#aaa;
+}
+
+.blackwatch + br + .ncredit {
+  margin-top: -15px;
+}
+
+.ncredit:before {
+  content: "©";
+}
+
+.blackwatch br {
+  display:none;
+}
+
+.blackwatch .bwbhead em br, .blackwatch .bwbtext br {
+  display:inline;
+}

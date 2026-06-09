@@ -1,0 +1,130 @@
+﻿.nombre {
+  width:500px;
+  height:500px;
+  background:var(--bckg-1);
+  border:1px solid var(--border-1);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  margin:0 auto;
+}
+.nombre br {
+  display:none;
+}
+.nombre .ntext br{
+  display:block;
+}
+.nombre .ndcha{
+  width:200px;
+  height:500px;
+  background:var(--img);
+}
+.nombre .nizq{
+  width:300px;
+  border-right:1px solid var(--border-1);
+  height:500px;
+  box-sizing:border-box;
+}
+.nombre .ntitle{
+  background:var(--accent-1);
+  width:300px;
+  height:50px;
+  border-top:1px solid var(--border-1);
+  font:30px 'Bonjour';
+  text-transform:lowercase;
+  position:relative;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+}
+.nombre .ntitle m{
+  color:transparent;
+  -webkit-text-stroke:1px var(--title);
+  position:absolute;
+  margin-right:20px;
+  letter-spacing:2px;
+  z-index:2;
+  right:0;
+}
+.nombre .ntitle n{
+  font: 80px 'Elephant';
+  position:absolute;
+  left:0;
+  top:0px;
+  text-transform:uppercase;
+  letter-spacing:-10px;
+  line-height:50px;
+  color:var(--accent-2);
+}
+.nombre .ntext{
+  border-top:1px solid var(--border-1);
+  height:330px;
+  padding:15px;
+}
+.nombre .ntext p{
+  overflow:auto;
+  height:300px;
+  width:270px;
+  font:11px 'Tahoma';
+  color:var(--quote);
+  margin:0 auto;
+  padding-right:5px;
+  text-align:justify;
+  line-height:15px;
+}
+.nombre .ndatos{
+  background:var(--bckg-2);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  padding:5px;
+  box-sizing:border-box;
+  height:88px;
+}
+.nombre .ndatos m{
+  flex-grow:1;
+  font:9px 'Calibri';
+  text-transform:uppercase;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-shadow:1px 1px 0 rgba(0,0,0,0.2);
+  background:var(--accent-1);
+  border:1px solid rgba(0,0,0,0.2);
+  color:var(--title);
+  font-weight:900;
+  padding:3px;
+  margin:5px;
+  letter-spacing:1px;
+  align-self:stretch;
+}
+.nombre .ntext strong, .nombre .ntext b {
+  color:var(--accent-1);
+}
+.nombre .ntext em, .nombre .ntext i {
+  color:var(--accent-2);
+}
+@font-face {
+font-family: "Bonjour";
+src: url('https://dl.dropbox.com/s/r63iy5zfh0vnvjv/Bonjour.ttf');
+format("truetype");
+}
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color:#aaa;
+}
+.nombre + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

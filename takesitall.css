@@ -1,0 +1,161 @@
+.takesitall {
+  width: var(--width);
+  margin: 0 auto;
+  padding: var(--border-width);
+  box-sizing: border-box;
+  background: var(--border-color);
+  border-radius: var(--bradius-outer);
+}
+
+.takesitall *[data-flex] {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.takesitall br {
+  display: none;
+}
+
+.tia-head {
+  background: var(--bckg2);
+  padding: 30px;
+  backdrop-filter: var(--blur);
+  gap: 30px;
+}
+
+.tia-head.tia-top {
+  padding-right: 0;
+  border-radius: var(--bradius-inner) var(--bradius-inner) 0 0;
+}
+
+.tia-head.tia-bot {
+  padding-left: 0;
+  border-radius: 0 0 var(--bradius-inner) var(--bradius-inner);
+}
+
+.tia-body {
+  background: var(--bckg1);
+  backdrop-filter: var(--blur);
+  padding: var(--icon-gap);
+  margin: var(--gap) 0;
+}
+
+.tia-icons span, .tia-icons span img {
+  width: var(--icon-size);
+  height: var(--icon-size);
+}
+
+.tia-icons {
+  gap: var(--icon-gap);
+}
+
+.tia-txt {
+  margin: var(--icon-gap) 0;
+  text-align: justify;
+  font: var(--text-size) var(--text-family);
+  color: var(--text);
+  line-height: var(--line-height);
+}
+
+.tia-txt br {
+  display: inline;
+}
+
+.tia-icons span {
+  padding: var(--icon-padding);
+  border: var(--icon-border2);
+  position: relative;
+  isolation: isolate;
+}
+
+.tia-icons span:nth-of-type(even) {
+  border: var(--icon-border1);
+}
+
+.tia-icons span img {
+  object-fit: cover;
+  object-position: center;
+  filter: var(--filter);
+  position: relative;
+  z-index: -3;
+}
+
+.tia-icons span:before, .tia-icons span:after {
+  content: '';
+  position: absolute;
+  inset: var(--icon-padding);
+  z-index: -1;
+}
+
+.tia-icons span:before {
+  background: var(--filter-1);
+  mix-blend-mode: var(--filter-1-effect);
+}
+
+.tia-icons span:after {
+  background: var(--filter-2);
+  z-index: -2;
+  mix-blend-mode: var(--filter-2-effect);
+}
+
+.tia-head.tia-top:after, .tia-head.tia-bot:before {
+  content: '';
+  height: var(--separator-height);
+  flex-grow: 1;
+}
+
+.tia-head.tia-top:after {
+  border-radius: var(--separator-bradius) 0 0 var(--separator-bradius);
+  background: var(--separator-top);
+}
+
+.tia-head.tia-bot:before {
+  border-radius: 0 var(--separator-bradius) var(--separator-bradius) 0;
+  background: var(--separator-bot);
+}
+
+.tia-head h {
+  font: var(--title-size) var(--title-family);
+  text-transform: var(--title-transform);
+  font-weight: var(--title-weight);
+  font-style: var(--title-style);
+  color: transparent;
+  background: var(--title);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -moz-background-clip: text;
+}
+
+.tia-txt b, .tia-txt a, .tia-txt strong {
+  color: var(--accent1);
+}
+
+.tia-txt em, .tia-txt i {
+  color: var(--accent2);
+}
+
+.tia-head b {
+  font: var(--data-size) var(--data-family);
+  font-weight: var(--data-weight);
+  text-transform: var(--data-transform);
+  font-style: var(--data-style);
+  color: var(--data);
+}
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color:#aaa;
+}
+.takesitall + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

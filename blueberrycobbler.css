@@ -1,0 +1,241 @@
+.blueberry {
+  width:450px;
+  margin:10px auto;
+}
+
+.blueberry .bbheader, .blueberry .bblinks, .blueberry .bblinks a, .blueberry .bbtop, .blueberry .bbdatos, .blueberry .bbfheader, .blueberry .bbfheader i, .blueberry .bbdatos span, .blueberry .bbdatos span i, .blueberry .bbmiddle {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.blueberry .bbheader {
+  background:var(--bckg1);
+  color:var(--accent2);
+  border-radius:20px 20px 0 0;
+  border:var(--border1);
+  text-shadow:var(--shadow-w);
+  justify-content:space-between;
+  height:60px;
+  padding:0 30px 0 20px;
+}
+
+.blueberry .bbheader strong, .blueberry .bbfheader b, .blueberry .bbdatos span b {
+  font:10px 'Fira Sans';
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:1px;
+  color:var(--accent2);
+}
+
+.blueberry .bblinks a, .blueberry .bbfheader i, .blueberry .bbdatos span i {
+  margin-right:10px;
+  font-size:14px;
+  color:var(--title);
+  text-shadow:var(--shadow-d);
+  text-decoration:none;
+  background:var(--accent1);
+  border:var(--border2);
+  border-radius:100%;
+  width:25px;
+  height:25px;
+  transition:ease .5s;
+}
+
+.blueberry .bblinks a:hover {
+  background:var(--accent2);
+}
+
+.blueberry .bbtop {
+  border:var(--border1);
+  background:var(--bckg2);
+  border-width:0 1px;
+  padding:20px;
+}
+
+.blueberry .bbimagen {
+  background-color:var(--accent1);
+  width:200px;
+  height:350px;
+  border-radius:10px;
+  overflow:hidden;
+  flex-shrink:0;
+}
+
+.blueberry .bbimagen img {
+  border-radius:0 10px 10px 0;
+  width:185px;
+  height:350px;
+  object-fit:cover;
+  object-position:center;
+}
+
+.blueberry .bbdatos {
+  flex-grow:1;
+  height:350px;
+  margin-right:10px;
+  flex-direction:column;
+}
+
+.blueberry .bbfheader {
+  border:var(--border2);
+  background:var(--bckg1);
+  border-radius:10px 10px 0 0;
+  color:var(--accent2);
+  padding:5px;
+}
+
+.blueberry .bbfamily {
+  align-self:stretch;
+  flex-shrink:0;
+}
+
+.blueberry .bbftext {
+  border:var(--border1);
+  background:var(--bckg3);
+  border-radius:0 0 10px 10px;
+  border-top:0;
+  height:96px;
+  padding:5px 7px 10px 10px;
+  box-sizing:border-box;
+}
+
+.blueberry .bbftext div {
+  height:80px;
+  padding-right:3px;
+  overflow:auto;
+  font:11px 'Fira Sans';
+  text-align:justify;
+  line-height:17px;
+}
+
+.blueberry .bbftext strong {
+  color:var(--accent2);
+  text-transform:uppercase;
+}
+
+.blueberry .bbfheader i, .blueberry .bbdatos span i {
+  width:20px;
+  height:20px;
+  font-size:10px;
+  margin-right:5px;
+}
+
+.blueberry .bbfheader b, .blueberry .bbdatos span b {
+  flex-grow:1;
+}
+
+.blueberry .bbdatos span {
+  align-self:stretch;
+  flex-grow:1;
+  margin-bottom:10px;
+  border:var(--border1);
+  background:var(--bckg3);
+  border-radius:10px;
+  padding:5px;
+}
+
+.blueberry .bbdatos span b {
+  text-shadow:var(--shadow-w);
+}
+
+.blueberry .bbmiddle {
+  border:var(--border2);
+  background:var(--accent2);
+  color:var(--title);
+  font:10px 'Fira Sans';
+  font-style:italic;
+  text-shadow:var(--shadow-d);
+  padding:20px;
+}
+
+.blueberry .bbicon {
+  border:1px solid var(--title);
+  border-radius: 42% 53% 41% 56% / 42% 53% 41% 56%;
+  padding:5px;
+  width:80px;
+  height:80px;
+  flex-shrink:0;
+  margin-right:20px;
+}
+
+.blueberry .bbicon img {
+  width:80px;
+  height:80px;
+  object-fit:cover;
+  object-position:center;
+  border-radius: 42% 53% 41% 56% / 42% 53% 41% 56%;
+}
+
+.blueberry .bbquote {
+  flex-grow:1;
+  text-align:justify;
+  text-align-last:justify;
+  max-height:80px;
+  overflow:auto;
+  padding-right:5px;
+  margin-right:-5px;
+}
+
+.blueberry .bbotom {
+  background:var(--bckg2);
+  border:var(--border1);
+  border-top:0;
+  border-radius:0 0 20px 20px;
+  padding:40px 35px 40px 40px;
+}
+
+.blueberry .bbbtext {
+  max-height:300px;
+  overflow:auto;
+  padding-right:5px;
+  text-align:justify;
+  font:12px 'Fira Sans';
+}
+
+.blueberry .bbbtext.bbnoscroll {
+  max-height:unset;
+}
+
+.blueberry .bbbtext strong, .blueberry .bbbtext b, .blueberry .bbbtext a {
+  color:var(--accent1);
+}
+
+.blueberry .bbbtext em, .blueberry .bbbtext i {
+  color:var(--accent2);
+}
+
+.blueberry *::-webkit-scrollbar {
+  width:2px;
+}
+
+.blueberry *::-webkit-scrollbar-thumb {
+  opacity:0;
+}
+
+.blueberry *:hover::-webkit-scrollbar-thumb {
+  background:rgba(0,0,0,0.15);
+  opacity:1;
+}
+
+.blueberry br { display:none; }
+.blueberry .bbquote br, .blueberry .bbbtext br, .blueberry .bbftext br { display:inline; }
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color:#aaa;
+}
+
+.blueberry + br + .ncredit {
+  margin-top: -15px;
+}
+
+.ncredit:before {
+  content: "©";
+}

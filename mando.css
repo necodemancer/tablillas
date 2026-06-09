@@ -1,0 +1,264 @@
+.mando {
+  background:var(--bckg1);
+  width:520px;
+  border:var(--border1);
+  margin:10px auto;
+  color:var(--text);
+}
+
+.mando br { display:none; }
+
+.mando input { display:none!important; }
+
+.mando .mdcont>div>br { display:block; }
+
+.mdhenv, .mdbody, .mdhleft>div, .mdsid, .mdcont, .mdhleft, .mdsid label, .mdhright, .mdhrenv {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.mdhleft>.mdhrombg, .mdsid, .mdcont, .mdhrenv {
+  flex-direction:column;
+}
+
+.mdheader {
+  width:520px;
+  height:250px;
+  background-size:cover;
+  background-position:center;
+  color:var(--title);
+  overflow:hidden;
+  position:relative;
+}
+
+.mdheader>div {
+  position:relative;
+  z-index:3;
+}
+
+.mdheader:before {
+  content:"";
+  height:300px;
+  z-index:0;
+  width:90px;
+  transform:rotate(-15deg);
+  background:var(--bckg2);
+  mix-blend-mode:var(--slide-blend);
+  display:block;
+  position:absolute;
+  top:-25px;
+  left:73px;
+}
+
+.mdhenv {
+  height:215px;
+}
+
+.mdhtop {
+  font:8px 'Roboto';
+  text-transform:uppercase;
+  width:500px;
+  padding:10px;
+  text-align:right;
+  font-weight:700;
+  letter-spacing:1px;
+}
+
+.mdhright {
+  flex-grow:1;
+  margin-right:40px;
+}
+
+.mdhrenv {
+  flex-grow:1;
+  align-items:flex-end;
+}
+
+.mdhrenv strong {
+  font:22px 'Poppins';
+  text-transform:lowercase;
+  line-height:16px;
+}
+
+.mdhrenv span {
+  font:10px 'Poppins';
+  text-transform:lowercase;
+  font-style:italic;
+  text-align:right;
+  line-height:12px;
+}
+
+.mdhright:after {
+  content:"";
+  width:30px;
+  height:30px;
+  border-top:var(--border2);
+  border-right:var(--border2);
+  transform:rotate(45deg);
+  flex-shrink:0;
+}
+
+.mdhleft>div {
+  transform:rotate(45deg);
+  width:50px;
+  height:50px;
+  border:var(--border2);
+}
+
+.mdhleft>div>*{
+  transform:rotate(-45deg);
+  display:block;
+}
+
+.mdhrombg>* {
+  text-transform:uppercase;
+  font-weight:700;  
+  width:100%;
+  text-align:center;
+  font-family:'Roboto';
+}
+
+.mdhrombg strong {
+  font-size:10px;
+  margin-left:-12px;
+  margin-bottom:3px;
+}
+
+.mdhrombg strong:after {
+  content:"";
+  border-bottom:var(--border2);
+  width:30px;
+  display:block;
+  margin:3px auto 0;
+}
+
+.mdhrombg span {
+  font-size:8px;
+  margin-left:12px;
+  margin-top:-4px;
+}
+
+.mdhleft>.mdhrombg {
+  width:100px;
+  height:100px;
+  margin-bottom:40px;
+  margin-left:-10px;
+}
+
+.mdhleft {
+  align-items:flex-end;
+  flex-shrink:0;
+  margin: 0 50px;
+}
+
+.mdhrombp em {
+  font-size:15px;
+  margin-top:2px;
+}
+
+.mdbody {
+  padding:10px 10px 10px 20px;
+  align-items:flex-start;
+}
+
+.mdsid {
+  width:190px;
+  margin-right:10px;
+  align-items:flex-start;
+  justify-content:flex-start;
+}
+
+.mdsid label {
+  margin:10px 0;
+  color:var(--title);
+  cursor:pointer;
+}
+
+.mdsid label em {
+  font:15px 'Poppins';
+  font-weight:700;
+  padding-right:5px;
+  margin-right:5px;
+  border-right:3px solid var(--accent1);
+  width:25px;
+  transition:0.2s;
+}
+
+.mdsid label strong {
+  font:12px 'Poppins';
+}
+
+.mdcont {
+  position:relative;
+  width:290px;
+  height:300px;
+  overflow:hidden;
+}
+
+.mdcont>* {
+  position:absolute;
+  top:-300px;
+  right:290px;
+  transition:ease 0.6s;
+  font:12px 'Roboto';
+  line-height:16px;
+  text-align:justify;
+  overflow:auto;
+  width:290px;
+  background:var(--bckg1);
+  padding-right:5px;
+  border:20px solid var(--bckg1);
+  border-right-width:15px;
+  height:300px;
+  box-sizing:border-box;
+  transition-delay:0s;
+}
+
+.mando input:first-of-type:checked ~ .mdbody .mdcont>*:first-of-type, .mando input:nth-of-type(2):checked ~ .mdbody .mdcont>*:nth-of-type(2), .mando input:nth-of-type(3):checked ~ .mdbody .mdcont>*:nth-of-type(3), .mando input:nth-of-type(4):checked ~ .mdbody .mdcont>*:nth-of-type(4), .mando input:nth-of-type(5):checked ~ .mdbody .mdcont>*:nth-of-type(5), .mando input:nth-of-type(6):checked ~ .mdbody .mdcont>*:nth-of-type(6), .mando input:nth-of-type(7):checked ~ .mdbody .mdcont>*:nth-of-type(7), .mando input:nth-of-type(8):checked ~ .mdbody .mdcont>*:nth-of-type(8), .mando input:nth-of-type(9):checked ~ .mdbody .mdcont>*:nth-of-type(9), .mando input:nth-of-type(10):checked ~ .mdbody .mdcont>*:nth-of-type(10) {
+  right:0;
+  top:0;
+  transition-delay:0.6s;
+}
+
+.mando input:first-of-type:checked ~ .mdbody .mdsid>*:first-of-type strong, .mando input:nth-of-type(2):checked ~ .mdbody .mdsid>*:nth-of-type(2) strong, .mando input:nth-of-type(3):checked ~ .mdbody .mdsid>*:nth-of-type(3) strong, .mando input:nth-of-type(4):checked ~ .mdbody .mdsid>*:nth-of-type(4) strong, .mando input:nth-of-type(5):checked ~ .mdbody .mdsid>*:nth-of-type(5) strong, .mando input:nth-of-type(6):checked ~ .mdbody .mdsid>*:nth-of-type(6) strong, .mando input:nth-of-type(7):checked ~ .mdbody .mdsid>*:nth-of-type(7) strong, .mando input:nth-of-type(8):checked ~ .mdbody .mdsid>*:nth-of-type(8) strong, .mando input:nth-of-type(9):checked ~ .mdbody .mdsid>*:nth-of-type(9) strong, .mando input:nth-of-type(10):checked ~ .mdbody .mdsid>*:nth-of-type(10) strong  {
+  font-weight:700;
+}
+
+.mando input:first-of-type:checked ~ .mdbody .mdsid>*:first-of-type em, .mando input:nth-of-type(2):checked ~ .mdbody .mdsid>*:nth-of-type(2) em, .mando input:nth-of-type(3):checked ~ .mdbody .mdsid>*:nth-of-type(3) em, .mando input:nth-of-type(4):checked ~ .mdbody .mdsid>*:nth-of-type(4) em, .mando input:nth-of-type(5):checked ~ .mdbody .mdsid>*:nth-of-type(5) em, .mando input:nth-of-type(6):checked ~ .mdbody .mdsid>*:nth-of-type(6) em, .mando input:nth-of-type(7):checked ~ .mdbody .mdsid>*:nth-of-type(7) em, .mando input:nth-of-type(8):checked ~ .mdbody .mdsid>*:nth-of-type(8) em, .mando input:nth-of-type(9):checked ~ .mdbody .mdsid>*:nth-of-type(9) em, .mando input:nth-of-type(10):checked ~ .mdbody .mdsid>*:nth-of-type(10) em {
+  border-right-width:7px;
+}
+
+.mando .mdcont>div::-webkit-scrollbar {
+  width:1px;
+}
+
+.mando .mdcont>div::-webkit-scrollbar-track {
+  background:var(--bckg1);
+}
+
+.mando .mdcont>div::-webkit-scrollbar-thumb {
+  background:var(--accent1);
+}
+
+.mando::selection, .mando *::selection {
+  background:var(--accent1);
+  color:var(--title);
+}
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color:#aaa;
+}
+.mando + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

@@ -1,0 +1,135 @@
+.elements {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  width:510px;
+  margin:10px auto;
+}
+
+.elements br { display: none; }
+.elements .emtext br { display:block; }
+
+.element {
+  width:250px;
+  height:250px;
+  box-sizing:border-box;
+  margin-bottom:10px;
+  padding:20px;
+  overflow:hidden;
+  position:relative;
+}
+
+.element::selection, .element *::selection { background:var(--pjacento);color:white; }
+
+.element:before  {
+  content:"";
+  position:absolute;
+  top:0px;
+  left:0px;
+  right:0px;
+  bottom:0px;
+  background:var(--pjacento);
+  mix-blend-mode:multiply;
+  z-index:1;
+  outline:var(--border1);
+  outline-offset:-1px;
+}
+
+.emimg {
+  position:absolute;
+  top:0px;
+  left:0px;
+  object-fit:cover;
+  object-position:center;
+  width:250px;
+  height:250px;
+  filter:grayscale(1);
+}
+
+.element:nth-of-type(odd) {
+  margin-right:10px;
+}
+
+.element .emtitle, .element {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+}
+
+.element .emtitle {
+  margin-bottom:20px;
+  position:relative;
+  z-index:2;
+}
+
+.element .emtitle h {
+  font:30px 'Poppins';
+  text-transform:uppercase;
+  color:var(--title);
+  line-height:30px;
+}
+
+.element .emtitle m {
+  font:10px 'Roboto';
+  text-transform:uppercase;
+  color:var(--title);
+  font-weight:700;
+}
+
+.element .emtext {
+  color:var(--text);
+  background:var(--bckg);
+  border:11px solid rgba(0,0,0,0.01);
+  outline:var(--border1);
+  outline-offset:-1px;
+  border-right-width:6px;
+  padding-right:5px;
+  font:12px 'Roboto';
+  align-self:stretch;
+  height:123px;
+  overflow:auto;
+  text-align:justify;
+  position:relative;
+  margin-bottom:-170px;
+  bottom:-80px;
+  z-index:2;
+  transition:ease 1s;
+}
+
+.element:hover .emtext {
+  margin-bottom:0;
+  bottom:0;
+}
+
+.element .emtext::-webkit-scrollbar {
+  width:1px;
+}
+
+.element .emtext::-webkit-scrollbar-thumb {
+  background:var(--pjacento);
+}
+
+.element .emtext::-webkit-scrollbar-track {
+  background:transparent;
+}
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color: #aaa;
+}
+
+.elements + br + .ncredit {
+  margin-top: -15px;
+}
+
+.ncredit:before {
+  content: "©";
+}

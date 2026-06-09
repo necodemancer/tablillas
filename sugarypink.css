@@ -1,0 +1,262 @@
+.sugary {
+  width:450px;
+  margin:10px auto;
+}
+
+.sugary .sgheader, .sugary .sgname, .sugary .sgtop, .sugary .sgbot, .sugary .sgdata, .sugary .sgdata span, .sugary .sgdata i, .sugary .sgoheader, .sugary .sgoheader i {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.sugary .sgheader {
+  border:var(--border2);
+  background:var(--accent2);
+  color:var(--title);
+  font:10px 'Fira Sans';
+  font-style:italic;
+  text-shadow:var(--shadow-d);
+  padding:20px;
+  border-radius:10px 10px 0 0;
+}
+
+.sugary .sgname {
+  flex-direction:column;
+  font:12px 'Fira Sans';
+  text-transform:uppercase;
+  align-items:flex-start;
+  flex-grow:1;
+  margin-left:20px;
+}
+
+.sugary .sgname em {
+  font-size:10px;
+  font-style:normal;
+}
+
+.sugary .sgicon {
+  border:1px solid var(--title);
+  border-radius: 61% 56% 75% 52% / 59% 53% 67% 61%;
+  padding:5px;
+  width:80px;
+  height:80px;
+  flex-shrink:0;
+  margin-right:20px;
+}
+
+.sugary .sgicon img{
+  width:80px;
+  height:80px;
+  object-fit:cover;
+  object-position:center;
+  border-radius: 61% 56% 75% 52% / 59% 53% 67% 61%;
+  object-fit:cover;
+  object-position:center;
+}
+
+.sugary .sgbody {
+  border-radius:0 0 10px 10px;
+  border:var(--border1);
+  height:300px;
+  position:relative;
+  border-top:0;
+  overflow:hidden;
+  transition:ease 1s;
+  background:var(--bckg1);
+}
+
+.sugary .sgtop {
+  width:410px;
+  height:260px;
+  position:absolute;
+  right:20px;
+  top:20px;
+  transition:ease 1s;
+}
+
+.sugary .sgbot {
+  width:410px;
+  height:460px;
+  position:absolute;
+  right:-410px;
+  top:20px;
+  transition:ease 1s;
+  flex-direction:column;
+}
+
+.sugary:hover .sgtop {
+  right:450px;
+}
+
+.sugary:hover .sgbot {
+  right:20px;
+}
+
+.sugary .sgimg {
+  background:var(--accent1);
+  width:200px;
+  height:260px;
+  border-radius:10px;
+  overflow:hidden;
+  flex-shrink:0;
+  margin-right:20px;
+}
+
+.sugary .sgimg img {
+  width:200px;
+  height:245px;
+  object-fit:cover;
+  object-position:center;
+  border-radius:0 0 10px 10px;
+}
+
+.sugary .sgdata {
+  flex-direction:column;
+  height:260px;
+  flex-grow:1;
+}
+
+.sugary .sgdata span {
+  background:var(--bckg2);
+  border:var(--border1);
+  margin-bottom:10px;
+  flex-grow:1;
+  align-self:stretch;
+  border-radius:20px;
+  padding:0 10px;
+}
+
+.sugary .sgdata span:last-of-type {
+  margin-bottom:0;
+}
+
+.sugary .sgdata i, .sugary .sgoheader i {
+  margin-right:10px;
+  font-size:11px;
+  color:var(--title);
+  text-shadow:var(--shadow-d);
+  text-decoration:none;
+  background:var(--accent1);
+  border:var(--border2);
+  border-radius:100%;
+  width:25px;
+  height:25px;
+  transition:ease .5s;
+}
+
+.sugary .sgdata b, .sugary .sgoheader b {
+  font:10px 'Fira Sans';
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:1px;
+  color:var(--accent2);
+  flex-grow:1;
+}
+
+.sugary:hover .sgbody {
+  height:500px;
+}
+
+.sugary .sgother {
+  align-self:stretch;
+  margin-bottom:20px;
+  flex-shrink:0;
+  height:160px;
+}
+
+.sugary .sgoheader {
+  padding:5px;
+  box-sizing:border-box;
+  height:32px;
+  border:var(--border1);
+  background:var(--bckg2);
+  border-radius:10px 10px 0 0;
+}
+
+.sugary .sgoheader i {
+  height:20px;
+  width:20px;
+}
+
+.sugary .sgobox {
+  background:var(--bckg3);
+  height:calc(100% - 32px);
+  border:var(--border1);
+  border-top:0;
+  border-radius: 0 0 10px 10px;
+  box-sizing:border-box;
+  padding:15px 10px 15px 15px;
+}
+
+.sugary .sgotext {
+  overflow:auto;
+  height:100%;
+  padding-right:5px;
+  font:11px 'Fira Sans';
+  color:var(--text);
+  text-align:justify;
+  line-height:16px;
+}
+
+.sugary .sgbox {
+  background:var(--bckg2);
+  border:var(--border1);
+  height:280px;
+  align-self:stretch;
+  box-sizing:border-box;
+  border-radius:10px;
+  padding:20px 15px 20px 20px;
+}
+
+.sugary .sgtext {
+  overflow:auto;
+  height:100%;
+  padding-right:5px;
+  font:12px 'Fira Sans';
+  color:var(--text);
+  text-align:justify;
+  line-height:16px;
+}
+
+.sugary .sgtext strong, .sugary .sgtext b, .sugary .sgtext a, .sugary .sgotext strong, .sugary .sgotext b, .sugary .sgotext a {
+  color:var(--accent1);
+}
+
+.sugary .sgtext em, .sugary .sgtext i, .sugary .sgotext em, .sugary .sgotext i {
+  color:var(--accent2);
+}
+
+.sugary *::-webkit-scrollbar {
+  width:2px;
+}
+
+.sugary *::-webkit-scrollbar-thumb {
+  opacity:0;
+}
+
+.sugary *:hover::-webkit-scrollbar-thumb {
+  background:rgba(0,0,0,0.15);
+  opacity:1;
+}
+
+.sugary br { display:none; }
+.sugary .sgotext br, .blueberry .sgtext br { display:inline; }
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color:#aaa;
+}
+
+.sugary + br + .ncredit {
+  margin-top: -15px;
+}
+
+.ncredit:before {
+  content: "©";
+}

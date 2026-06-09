@@ -1,0 +1,121 @@
+#myBtnContainer {
+    display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap:wrap;
+}
+
+.filterDiv {
+    width: 150px;
+    height: 40px;
+    background-color: #0a0a0a;
+    border:1px solid var(--border1);
+    border-radius: 3px;
+    overflow: hidden;
+    display:none;
+    margin: 10px;
+    transition: ease 0.7s;
+    cursor:pointer;
+    flex-shrink: 0;
+    font:16px 'Raleway';
+    text-transform:uppercase;
+}
+
+.filterDiv.show{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.myBtnContainer {
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    background: #0a0a0a;
+    margin: 10px;
+    border-radius: 3px;
+    padding: 10px;
+    text-align: center;
+    border:1px solid var(--border1);
+}
+
+.btn {
+    background: #111;
+    color: #aaa;
+    border: 0px;
+    display: block;
+    margin-right: 5px;
+    font: 9px 'Source Code Pro';
+    text-transform: uppercase;
+    border:1px solid var(--border1);
+    font-weight: bold;
+    border-radius: 2px;
+    cursor: pointer;
+    padding:10px;
+}
+
+.btn:last-child {
+    margin-right: 0px;
+}
+
+.btn.active, .btn:hover {
+    background: var(--accent3);
+    border:1px solid var(--accent1);
+}
+.infoContainer p{
+padding:20px;
+text-align:justify;
+margin:0px;
+}
+.infoContainer{
+margin:10px 50px;
+}
+.familia{
+    display:none;
+    position: fixed;
+    top: calc(50% - 160px);
+    transform: translate(-50%);
+    left: 50%;
+    width: 500px;
+    height: 250px;
+    background: #151515;
+    border: 1px solid var(--border1);
+z-index:999;
+}
+.familia .p{
+height:140px;
+text-align:justify;
+margin:0px;
+border:20px solid #151515;
+overflow:auto;
+}
+.fas.fa-times{
+    float: left;
+    margin-left: 30px;
+    cursor: pointer;
+    font-size: 20px;
+    line-height: 70px;
+}
+#fadeIn{
+background:rgba(0,0,0,0.5);
+position:fixed;
+top:0px;
+left:0px;
+right:0px;
+bottom:0px;
+display:none;
+height:100%;
+width:100%;
+}
+.familia .a{
+text-align:center;
+margin:20px auto;
+font:12px playfair display;
+text-transform:uppercase;
+}

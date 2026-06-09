@@ -1,0 +1,161 @@
+﻿.luna {
+  width:500px;
+  height:500px;
+  background:var(--bckg-1);
+  border:1px solid var(--border-1);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  margin:0 auto;
+}
+.luna br {
+  display:none;
+}
+.luna .lquote br, .luna .ltext br{
+  display:block;
+}
+.luna .lizq{
+  width:200px;
+  height:500px;
+  background:var(--bckg-2);
+}
+.luna .ldcha{
+  width:300px;
+  border-left:1px solid var(--border-1);
+  height:500px;
+  box-sizing:border-box;
+}
+.luna .limg{
+  width:200px;
+  height:200px;
+  border:10px solid var(--bckg-3);
+  background-size:cover;
+}
+.luna .lizq * {  
+  box-sizing:border-box;
+}
+.luna .limg1{
+  background-image:var(--img-1);
+}
+.luna .limg2{
+  background-image:var(--img-2);
+}
+.luna .lquote{
+  width:200px;
+  height:100px;
+  border-width:1px 0;
+  border-style:solid;
+  border-color:var(--border-1);
+  font:10px 'Georgia';
+  color:var(--quote);
+  font-style:italic;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding: 15px;
+  line-height:10px;
+  text-align:justify;
+  text-align-last:justify;
+}
+.luna .ltitle{
+  background:var(--accent-1);
+  width:300px;
+  height:80px;
+  border-bottom:1px solid var(--border-1);
+  font:30px 'Bonjour';
+  text-transform:lowercase;
+  position:relative;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+}
+.luna .ltitle m{
+  color:transparent;
+  -webkit-text-stroke:1px var(--title);
+  position:absolute;
+  margin-left:20px;
+  letter-spacing:2px;
+  z-index:2;
+}
+.luna .ltitle n{
+  font: 110px 'Elephant';
+  position:absolute;
+  right:0;
+  top:0px;
+  text-transform:uppercase;
+  letter-spacing:-30px;
+  line-height:86px;
+  color:var(--accent-2);
+}
+.luna .ltext{
+  border-bottom:1px solid var(--border-1);
+  height:300px;
+  padding:15px;
+}
+.luna .ltext p{
+  overflow:auto;
+  height:270px;
+  width:270px;
+  font:11px 'Tahoma';
+  color:var(--quote);
+  margin:0 auto;
+  padding-right:5px;
+  text-align:justify;
+  line-height:15px;
+}
+.luna .ldatos{
+  background:var(--bckg-2);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  padding:5px;
+  box-sizing:border-box;
+  height:88px;
+}
+.luna .ldatos m{
+  flex-grow:1;
+  font:9px 'Calibri';
+  text-transform:uppercase;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-shadow:1px 1px 0 rgba(0,0,0,0.2);
+  background:var(--accent-1);
+  border:1px solid rgba(0,0,0,0.2);
+  color:var(--title);
+  font-weight:900;
+  padding:3px;
+  margin:5px;
+  letter-spacing:1px;
+  align-self:stretch;
+}
+.luna .ltext strong, .luna .ltext b {
+  color:var(--accent-1);
+}
+.luna .ltext em, .luna .ltext i {
+  color:var(--accent-2);
+}
+@font-face {
+font-family: "Bonjour";
+src: url('https://dl.dropbox.com/s/r63iy5zfh0vnvjv/Bonjour.ttf');
+format("truetype");
+}
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color:#aaa;
+}
+.luna + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

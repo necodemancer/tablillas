@@ -1,0 +1,80 @@
+.natalia {
+  background: var(--accent) var(--fondo);
+  background-size: cover;
+  background-blend-mode: var(--blend-mode);
+  width: 320px;
+  height: 200px;
+  margin: 0 auto;
+  outline: var(--border);
+  outline-offset: -6px;
+}
+.ntflex,
+.ntlinks a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.ntimg {
+  width: 100px;
+  height: 100px;
+  padding: 5px;
+  border-radius: 100%;
+  border: var(--border);
+}
+.ntimg n {
+  background: var(--icon);
+  width: 100px;
+  height: 100px;
+  display: block;
+  border-radius: 100%;
+}
+.ntdata {
+  width: 120px;
+  margin-left: 20px;
+  flex-direction: column;
+  color: var(--txt);
+}
+.ntdata > * {
+  align-self: stretch;
+  text-shadow: var(--shadow);
+}
+.ntdata h {
+  font: 18px "Poppins";
+  font-weight: 700;
+  font-style: italic;
+}
+.ntdata m {
+  font: 8px "Roboto";
+  text-transform: uppercase;
+  text-align: justify;
+  text-align-last: center;
+  margin-bottom: 5px;
+}
+.ntlinks a {
+  margin: 0 2px;
+  width: 25px;
+  height: 25px;
+  background: var(--accent);
+  border-radius: 100%;
+  text-decoration: none;
+  text-shadow: var(--shadow);
+  font-size: 12px;
+  color: var(--txt);
+}
+.ncredit {
+  width:300px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color: #aaa;
+}
+.natalia + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@1,700&family=Roboto&display=swap");

@@ -1,0 +1,140 @@
+.apollo {
+  background: var(--bckg1);
+  border: var(--border1);
+  border-radius: 40px;
+  overflow: hidden;
+  width: 250px;
+  height: 500px;
+  margin: 10px auto;
+}
+.apollo input, .apollo br {
+  display: none;
+}
+.apollo .aptxt br {
+  display: block;
+}
+.apimg1, .apicon1, .aptxt1 {
+  --apoaccent: var(--group1);
+}
+.apimg2, .apicon2, .aptxt2 {
+  --apoaccent: var(--group2);
+}
+.apimg3, .apicon3, .aptxt3 {
+  --apoaccent: var(--group3);
+}
+.apimg4, .apicon4, .aptxt4 {
+  --apoaccent: var(--group4);
+}
+.apollo .ap3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bckg2);
+  border: var(--border1);
+  border-radius: 40px;
+  margin: 10px;
+  padding: 8px;
+}
+.apollo .ap3 label {
+  margin-right: 8px;
+  cursor: pointer;
+}
+.apollo .apicon {
+  width: 45px;
+  height: 45px;
+  background-color: #000;
+  background-blend-mode: var(--blendmode);
+  border-radius: 20px;
+  transform: scale(1);
+  transition: ease 0.6s;
+  background-size:cover;
+}
+.apollo .apicon:hover {
+  transform: scale(1.1);
+}
+.apollo .ap3 label:last-of-type {
+  margin-right: 0;
+}
+.apollo .ap1 {
+  width: 300px;
+  margin-left: -25px;
+  height: 250px;
+  overflow: hidden;
+  border-radius: 0 0 80px 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.apollo .ap1 .apimg {
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  opacity: 0;
+  transition: ease 1s;
+  background-color: var(--apoaccent);
+  background-blend-mode: var(--blendmode);
+  background-size:cover;
+}
+.apollo .ap2 {
+  position:relative;
+  height:137px;
+  margin: 20px 15px 20px 20px;
+}
+.aptxt {
+  text-align: justify;
+  height: 137px;
+  overflow: auto;
+  padding-right: 5px;
+  font: 10px "Roboto";
+  position:absolute;
+  opacity:0;
+  transition: ease 1s;
+  z-index:0;
+}
+.aptxt::selection {
+  background:var(--apoaccent);
+  color:white;
+}
+.aptxt strong, .aptxt b {
+  color:var(--apoaccent);
+}
+.aptxt::-webkit-scrollbar {
+  width:1px;
+  background:var(--bckg1);
+}
+.aptxt::-webkit-scrollbar-track{
+  background:var(--bckg1);
+}
+.aptxt::-webkit-scrollbar-thumb{
+  background:var(--apoaccent);
+}
+.apollo input#ap1:checked ~ .ap1 .apimg1, .apollo input#ap2:checked ~ .ap1 .apimg2, .apollo input#ap3:checked ~ .ap1 .apimg3, .apollo input#ap4:checked ~ .ap1 .apimg4 {
+  opacity: 1;
+}
+.apollo input#ap1:checked ~ .ap3 .apicon1, .apollo input#ap2:checked ~ .ap3 .apicon2, .apollo input#ap3:checked ~ .ap3 .apicon3, .apollo input#ap4:checked ~ .ap3 .apicon4 {
+  background: var(--apoaccent);
+  transform:scale(1.1);
+}
+
+.apollo input#ap1:checked ~ .ap2 .aptxt1, .apollo input#ap2:checked ~ .ap2 .aptxt2, .apollo input#ap3:checked ~ .ap2 .aptxt3, .apollo input#ap4:checked ~ .ap2 .aptxt4 {
+  opacity:1;
+  z-index:1;
+}
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color: #aaa;
+}
+.apollo + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

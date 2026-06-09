@@ -1,0 +1,96 @@
+﻿.nott {
+  width: 372px;
+  height: 202px;
+  border: 1px solid var(--border);
+  margin: 10px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  background: var(--bckg-1);
+}
+.nott br{
+  display:none;
+}
+.n1 {
+  background: var(--bckg-2);
+  border-bottom: 1px solid var(--border);
+  width: 372px;
+  height: 162px;
+  padding: 10px;
+  box-sizing: border-box;
+}
+.n11 {
+  width: 350px;
+  height: 140px;
+  border: 1px solid var(--border);
+}
+.n2 {
+  height: 40px;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bckg-3);
+  border-right: 1px solid var(--border);
+  box-sizing: border-box;
+  font-size: 10px;
+}
+.n2 a {
+  margin-right: 10px;
+  background: var(--acento-1);
+  color: var(--link);
+  text-shadow: 1px 1px 0 var(--acento-2), 1px -1px 0 var(--acento-2),
+    -1px 1px 0 var(--acento-2), -1px -1px 0 var(--acento-2);
+  width: 20px;
+  height: 20px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid var(--acento-2);
+  border-radius: 2px;
+  text-decoration: none !important;
+  transition: 0.75s ease;
+  transform: rotate(0deg);
+}
+.n2 a:last-of-type {
+  margin-right: 0;
+}
+.n2 a:nth-of-type(odd):hover {
+  transform: rotate(15deg);
+}
+.n2 a:nth-of-type(even):hover {
+  transform: rotate(-15deg);
+}
+.n3 {
+  flex-grow: 1;
+  padding: 15px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  box-sizing: border-box;
+  height: 40px;
+  font: 10px "Calibri";
+  text-transform: uppercase;
+  font-weight: 900;
+  color: var(--acento-2);
+  text-shadow: 1px 1px 0px var(--link), 1px -1px 0px var(--link),
+    -1px 1px 0px var(--link), -1px -1px 0px var(--link);
+}
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color: #aaa;
+}
+.nott + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

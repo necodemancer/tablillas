@@ -1,0 +1,210 @@
+.darkthoughts, .darkthoughts label, .dtheader, .dtheader>span, .darkthoughts .dtcont {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.darkthoughts {
+  width:500px;
+  height:calc((var(--icons) * 100px) + (10px * var(--icons) - 10px));
+  padding:20px;
+  margin:10px auto;
+  background:var(--bckg);
+  border:var(--border1);
+  color:var(--text);
+}
+
+.darkthoughts input, .darkthoughts br {
+  display:none;
+}
+
+.darkthoughts label {
+  position:relative;
+  width:100px;
+  height:100px;
+  border:var(--border3);
+  overflow:hidden;
+  box-sizing:border-box;
+  margin-bottom:10px;
+  transition:ease .75s;
+  outline:var(--border3);
+  outline-offset:-1px;
+  cursor:pointer;
+}
+
+.darkthoughts label:last-of-type {
+  margin-bottom:0;
+}
+
+.darkthoughts .dtleft {
+  background:var(--bckg);
+  border-right:var(--border3);
+  padding:20px;
+  margin:-20px 0 -20px -20px;
+}
+
+.darkthoughts .dtleft img {
+  width:100px;
+  height:100px;
+  object-fit:cover;
+  object-position:center;
+  position:absolute;
+  filter:var(--filter-img1);
+}
+
+.darkthoughts .dtleft i {
+  position:absolute;
+  z-index:4;
+  color:white;
+  font-size:30px;
+  text-shadow:1px 1px var(--bckg), -1px 1px var(--bckg), 1px -1px var(--bckg), -1px -1px var(--bckg), 0px 1px var(--bckg), 0px -1px var(--bckg), 1px 0px var(--bckg), -1px 0px var(--bckg);
+  opacity:1;
+  transition: ease .75s;
+}
+
+.darkthoughts .dtright {
+  height:calc((var(--icons) * 100px) + (10px * var(--icons) - 10px) + 40px );
+  position:relative;
+  width:400px;
+  overflow:hidden;
+  transition:ease .75s;
+  background-size:cover;
+  background-position:center;
+  margin:-20px -20px -20px 0;
+  padding:20px;
+  box-sizing:border-box;
+}
+
+.darkthoughts .dtcont {
+  position:absolute;
+  top:calc((var(--icons) * 100px) + (10px * var(--icons) - 10px) + 40px);
+  transition:ease .75s;
+  background:var(--tbckg);
+  flex-direction:column;
+  height:calc(100% - 40px);
+  width:calc(100% - 40px);
+  left:20px;
+  backdrop-filter:var(--filter-bckg);
+  box-sizing:border-box;
+  padding:10px 20px 20px;
+  border:var(--border3);
+}
+
+.darkthoughts .dttext{
+  overflow-y:auto;
+  overflow-x:hidden;
+  text-align:justify;
+  font:13px 'Roboto';
+  line-height:15px;
+  padding-right:5px;
+  margin-right:-5px;
+}
+
+.darkthoughts .dttext br{
+  display:inline;
+}
+
+.darkthoughts .dttext::-webkit-scrollbar {
+  width:1px;
+}
+
+
+.darkthoughts .dttext::-webkit-scrollbar-thumb {
+  background:var(--accent);
+}
+
+.darkthoughts input#dt1:checked ~ .dtright .dtc1, .darkthoughts input#dt2:checked ~ .dtright .dtc2, .darkthoughts input#dt3:checked ~ .dtright .dtc3, .darkthoughts input#dt4:checked ~ .dtright .dtc4, .darkthoughts input#dt5:checked ~ .dtright .dtc5 {
+  top:20px;
+}
+
+.darkthoughts input#dt1:checked ~ .dtleft label[for="dt1"], .darkthoughts input#dt2:checked ~ .dtleft label[for="dt2"], .darkthoughts input#dt3:checked ~ .dtleft label[for="dt3"], .darkthoughts input#dt4:checked ~ .dtleft label[for="dt4"], .darkthoughts input#dt5:checked ~ .dtleft label[for="dt5"] {
+  border:var(--border2);
+  outline-offset:-5px;
+}
+
+.darkthoughts input#dt1:checked ~ .dtleft label[for="dt1"] img, .darkthoughts input#dt2:checked ~ .dtleft label[for="dt2"] img, .darkthoughts input#dt3:checked ~ .dtleft label[for="dt3"] img, .darkthoughts input#dt4:checked ~ .dtleft label[for="dt4"] img, .darkthoughts input#dt5:checked ~ .dtleft label[for="dt5"] img {
+  filter:var(--filter-img2);
+}
+
+.darkthoughts input#dt1:checked ~ .dtleft label[for="dt1"] i, .darkthoughts input#dt2:checked ~ .dtleft label[for="dt2"] i, .darkthoughts input#dt3:checked ~ .dtleft label[for="dt3"] i, .darkthoughts input#dt4:checked ~ .dtleft label[for="dt4"] i, .darkthoughts input#dt5:checked ~ .dtleft label[for="dt5"] i{
+  opacity:0;
+}
+
+.darkthoughts input#dt1:checked ~ .dtright {
+  background-image:var(--bckg-img1);
+}
+
+.darkthoughts input#dt2:checked ~ .dtright {
+  background-image:var(--bckg-img2);
+}
+
+.darkthoughts input#dt3:checked ~ .dtright {
+  background-image:var(--bckg-img3);
+}
+
+.darkthoughts input#dt4:checked ~ .dtright {
+  background-image:var(--bckg-img4);
+}
+
+.darkthoughts input#dt5:checked ~ .dtright {
+  background-image:var(--bckg-img5);
+}
+
+.darkthoughts .dtheader {
+  flex-direction:column;
+  width:100%;
+}
+
+.darkthoughts .dtheader>span {
+  border-bottom:var(--border3);
+  border-top:var(--border3);
+  margin: 10px -20px 20px;
+  width:calc(100% + 40px);
+  font:10px 'Roboto';
+  text-transform:uppercase;
+  font-weight:700;
+  background:var(--tbckg2);
+}
+
+.darkthoughts .dtheader em {
+  flex-grow:1;
+  align-self:stretch;
+  border-right:var(--border3);
+  text-align:center;
+  font-style:normal;
+  padding:10px;
+}
+
+.darkthoughts .dtheader em:last-of-type {
+  border-right:0;
+}
+
+.darkthoughts .dtheader strong {
+  font:28px 'Vidaloka';
+  text-transform:uppercase;
+  color:var(--title);
+  width:100%;
+  text-align:left;
+}
+
+.darkthoughts .dttext b, .darkthoughts .dttext strong, .darkthoughts .dttext i, .darkthoughts .dttext em, .darkthoughts .dttext a {
+  color:var(--accent);
+}
+
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color:#aaa;
+}
+.darkthoughts + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

@@ -1,0 +1,259 @@
+.markiplier {
+  width:530px;
+  height:400px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin:20px auto;
+  font-family:'Roboto';
+}
+.markiplier *::selection {
+  background:var(--accent1);
+  color:var(--txt2);
+}
+.markiplier > * {
+  flex-shrink:0;
+  height:400px;
+}
+.markiplier br {
+  display:none;
+}
+.markiplier .mkprof p br {
+  display:block;
+}
+.markiplier .mk2 {margin:0 10px;}
+.markiplier .mk1 > * {
+  width:160px;
+}
+.markiplier .mk2 > * {
+  width:150px;
+}
+.markiplier .mk3 > * {
+  width:200px;
+}
+.markiplier .mkbox {
+  background:var(--bckg1);
+  box-shadow:var(--shadow);
+  border-radius:var(--radius);
+  box-sizing:border-box;
+  border:var(--border);
+  color:var(--txt1);
+}
+.markiplier .mkbox.mkfeed {
+  height:400px;
+  overflow:hidden;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  padding:10px;
+}
+.markiplier .mkbox.mkcount{
+  height:150px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  box-sizing:border-box;
+  padding:20px;
+}
+.markiplier .mkbox.mkcount{
+  height:150px;
+}
+.markiplier .mkbox.mkimg{
+  height:240px;
+  margin-top:10px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font:10px 'Raleway';
+  box-sizing:border-box;
+  padding:10px;
+  flex-direction:column;
+}
+.markiplier .mkbox.mkprof{
+  height:290px;
+  box-sizing:border-box;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-direction:column;
+  padding:30px 10px;
+  position:relative;
+  text-align:center;
+}
+.markiplier > .mk1 > a {
+  text-decoration:none;
+}
+.markiplier .mkbox.mksoc{
+  height:100px;
+  margin-top:10px;
+  width:160px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font:12px 'Raleway';
+  box-sizing:border-box;
+  padding:20px;
+  text-decoration:none;
+}
+.markiplier .mkbox.mksoc, .markiplier .mkbox.mkcount {
+  background:var(--bckg2);
+  color:var(--txt2);
+}
+.markiplier .mkbox.mkfeed:before {
+  content:"";
+  position:absolute;
+  left:-100px;
+  bottom:-180px;
+  background:var(--bckg2);
+  height:400px;
+  width:400px;
+  transform:rotate(-45deg);
+}
+.markiplier .mkbox .mkimg {
+  width:85px;
+  height:85px;
+  background-size:100%;
+  background-position:center;
+  border-radius:var(--radius);
+  position:relative;
+  margin-bottom:10px;
+  transition:ease 1s;
+  box-shadow:var(--shadow2);
+}
+.markiplier .mkbox .mkimg:nth-of-type(odd){
+  margin-right:10px;
+}
+.markiplier .mkbox .mkimg:last-of-type, .markiplier .mkbox .mkimg:nth-last-of-type(2){
+  margin-bottom:0;
+}
+.markiplier .mkbox .mkimg:hover, .markiplier .mkbox .mkimage:hover {
+  background-size:var(--imgzoom);
+  background-position:var(--imgzoomposition);
+}
+.markiplier .mkbox .mkico {
+  width:var(--iconwidth);
+  height:var(--iconheight);
+  margin:0 auto;
+  border-radius:var(--radiusicon);
+  box-shadow:var(--shadow2);
+  background-position:center;
+  background-size:cover;
+  position:relative;
+  z-index:1;
+}
+.markiplier .mkprof h {
+  font:14px 'Raleway';
+  margin:20px auto 10px;
+  display:block;
+  position:relative;
+  z-index:1;
+}
+.markiplier .mkprof h strong {
+  color:var(--accent1);
+}
+.markiplier .mkprof p {
+  margin:0 auto;
+  font-size:11px;
+  text-align:justify;
+  text-align-last:center;
+  padding:0 10px;
+  position:relative;
+  z-index:1;
+}
+.markiplier .mkprof:after {
+  content:var(--honeybckg);
+  position:absolute;
+  bottom:20px;
+  color:var(--accent2);
+  font:100px 'honeybee';
+}
+.markiplier .mkbox.mksoc em{
+  margin-right:10px;
+  font-size:30px;
+  transition:0.2s ease;
+  transform:scale(1) rotate(0deg);
+}
+.markiplier .mkbox .mksoctxt{
+  text-align:center;
+}
+.markiplier .mkbox.mksoc:hover em {
+  transform:scale(1.2) rotate(-10deg);
+}
+.markiplier .mkcount > div {
+  background:var(--accent1);
+  width:100%;
+  height:100%;
+  border-radius:var(--radiusicon);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  position:relative;
+}
+.markiplier .mkcount em {
+  position:absolute;
+  right:0;
+  top:0;
+  font-size:60px;
+  color:var(--accent2);
+}
+.markiplier .mkcount strong {
+  font:20px 'Raleway';
+  position:relative;
+  text-shadow:1px 1px var(--accent1), -1px 1px var(--accent1), -1px -1px var(--accent1), 1px -1px var(--accent1);
+}
+.markiplier .mkcount span {
+  font:10px 'Raleway';
+}
+.markiplier .mkimg .mkimage{
+  background-size:100%;
+  background-position:center;
+  width:130px;
+  height:160px;
+  flex-shrink:0;
+  box-shadow:var(--shadow);
+  border-radius:var(--radius);
+  transition:ease 1s;
+  margin-bottom:10px;
+}
+.markiplier .mkimg .mkdata {
+  display:flex;
+  justify-content:left;
+  align-items:center;
+  width:100%;
+  flex-grow:1;
+  box-sizing:border-box;
+  padding:5px;
+}
+.markiplier .mkimg em {
+  color:var(--accent1);
+  font-size:25px;
+  flex-shrink:0;
+  margin-right:10px;
+  transform:rotateY(-180deg);
+}
+.markiplier .mkimg p {
+  margin:0 auto;
+  flex-grow:1;
+  text-align:justify;
+  max-height:30px;
+  overflow:hidden;
+}
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color:#aaa;
+}
+.markiplier + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

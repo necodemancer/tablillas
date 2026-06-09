@@ -1,0 +1,116 @@
+.happyplace {
+  width:520px;
+  height:250px;
+  margin:10px auto;
+  border:1px solid var(--border);
+  background:var(--bckg2);
+  color:var(--txt);
+  font:11px 'Roboto', sans-serif;
+}
+.happyplace br {
+  display:none;
+}
+.happyplace p br {
+  display:block;
+}
+.happyplace, .happyplace div, .happyplace h {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.happyplace > div {
+  flex-shrink:0;
+}
+.happyplace .hp1{
+  width:200px;
+  height:250px;
+  border-right:1px solid var(--border);
+  box-sizing:border-box;
+  flex-direction:column;
+}
+.happyplace .hp1 em {
+  font-size:40px;
+  color:var(--accent);
+}
+.happyplace .hp1 p {
+  font-size:10px;
+  text-align:justify;
+  text-align-last:justify;
+  margin:10px 10px 0;
+  width:140px;
+  height:78px;
+  overflow:hidden;
+}
+.happyplace .hp2{
+  width:320px;
+  height:250px;
+  overflow:hidden;
+  position:relative;
+}
+.happyplace .hp2 > div {
+  position:absolute;
+}
+.happyplace .hpimg {
+  background-image:var(--img);
+  background-position:center;
+  background-size:cover;
+  width:320px;
+  height:250px;
+}
+.happyplace .hptext {
+  background:var(--bckg1);
+  top:30px;
+  left:30px;
+  bottom:30px;
+  flex-direction:column;
+  right:30px;
+  border:1px solid var(--border);
+  box-sizing:border-box;
+  transition:1s ease;
+  transform:scale(0);
+}
+.happyplace .hptext h {
+  background:var(--accent);
+  width:100%;
+  flex-shrink:0;
+  color:var(--title);
+  outline:1px solid var(--accent);
+  font-size:8px;
+  text-transform:lowercase;
+  font-style:italic;
+  padding:10px;
+  box-sizing:border-box;
+  letter-spacing:1px;
+  text-shadow:1px 1px rgba(0,0,0,0.2);
+}
+.happyplace .hptext p {
+  margin:10px 5px 10px 10px;
+  flex-grow:1;
+  align-self:stretch;
+  box-sizing:border-box;
+  overflow:auto;
+  text-align:justify;
+  padding-right:5px;
+}
+.happyplace p strong, .happyplace p em, .happyplace p a, .happyplace p b, .happyplace p i {
+  color:var(--accent);
+}
+.happyplace:hover .hptext{
+  transform:scale(1);
+}
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color:#aaa;
+}
+.happyplace + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

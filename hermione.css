@@ -1,0 +1,220 @@
+﻿.hermione{
+  background:var(--bckg-1);
+  margin: 10px auto;
+  width:500px;
+  border:10px solid var(--border-1);
+  outline:1px solid var(--border-2);
+  box-sizing:border-box;
+}
+.hermione br{
+  display:none;
+}
+.hermione .hbody > div br{
+  display:block;
+}
+.hermione .hbody{
+  position:relative;
+  height:350px;
+  padding:10px;
+  border:1px solid var(--border-2);
+  border-bottom:0;
+  overflow:hidden;
+}
+.hermione .hbody > div{
+  position:absolute;
+  width:460px;
+  top:-352px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  height:350px;
+  transition:1s ease;
+  background:var(--bckg-1);
+}
+.hermione .hbody > div > h{
+  background:var(--accent-1);
+  color:var(--shadow);
+  text-shadow:1px 1px var(--accent-2), -1px 1px var(--accent-2), 1px -1px var(--accent-2), -1px -1px var(--accent-2);
+  width:80px;
+  height:80px;
+  font-size:25px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  border-radius:100%;
+  position:absolute;
+  top:-35px;
+  left:-35px;
+  box-sizing:border-box;
+  padding:10px 0 0 10px;
+}
+.hermione .hbody > div > h i:before{
+  line-height:80px;
+}
+.hbody .himg{
+  width:250px;
+  height:350px;
+  margin-right:10px;
+  border:5px solid var(--border-1);
+  box-sizing:border-box;
+  outline:1px solid var(--accent-1);
+}
+.hbody .htext{
+  width:198px;
+  text-align:center;
+  max-height:400px;
+  overflow:hidden;
+}
+.hbody .htext h{
+  font:120px 'Signerica';
+  font-weight:700;
+  margin-bottom:-80px;
+  margin-top:-20px;
+  display:block;
+  color:transparent;
+  -webkit-text-stroke: 1px var(--accent-1);
+}
+.hbody .htext p{
+  margin: 0 auto;
+  text-align:justify;
+  text-align-last:justify;
+  font:11px 'Times New Roman';
+  width:140px;
+  max-height:130px;
+  color:var(--txt);
+  overflow:hidden;
+}
+.hermione .hheader {
+  background:var(--bckg-2);
+  border:1px solid var(--border-2);
+  padding:10px 15px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  height:40px;
+}
+.hermione .hheader h{
+  font:20px 'Montserrat';
+  font-weight:900;
+  line-height:25px;
+  text-transform:uppercase;
+  color:transparent;
+  -webkit-text-stroke: 1px var(--accent-2);
+}
+.hermione .hlinks{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.hermione .hlinks label{
+  text-decoration:none!important;
+  margin-left:10px;
+  background:var(--accent-1);
+  color:var(--shadow);
+  text-shadow:1px 1px var(--accent-2), -1px 1px var(--accent-2), 1px -1px var(--accent-2), -1px -1px var(--accent-2);
+  border:1px solid var(--accent-2);
+  height:30px;
+  width:30px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:15px;
+  border-radius:100%;
+  transition:1s ease;
+  transform: scaleX(1);
+  cursor:pointer;
+  padding:0px;
+}
+.hermione .hlinks i:before{
+  line-height:30px!important;
+}
+.henv{
+  height:350px;
+  width:458px;
+  overflow:auto;
+  font:11px 'Times New Roman';
+  line-height:20px;
+}
+.hermione h1:first-of-type{
+  margin-top:0;
+}
+.hermione h1{
+  text-align:center;
+  margin:10px 10px 5px;
+  border-bottom:1px solid var(--border-2);
+  font:30px 'Montserrat';
+  color:transparent;
+  -webkit-text-stroke: 1px var(--accent-2);
+}
+.henv a {
+  color:var(--accent-2);
+  text-transform:uppercase;
+  font-weight:700;
+}
+.hermione input{
+  display:none;
+}
+.hermione input#h1:checked ~ .hbody .h1, .hermione input#h2:checked ~ .hbody .h2, .hermione input#h3:checked ~ .hbody .h3, .hermione input#h4:checked ~ .hbody .h4 {
+top:10px;
+}
+.hermione input#h1:checked ~ .hheader label[for="h1"], .hermione input#h2:checked ~ .hheader label[for="h2"], .hermione input#h3:checked ~ .hheader label[for="h3"], .hermione input#h4:checked ~ .hheader label[for="h4"] {
+background:var(--accent-2);
+}
+.hermione *::-webkit-scrollbar{
+  width:5px;
+  height:5px;
+}
+.hermione *::-webkit-scrollbar-track{
+  background:var(--accent-1);
+  border:2px solid var(--bckg-1);
+}
+.hermione *::-webkit-scrollbar-thumb{
+  background:var(--accent-2);
+  border:1px solid var(--bckg-1);
+}
+.hermione .hbody > div > h{
+  animation: pulse1 2s infinite;
+}
+.hermione .hlinks label:hover{
+  animation: pulse 1s infinite;
+}
+.postbody .hermione .h3 {margin: 0;border-bottom: 0;}
+@keyframes pulse {
+0% {
+    transform: scaleX(1);
+}
+50% {
+    transform: scale3d(1.2,1.2,1.2);
+}
+100% {
+    transform: scaleX(1);
+}
+}
+@keyframes pulse1 {
+0% {
+    transform: scaleX(1) rotate(15deg);
+}
+50% {
+    transform: scale3d(1.2,1.2,1.2) rotate(15deg);
+}
+100% {
+    transform: scaleX(1) rotate(15deg);
+}
+}
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color: #aaa;
+}
+.hermione + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

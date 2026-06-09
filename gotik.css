@@ -1,0 +1,145 @@
+@font-face {
+font-family: "Westminster";
+src: url('https://dl.dropbox.com/s/c77rp3g1nbhproe/Westminster.otf');
+format("opentype");
+}
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+.gotik {
+  margin:10px auto;
+  background:var(--bckg1);
+  border:var(--border1);
+  padding:20px;
+  width:450px;
+  font:12px 'Open Sans';
+  color:var(--text1);
+}
+
+.gotik .gkbody {
+  border:var(--border1);
+  background-image:var(--bckg2);
+  background-size:cover;
+  background-position:center;
+  padding:10px;
+}
+
+.gotik .gkimg {
+  height:250px;
+  border:1px solid var(--border2);
+  background-size:cover;
+  background-position:center;  
+  box-sizing:border-box;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.gotik .gkimg strong {
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:var(--title);
+  font:var(--title-size) 'Westminster';
+  height:var(--title-size);
+  margin-top:calc(var(--title-size)/2);
+  margin-left:-3px;
+  margin-right:-3px;
+}
+
+.gotik .gkimg strong:before, .gotik .gkimg strong:after {
+  content:"";
+  height:1px;
+  width:calc(50% + 15px);
+  position:absolute;
+  background:var(--border2);
+}
+
+.gotik .gkimg strong:before {
+  top:-2px;
+  left:-9px;
+  animation: slide1 3s infinite;
+}
+
+.gotik .gkimg strong:after {
+  top:calc(var(--title-size)/2);
+  right:-9px;
+  animation: slide2 3s infinite;
+}
+
+.gotik .gktext {
+  text-align:justify;
+}
+
+.gotik::selection, .gotik *::selection {
+  background:var(--accent);
+  color:var(--title);
+}
+
+.gotik .gktext strong, .gotik .gktext b, .gotik .gktext i, .gotik .gktext em, .gotik .gktext a {
+  color:var(--accent);
+}
+
+.gotik .gkbox {
+  background:var(--bckg3);
+  padding:20px;
+  margin-top:10px;
+  border:var(--border1);
+}
+
+.gotik .gkdata {
+  background:var(--bckg1);
+  margin:20px -20px -20px;
+  padding:10px;
+  font-weight:700;
+  text-transform:uppercase;
+  font-size:9px;
+  color:var(--text2);
+  letter-spacing:1px;
+  border-top:var(--border1);
+}
+
+.gotik br { display:none; }
+
+.gotik .gktext br { display:block; }
+
+@keyframes slide1 {
+  0% {
+    left:-9px;
+  }
+  50% {
+    left:209px;
+  }
+  100% {
+    left:-9px;
+  }
+}
+
+@keyframes slide2 {
+  0% {
+    right:-9px;
+  }
+  50% {
+    right:209px;
+  }
+  100% {
+    right:-9px;
+  }
+}
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color: #aaa;
+}
+.gotik + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

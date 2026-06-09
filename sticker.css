@@ -1,0 +1,198 @@
+.fashionstore {
+ display:flow-root;
+ overflow:hidden;
+ width:375px;
+ margin:10px auto;
+ font:12px 'Roboto';
+ color:var(--text1);
+ background:var(--bckg1);
+ border-radius:var(--bradius);
+}
+
+.fashionstore .fsheader {
+ margin:20px;
+ font:50px 'Bebas Neue';
+ text-align:right;
+ color:var(--title);
+ text-shadow:-5px 5px var(--accent1);
+}
+
+.fashionstore .fsdesc {
+ margin:20px;
+}
+
+.fashionstore .fsdesc p {
+ text-align:justify;
+}
+
+.fashionstore .fsdesc>a {
+ background:var(--accent1);
+ border-radius:999px;
+ padding:8px 20px;
+ font:18px 'Bebas Neue';
+ text-transform:uppercase;
+ width:fit-content;
+ margin:10px auto 0 0;
+ display:block;
+ color:var(--title);
+ text-decoration:none;
+ position:relative;
+ isolation:isolate;
+ overflow:hidden;
+ transition: .3s;
+}
+
+.fashionstore .fsdesc>a:before {
+ content:'';
+ background:var(--bckg2);
+ width:140%;
+ height:140%;
+ position:absolute;top:140%;
+ left:-10%;
+ z-index:-1;
+ transform:rotate(10deg);
+ transition: .3s;
+}
+
+.fashionstore .fsdesc>a:hover:before {
+ top:-15%;
+}
+
+.fashionstore .fsdesc>a:hover {
+ color:var(--accent1);
+}
+
+.fashionstore .fstienda {
+ border-radius:var(--bradius) var(--bradius) 0 0;
+ background:var(--bckg2);
+ color:var(--text2);
+ padding:20px;
+}
+
+.fashionstore p {
+ margin:0;
+}
+
+.fashionstore .fsitem {
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ margin-top:20px;
+}
+
+.fashionstore .fsimg {
+ width:70px;
+ height:70px;
+ border-radius:100%;
+ flex-shrink:0;
+ margin-right:45px;
+ background:var(--acento2);
+ position:relative;
+ display:flex;
+ justify-content:flex-start;
+ align-items:flex-end;
+ isolation:isolate;
+}
+
+.fashionstore .fsimg:before {
+ content:'';
+ display:block;
+ position:absolute;
+ inset:-10px;
+ z-index:-1;
+ border-radius:100%;
+ box-sizing:border-box;
+ border:10px solid var(--acento1);
+ opacity:0;
+ margin-left:1px;
+ margin-top:1px;
+}
+
+.fashionstore .fsitem:hover .fsimg:before {
+ opacity:.5;
+ animation:pulsing 3s infinite;
+}
+
+.fashionstore .fsimg b {
+ display:block;
+ overflow:hidden;
+ border-radius:0% 0 35% 50%;
+ width:85px;
+ height:85px;
+ position:absolute;
+ left:-3px;
+ bottom:-1px;
+}
+
+.fashionstore .fsimg img {
+ width:75px;
+ height:75px;
+ object-fit:cover;
+ object-position:center;
+ display:block;
+ position:relative;
+ top:8px;
+ left:0;
+}
+
+.fashionstore .fsitem:hover .fsimg img {
+ animation:jumping 1.5s infinite alternate;
+}
+
+.fashionstore .fsdata b {
+ font:25px 'Bebas Neue';
+ color:var(--acento1);
+ display:block;
+ text-align:right;
+}
+
+.fashionstore .fsdata p {
+ text-align:justify;
+ text-align-last:right;
+}
+
+.fashionstore .fsitem:first-of-type { margin-top:0; }
+
+.fashionstore br { display:none; }
+.fashionstore p br { display:inline; }
+
+.ncredit {
+ width: 400px;
+ text-align: center;
+ margin: 0 auto;
+ display: block;
+ font-size: 10px;
+ text-decoration: none;
+ font: 8px verdana;
+ color:#aaa;
+}
+.fashionstore + br + .ncredit {
+ margin-top: -15px;
+}
+.ncredit:before {
+ content: "©";
+}
+
+@keyframes pulsing {
+ 0% {
+  inset:-10px;
+  border-width:10px;
+  opacity:.5;
+ }
+ 50%, 100% {
+  inset:-30px;
+  border-width:30px;
+  opacity:0;
+ }
+}
+
+@keyframes jumping {
+ 0% {
+  top:8px;
+  left:0;
+ }
+ 15%, 100% {
+  top:0;
+  left:8px;
+ }
+}

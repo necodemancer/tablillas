@@ -1,0 +1,246 @@
+.bullet {
+  background:var(--bckg1);
+  width:400px;
+  margin:10px auto;
+  border-block:5px solid var(--accent);
+  color:var(--text);
+  font:11px 'Roboto';
+}
+
+.bullet br {
+  display:none;
+}
+
+.bullet .bltext br { display:inline; }
+
+.bullet .blheader, .bullet .blstats, .bullet .blbarras, .bullet .blhdata, .bullet .blstats span {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.bullet .blheader, .bullet .blstats, .bullet .blbarras { border-bottom:var(--border1); }
+
+.bullet .blheader {
+  background:var(--bckg1);
+  justify-content:flex-start;
+  padding:10px;
+  height:90px;
+  isolation:isolate;
+  position:relative;
+  overflow:hidden;
+}
+
+.bullet .blheader span {
+  position:absolute;
+  right:-20px;
+  bottom:-20px;
+  font-size:120px;
+  color:var(--accent);
+  opacity:.25;
+  z-index:-1;
+}
+
+.bullet hr {
+  border:0;
+  margin:0 10px;
+  background:var(--accent);
+  height:5px;
+  border-radius: 0 0 999px 999px;
+}
+
+.bullet .blhicon {
+  width:80px;
+  height:80px;
+  border:5px solid var(--accent-t);
+  margin-right:20px;
+  overflow:hidden;
+  border-radius:100%;
+  isolation:isolate;
+  position:relative;
+  background:var(--bckg1);
+  background-clip: content-box;
+}
+
+.bullet .blhicon:before, .bullet .blhicon:after {
+  content:'';
+  position:absolute;
+  inset:0;
+  display:var(--normal-icon);
+}
+
+.bullet .blhicon:before {
+  z-index:-1;
+  background:var(--image);
+  mix-blend-mode:var(--blendmode1);
+}
+
+.bullet .blhicon:after {
+  z-index:-1;
+  background:var(--image2);
+  mix-blend-mode:var(--blendmode2);
+}
+
+.bullet .blhicon img {
+  width:80px;
+  height:80px;
+  object-fit:cover;
+  object-position:center;
+  position:relative;
+  z-index:-3;
+  filter:var(--icon-filter);
+  border-radius:100%;
+}
+
+.bullet .blhdata {
+  flex-direction:column;
+  align-items:flex-start;
+  font-size:10px;
+}
+
+.bullet .blhdata b {
+  background:var(--accent);
+  border-radius:9999px;
+  padding:3px 10px;
+  margin-bottom:3px;
+  color:var(--title);
+}
+
+.bullet .blhdata i {
+  font-weight:700;
+  font-style:normal;
+}
+
+.bullet .blstats {
+  background:var(--bckg2);
+  padding:10px;
+}
+
+.bullet .blstats span {
+  flex-direction:column;
+  border-radius:10px;
+  width:100%;
+  border:var(--border2);
+  background:var(--bckg4);
+  flex-direction:column;
+  margin-right:10px;
+  padding:10px;
+  align-self:stretch;
+}
+
+.bullet .blstats b {
+  font-size:20px;
+  color:var(--accent);
+  font-weight:700;
+  font-style:italic;
+}
+
+.bullet .blstats i {
+  font-style:normal;
+  font-size:9px;
+  font-weight:700;
+  color:var(--title);
+}
+
+.bullet .blstats span:last-of-type {
+  margin-right:0;
+}
+
+.bullet .blbarras {
+  background:var(--bckg3);
+  flex-wrap:wrap;
+  padding:5px;
+}
+
+.bullet .blbox {
+  background:var(--bckg4);
+  padding:20px 15px 20px 20px;
+}
+
+.bullet .blbarra {
+  width:calc(50% - 2.5px);
+  height:17px;
+  flex-grow:1;
+  background:var(--bckg2);
+  margin-top:5px;
+  border:var(--border2);
+  border-radius:9999px;
+  overflow:hidden;
+  box-sizing:border-box;
+}
+
+.bullet .blbarra:nth-of-type(even) {
+  margin-left:5px;
+}
+
+.bullet .blbarra:nth-of-type(-n+2) {
+  margin-top:0;
+}
+
+.bullet .blbarra b {
+  height:100%;
+  width:calc((var(--actual)*100%)/var(--total));
+  background:var(--accent-t);
+  display:block;
+  min-width:15%;
+}
+
+.bullet .blbarra b:before {
+  counter-reset: actual var(--actual) total var(--total);  content:counter(actual)'/'counter(total);
+  color:var(--title);
+  font-size:10px;
+  line-height:15px;
+  margin-left:5px;
+  display:block;
+  text-transform:uppercase;
+}
+
+.bullet .blbarra:hover b:before {
+  content:attr(name);
+}
+
+.bullet .bltext {
+  text-align: justify;
+  line-height:16px;
+  max-height:100px;
+  overflow:auto;
+  padding-right:5px;
+}
+
+.bullet .bltext b, .bullet .bltext strong, .bullet .bltext i, .bullet .bltext em, .bullet .bltext a {
+  color:var(--accent);
+}
+
+.bullet .bltext .ra, .bullet .bltext .fas, .bullet .bltext .far, .bullet .bltext .fal, .bullet .bltext .fad, .bullet .bltext .cp {
+  font-size:10px;
+}
+
+.bullet *::-webkit-scrollbar {
+  width:2px;
+}
+
+.bullet *::-webkit-scrollbar-thumb {
+  background:var(--accent-t);
+}
+
+.bullet::selection, .bullet *::selection {
+  background:var(--accent-t);
+  color:var(--title);
+  text-shadow:none;
+}
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color:#aaa;
+}
+.bullet + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

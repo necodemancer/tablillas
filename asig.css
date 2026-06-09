@@ -1,0 +1,44 @@
+﻿.bsig{
+  width:250px;
+  overflow:hidden;
+  height:180px;
+  margin:10px auto;
+  position:relative;
+}
+.bsig1{
+  width:250px;
+  height:180px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:absolute;
+  right:250px;
+  transition:1s ease-in-out;
+}
+.bsig:hover .bsig1, .bsig:hover .bsig2, .bsig:hover .bsig3{
+  right:0;
+}
+.bsig2, .bsig3{
+  border-radius:100%;
+  margin:0 5px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+  right:250px;
+  transition:1s ease-in-out;
+  transition-delay:0.8s;
+}
+.bsig3{
+  font:22px playfair display;
+  font-weight:bold;
+  font-style:italic;
+  width:40px;
+  height:40px;
+}
+.bsig2{
+  font-size:10px;
+  text-decoration:none;
+  height:20px;
+  width:20px;
+}

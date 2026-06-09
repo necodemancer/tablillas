@@ -1,0 +1,139 @@
+.waves {
+  overflow:hidden;
+  width:400px;
+  margin:10px auto;
+  border-radius:10px;
+  padding:100px 0 80px;
+  position:relative;
+  border:1px solid var(--accent4-25);
+  color:var(--text);
+  font:12px 'Open Sans';
+  background:var(--bckg);
+}
+
+.waves svg {
+  width:100%;
+}
+
+.waves .wvtop, .waves .wvbot {
+  position:absolute;
+  left:0;
+  right:0;
+}
+
+.waves .wvtop {
+  top:0;
+}
+
+.waves .wvbot {
+  bottom:-10px;
+}
+
+.wvicon {
+  border-radius:100%;
+  width:84px;
+  height:84px;
+  padding:10px;
+  margin:0 auto 20px;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.wvicon:before {
+  content:"";
+  width:114px;
+  height:114px;
+  background: var(--accent1-25);
+  position:absolute;
+  border-radius:100%;
+  transition:ease .7s;
+}
+
+.waves:hover .wvicon:before{
+  animation: icon 2s infinite;
+}
+
+.wvicon img {
+  width:80px;
+  height:80px;
+  border-radius:100%;
+  border:5px solid var(--accent2-25);
+  z-index:2;
+}
+
+.wvhead {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+}
+
+.wvhead strong {
+  font:30px 'Poppins';
+  -webkit-text-stroke: 1px var(--accent);
+  color:transparent;
+  font-weight:900;
+  font-style:italic;
+  letter-spacing:-1.5px;
+  line-height:30px;
+}
+
+.wvhead em {
+  font-size:8px;
+  font-weight:700;
+  font-style:normal;
+  text-transform:uppercase;
+  margin-top:5px;
+}
+
+.wvtext {
+  padding:20px 40px;
+  text-align:justify;
+  line-height:16px;
+}
+
+.wvtext strong, .wvtext b, .wvtext em, .wvtext i, .wvtext a {
+  color:var(--accent);
+  text-decoration:none;
+}
+
+.waves::selection, .waves *::selection {
+  background:var(--accent);
+}
+
+.waves br { display:none; }
+
+.waves .wvtext br { display:block; }
+
+@keyframes icon {
+  0% {
+    transform:scale(1);
+  }
+  50% {
+    transform:scale(1.2);
+    background:transparent;
+  }
+  100% {
+    transform:scale(1);
+  }
+}
+
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color: #888;
+}
+.waves + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

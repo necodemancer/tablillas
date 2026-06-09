@@ -1,0 +1,212 @@
+.sappytunes {
+  width:500px;
+  margin:20px auto;
+  background:var(--bckg1);
+  border-radius:var(--bradius1);
+  color:var(--text);
+  overflow:hidden;
+}
+
+.sappytunes br, .sappytunes input, .sappytunes .stplaylist { display:none; }
+
+.sappytunes::selection, .sappytunes *::selection { background:var(--accent1);color:var(--title); }
+
+.sappytunes .sthead, .sappytunes .stsong, .sappytunes .sthright, .sappytunes .stimg, .sappytunes .stsong .stsinfo, .sappytunes .stsong > a {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.sappytunes .sthead {
+  justify-content:space-between;
+  padding:10px 10px 10px 25px;
+}
+
+.sappytunes .sthead>em {
+  font-size:20px;
+  color:var(--accent1);
+  background:var(--bckg3);
+  padding:10px;
+  border-radius:var(--bradius0);
+}
+
+.sappytunes .sthright span {
+  background:var(--bckg3);
+  border-radius:var(--bradius3);
+  padding:5px 10px;
+  font:10px 'Raleway';
+  text-transform:lowercase;
+  font-weight:700;
+  color:var(--accent1);
+  margin-right:20px;
+}
+
+.sthright img {
+  width:50px;
+  height:50px;
+  border-radius:var(--bradius2);
+  border:5px solid var(--bckg3);
+}
+
+.sappytunes .stimg {
+  width:455px;
+  height:455px;
+  border-radius:var(--bradius1);
+  margin-left:45px;
+  background-image:var(--img);
+  background-position:center;
+  background-size:cover;
+  border-top-right-radius:0;
+  border-bottom-right-radius:0;
+  margin-bottom:20px;
+}
+
+.sappytunes .stimg span {
+  text-align:center;
+  margin-bottom:20px;
+  color:var(--title);
+  font:45px 'Raleway';
+  font-weight:200;
+  font-style:italic;
+  text-shadow:var(--shadow-d);
+}
+
+.sappytunes .stbot {
+  background:var(--bckg2);
+  margin-right:100px;
+  display:block;
+  border-top-right-radius:var(--bradius2);
+  text-align:center;
+  font:10px 'Raleway';
+  font-weight:700;
+  letter-spacing:1px;
+  padding:10px;
+  color:var(--accent1);
+  cursor:pointer;
+}
+
+.sappytunes .stbot:before {
+  content:"SHOW SONGS";
+}
+
+.sappytunes input:checked ~ .stbot:before {
+  content:"HIDE SONGS";
+  color:var(--accent2);
+}
+
+.sappytunes input:checked ~ .stplaylist {
+   display:block;
+}
+
+.sappytunes .stplaylist {
+  background:var(--bckg2);
+  padding:20px 0 10px;
+}
+
+.sappytunes .stsong {
+  background:var(--bckg3);
+  padding:10px;
+  margin-bottom:20px;
+}
+
+.sappytunes .stsong:nth-of-type(odd) {
+  margin-left:40px;
+  border-top-left-radius:var(--bradius1);
+  border-bottom-left-radius:var(--bradius1);
+  padding-right:20px;
+}
+
+.sappytunes .stsong:nth-of-type(even) {
+  margin-right:40px;
+  flex-direction:row-reverse;
+  border-top-right-radius:var(--bradius1);
+  border-bottom-right-radius:var(--bradius1);
+  padding-left:20px;
+}
+
+.sappytunes .stsong img {
+  border-radius:var(--bradius2);
+  width:50px;
+  height:50px;
+  object-fit:cover;
+  object-position:center;
+  transition:ease .5s;
+  opacity:1;
+}
+
+.sappytunes .stsong > a {
+  position:relative;
+  width:50px;
+  height:50px;
+  text-decoration:none!important;
+  color:var(--title);
+}
+.sappytunes .stsong > a:before {
+  content:"\eb1f";
+  font:20px 'honeybee';
+  position:absolute;
+  opacity:0;
+  transition:ease .5s;
+  z-index:2;
+}
+
+.sappytunes .stsong > a:hover img {
+  opacity:.6;
+}
+
+.sappytunes .stsong > a:hover:before {
+  opacity:1;
+}
+
+.sappytunes .stsong:nth-of-type(odd) .stsinfo {
+  flex-direction:column;
+  align-items:flex-start;
+  text-align:left;
+  padding-left:10px;
+  flex-grow:1;
+}
+
+.sappytunes .stsong:nth-of-type(even) .stsinfo {
+  flex-direction:column;
+  text-align:right;
+  align-items:flex-end;
+  padding-right:10px;
+  flex-grow:1;
+}
+
+.sappytunes .stsong .stsinfo strong {
+  font:14px 'Raleway';
+  text-transform:capitalize;
+}
+
+.sappytunes .stsong .stsinfo em {
+  font:11px 'Raleway';
+  font-weight:700;
+  text-transform:capitalize;
+}
+
+.sappytunes .stsong .stsduration {
+  font:10px 'Raleway';
+  font-weight:700;
+  padding:5px;
+  color:var(--accent1);
+  background:var(--bckg2);
+  border-radius:var(--bradius3);
+}
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color:#aaa;
+}
+.sappytunes + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

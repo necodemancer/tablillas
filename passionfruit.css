@@ -1,0 +1,123 @@
+.pf, .pf1 a, .pf1 div {
+  display:flex;
+  justify-content:center;
+  align-center:center;
+}
+
+a.cp{font-family:'cappuccicons'!important;speak:never;font-style:normal;font-weight:normal;font-variant:normal;text-transform:none;line-height:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
+
+.pf {
+  background:var(--bc1);
+  width:400px;
+  height:190px;
+  margin:20px auto;
+  border-radius:20px;
+  border:5px solid var(--ti);
+  box-shadow:3px 3px 0 var(--bc2), -3px 3px 0 var(--bc2), 3px -3px 0 var(--bc2), -3px -3px 0 var(--bc2);
+  color:var(--tx);
+}
+
+.pf1 {
+  flex-grow:1;
+  margin:20px 0 20px 20px;
+}
+
+.pf2 { position:relative;margin-left:30px;margin-right:5px; }
+
+.pf2:before {
+  content:'';
+  width:150px;
+  height:180px;
+  background:var(--ac2);
+  opacity:1;
+  display:block;
+  position:absolute;
+  border-radius:10px;
+  margin:5px 0 0 -5px;
+}
+
+.pf2 img {
+  width:150px;
+  height:180px;
+  border-radius:10px;
+  margin-top:-10px;
+  margin-left:10px;
+  object-fit:cover;
+  object-position:center;
+  position:relative;
+}
+
+.pf1 b {
+  font:12px 'Open Sans';
+  font-weight:700;
+  text-transform:uppercase;
+  color:var(--ti)!important;
+  background:var(--ac1);
+  border-radius:10px;
+  display:block;
+  padding:5px;
+  text-align:center;
+}
+
+.pf1 i {
+  font:8px 'Open Sans';
+  font-weight:700;
+  text-transform:uppercase;
+  color:var(--ti)!important;
+  background:var(--ac2);
+  border-radius:0 0 10px 10px;
+  display:block;
+  padding:3px;
+  text-align:center;
+  margin:0 15px;
+  line-height:8px;
+}
+
+.pf1 p {
+  margin:15px auto;
+  text-align:justify;
+  text-align-last:justify;
+  font:7px 'Open Sans'!important;
+  line-height:10px!important;
+  text-transform:uppercase;
+  font-weight:700!important;
+  height:58px;
+  overflow:hidden;
+}
+
+.pf1 div {
+  width:100%;
+}
+
+.pf1 a {
+  background:var(--ac1);
+  color:var(--ti)!important;
+  font-size:12px;
+  width:25px;
+  height:25px;
+  border-radius:100% 100% 100% 0;
+  line-height:25px;
+  text-decoration:none;
+  margin:0 5px;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color:#aaa;
+}
+
+.pf + br + .ncredit {
+  margin-top: -15px;
+}
+
+.ncredit:before {
+  content: "©";
+}

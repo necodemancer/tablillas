@@ -1,0 +1,73 @@
+﻿.donghae {
+  width: 200px;
+  height: 200px;
+  border: 2px solid var(--border-1);
+  outline: 1px solid var(--border-2);
+  margin: 15px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+d1 {
+  transform: scale(0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: ease 0.5s;
+  position: relative;
+}
+d2, d3 {
+-webkit-clip-path: polygon( 10% 25%, 35% 25%, 35% 0%, 65% 0%, 65% 25%, 90% 25%, 90% 50%, 65% 50%, 65% 100%, 35% 100%, 35% 50%, 10% 50% );
+clip-path: polygon( 10% 25%, 35% 25%, 35% 0%, 65% 0%, 65% 25%, 90% 25%, 90% 50%, 65% 50%, 65% 100%, 35% 100%, 35% 50%, 10% 50% );
+}
+.donghae.d2 d2, .donghae.d2 d3{
+  -webkit-clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+d3 {
+  width: 122px;
+  margin: 2px 0 0 2px;
+  height: 152px;
+  position: absolute;
+  background: white;
+}
+.donghae.d2 d3{
+  margin: 0 0 0 2px!important;
+}
+.donghae:hover d1 {
+  transform: scale(1);
+}
+.donghae h {
+  position: absolute;
+  font: 25px playfair display;
+  font-weight: 900;
+  font-style: italic;
+  transform: rotate(-15deg);
+  margin-top: 20px;
+  color: white;
+  text-shadow: 2px 2px 0px var(--accent);
+}
+d2 {
+  width: 120px;
+  margin: -2px 0 0 -2px;
+  height: 150px;
+}
+.donghae.d2 d2 {
+  margin:0 0 0 -2px!important;
+}
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color: #aaa;
+}
+.donghae + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}

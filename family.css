@@ -1,0 +1,161 @@
+﻿*::selection{
+  background:#a1766a;
+  color:white;
+}
+body::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+body::-webkit-scrollbar-button {
+  width: 0px;
+  height: 0px;
+}
+body::-webkit-scrollbar-thumb {
+  background: #a1766a;
+  border: 1px solid #0f0f0f;
+}
+body::-webkit-scrollbar-track {
+  background: #a1766a;
+  border: 3px solid #0f0f0f;
+}
+body::-webkit-scrollbar-corner {
+  background: transparent;
+}
+::-webkit-scrollbar {
+  width: 3px;
+  height: 3px;
+}
+::-webkit-scrollbar-button {
+  width: 0px;
+  height: 0px;
+}
+::-webkit-scrollbar-thumb {
+  background: #a1766a;
+  border-right:0px;
+  border-left:0px;
+  border-bottom: 1px solid #0f0f0f;
+}
+::-webkit-scrollbar-track {
+  background: #a1766a;
+  border: 1px solid #0f0f0f;
+}
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+#myBtnContainer {
+    display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap:wrap;
+}
+
+.filterDiv {
+    width: 150px;
+    height: 40px;
+    background-color: #1c1c1c;
+    border-radius: 3px;
+    overflow: hidden;
+    display:none;
+    margin: 10px;
+    transition: ease 0.7s;
+    cursor:pointer;
+    flex-shrink: 0;
+    font:14px playfair display;
+    text-transform:uppercase;
+}
+
+.filterDiv.show{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.myBtnContainer {
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    background: #1c1c1c;
+    margin: 10px;
+    border-radius: 3px;
+    padding: 10px;
+    text-align: center;
+}
+
+.btn {
+    background: #222;
+    color: #eeee;
+    border: 0px;
+    display: block;
+    margin-right: 5px;
+    font: 9px calibri;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 2px;
+    cursor: pointer;
+    padding:10px;
+}
+
+.btn:last-child {
+    margin-right: 0px;
+}
+
+.btn.active, .btn:hover {
+    background: #50312b;
+}
+.infoContainer p{
+padding:20px;
+text-align:justify;
+margin:0px;
+}
+.infoContainer{
+margin:10px 50px;
+}
+.familia{
+    display:none;
+    position: fixed;
+    top: calc(50% - 160px);
+    transform: translate(-50%);
+    left: 50%;
+    width: 500px;
+    height: 250px;
+    background: #151515;
+    border: 1px solid #0a0a0a;
+z-index:999;
+}
+.familia .p{
+height:140px;
+text-align:justify;
+margin:0px;
+border:20px solid #151515;
+overflow:auto;
+}
+.fas.fa-times{
+    float: left;
+    margin-left: 30px;
+    cursor: pointer;
+    font-size: 20px;
+    line-height: 70px;
+}
+#fadeIn{
+background:rgba(0,0,0,0.5);
+position:fixed;
+top:0px;
+left:0px;
+right:0px;
+bottom:0px;
+display:none;
+height:100%;
+width:100%;
+}
+.familia .a{
+text-align:center;
+margin:20px auto;
+font:12px playfair display;
+text-transform:uppercase;
+}

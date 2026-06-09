@@ -1,0 +1,308 @@
+﻿.crown {
+  width: 432px;
+  height: 432px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+  border: 10px solid var(--bckg-1);
+  outline: 1px solid var(--border-2);
+}
+.crown br, .crown input {
+  display: none;
+}
+.crown .cimg {
+  width: 400px;
+  height: 400px;
+  background-size: cover;
+  outline: 1px solid var(--border-1);
+  border: 15px solid var(--txt);
+}
+.crown .cbody {
+  width: 290px;
+  height: 290px;
+  background: var(--bckg-1);
+  outline: 1px solid var(--border-2);
+  position: absolute;
+  box-sizing: border-box;
+  padding: 50px 5px 60px 5px;
+  transform: scale(0);
+  transition: 1s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction:column;
+  flex-wrap: wrap;
+  overflow:hidden;
+}
+.crown h {
+  font: 55px 'Oswald';
+  font-weight: 700;
+  padding-right: 4px;
+  letter-spacing: -4px;
+  width: max-content;
+  border-bottom:1px solid var(--border-1);
+  overflow: hidden;
+  height: 45px;
+  line-height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 0;
+  color: var(--border-1);
+}
+.crown h span{
+  font:80px 'Shopping';
+  display:block;
+  position:absolute;
+  text-transform:lowercase;
+  color:var(--accent-2);
+  letter-spacing:0;
+  text-shadow:1px 1px 0px var(--bckg-1), -1px 1px 0px var(--bckg-1), 1px -1px 0px var(--bckg-1), -1px -1px 0px var(--bckg-1);
+}
+.crown .c {
+    background: var(--bckg-2);
+    outline: 1px solid var(--border-1);
+    border: 10px solid var(--bckg-2);
+  overflow:auto;
+  display:flex;
+  flex-direction:column;
+  padding:5px;
+}
+.crown .cc {
+    width: 110px;
+    height: 145px;
+}
+.crown .cf {
+    width: 100px;
+    height: 52px;
+    margin-left: 5px;
+  margin-bottom:10px;
+}
+.crown .ct {
+    width: 100px;
+    height:52px;
+    margin-left: 5px;
+}
+.crown .c a {
+    background: var(--bckg-1);
+    position: relative;
+    height: 20px;
+    box-sizing: border-box;
+    padding-left: 18px;
+    font: 8px 'Calibri';
+    font-weight: bold;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--accent-1);
+  flex-shrink:0;
+    text-decoration: none;
+    border-radius: 3px;
+    border: 1px solid var(--border-1);
+    margin-bottom: 8px;
+}
+.crown .c a:before {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    left: -5px;
+    z-index: 1;
+    background: var(--accent-1);
+    border-radius: 100%;
+    color: var(--txt);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 8px;
+  box-sizing:border-box;
+  padding:0 1px 1px 0;
+}
+.crown .c a:after {
+    content: attr(usuario);
+    position: absolute;
+    background: var(--bckg-1);
+    width: 100%;
+    text-align: center;
+    left: 0;
+    box-sizing: border-box;
+    padding-left: 18px;
+    transition: 1s ease;
+    transform: scale(0);
+    opacity: 0;
+}
+.crown .c a:last-of-type {
+    margin-bottom: 0;
+}
+.crown .c a:hover:after {
+    transform: scale(1);
+    opacity: 1;
+}
+.crown input:checked ~ .cbody {
+  transform: scale(1);
+}
+.crown label {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  z-index: 1;
+  width: 70px;
+  height: 70px;
+  padding: 20px;
+  border: 1px solid var(--border-2);
+  border-radius: 100%;
+  background: var(--bckg-2);
+  position: absolute;
+  bottom: 40px;
+  transition: 1s ease;
+}
+.crown input:checked ~ label {
+  padding: 5px;
+  bottom: 30px;
+}
+.crown label i {
+  background: var(--txt);
+  width: 70px;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  border-radius: 100%;
+  border: 1px solid var(--border-1);
+  color: var(--accent-1);
+  transition: ease 1s;
+  transform: scale(1);
+}
+.crown .cicon {
+  background: var(--txt);
+  width: 70px;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-size: cover;
+  font-size: 30px;
+  border-radius: 100%;
+  border: 1px solid var(--accent-3);
+  position: absolute;
+  transform: rotate(360deg) scale(0);
+  transition: ease 1s;
+}
+.crown input:checked ~ label .cicon {
+  transform: rotate(0deg) scale(1);
+}
+.crown input:checked ~ label i {
+  transform: scale(0);
+}
+.crown label i:before {
+  animation: rotation 2s infinite;
+  transform-origin: 50%;
+  transition: ease 1s;
+}
+.ccajas {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 280px;
+    bottom: 5px;
+}
+
+.ccajas > div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font: 10px 'Calibri';
+}
+.ccajas .ccajai{
+  margin-right:6px;
+}
+
+.ccajas span {
+    background: var(--accent-2);
+    color: var(--txt);
+    height: 22px;
+    width: 137px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    border-radius: 3px;
+    padding: 0 5px;
+}
+
+.ccajad span {
+    justify-content: flex-end;
+    padding-left: 10px;
+}
+
+.ccajai span {
+    justify-content: flex-start;
+    padding-right: 10px;
+}
+
+.ccajas span:first-of-type {
+    margin-bottom: 6px;
+}
+.ccajas span i:before{
+  line-height:22px;
+}
+.ccajai span i {
+    margin-right: 3px;
+    font-size:8px;
+}
+.ccajad span i {
+    margin-left: 3px;
+    font-size:8px;
+}
+.ccajas:before {content: "";display: block;position: absolute;top: 10px;width: 90px;height: 90px;background: var(--bckg-1);border-radius: 100%;}
+.crown .c::-webkit-scrollbar{
+  width:3px;
+  height:3px;
+}
+.crown .c::-webkit-scrollbar-track{
+  background:var(--border-2);
+  border:1px solid var(--bckg-2);
+}
+.crown .c::-webkit-scrollbar-thumb{
+  background:var(--accent-2);
+  border:1px solid var(--bckg-2);
+}
+.crown *::selection{
+  background:var(--accent-1);
+  color:var(--txt);
+}
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(180deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color: #aaa;
+}
+.crown + br + .ncredit {
+  margin-top: -15px;
+}
+.ncredit:before {
+  content: "©";
+}
+@font-face { font-family: "shopping"; src: url('https://dl.dropboxusercontent.com/s/mbyg0g1cianbljw/Shopping%20Script%20Demo.ttf'); format("truetype");}
