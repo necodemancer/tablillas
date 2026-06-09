@@ -1,0 +1,346 @@
+.cd23-seasons {
+  background:var(--_border-int-c);
+  padding:var(--_border-int);
+  color:var(--_text-color);
+  font:var(--_text-weight) var(--_text-size) var(--_text-family);
+  overflow:hidden;
+  width:var(--_width);
+  height:var(--_height);
+  --_height2:calc(var(--_height) - (var(--_border-ext) * 2)  - (var(--_border-int) * 2));
+  --_width2:calc(var(--_width) - (var(--_border-ext) * 2)  - (var(--_border-int) * 2));
+  min-width:450px;
+  min-height:400px;
+  display:flex;
+  justify-content:center;
+  align-items:stretch;
+  flex-direction:column;
+  margin:15px auto;
+  box-sizing:border-box;
+  border:var(--_border-ext) solid var(--_border-ext-c);
+  background-clip:padding-box;
+}
+
+.cd23-seasons :where(br, input) {
+  display:none;
+}
+
+.cd23-seasons [data-flex] {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.cd23-seasons [data-flex="column"] {
+  flex-direction:column;
+}
+
+.cd23-seasons input#cd23s-1:checked ~ * {
+  --_tab:0;
+}
+
+.cd23-seasons input#cd23s-2:checked ~ * {
+  --_tab:1;
+}
+
+.cd23-seasons input#cd23s-3:checked ~ * {
+  --_tab:2;
+}
+
+.cd23-seasons input#cd23s-4:checked ~ * {
+  --_tab:3;
+}
+
+.cd23-seasons [role="tabs"] {
+  height:100px;
+  border-bottom:var(--_border-int) solid var(--_border-int-c);
+  background:var(--_bckg1);
+  margin-bottom:-100px;
+  justify-content:flex-end;
+  flex-shrink:0;
+  position:relative;
+  z-index:15;
+  padding:0 30px;
+  gap:15px;
+}
+
+.cd23-seasons [role="tabs"] label {
+  padding:0!important;
+  width:30px;
+  height:30px;
+  border:var(--_border-int) solid var(--_border-int-c);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+  cursor:pointer;
+}
+
+.cd23-seasons input#cd23s-1:checked ~ [role="tabs"] label[for="cd23s-1"], .cd23-seasons input#cd23s-2:checked ~ [role="tabs"] label[for="cd23s-2"], .cd23-seasons input#cd23s-3:checked ~ [role="tabs"] label[for="cd23s-3"], .cd23-seasons input#cd23s-4:checked ~ [role="tabs"] label[for="cd23s-4"] {
+  background:var(--_tabs-color);
+  border-color:var(--_tabs-color);
+}
+
+.cd23-seasons [role="tabs"] label i {
+  font-size:var(--_tabs-size);
+  color:var(--_tabs-color);
+}
+
+.cd23-seasons input#cd23s-1:checked ~ [role="tabs"] label[for="cd23s-1"] i, .cd23-seasons input#cd23s-2:checked ~ [role="tabs"] label[for="cd23s-2"] i, .cd23-seasons input#cd23s-3:checked ~ [role="tabs"] label[for="cd23s-3"] i, .cd23-seasons input#cd23s-4:checked ~ [role="tabs"] label[for="cd23s-4"] i {
+  color:var(--_tabs-color-active); 
+}
+
+.cd23-seasons [role="tabs"] label b {
+  position:absolute;
+  bottom:100%;
+  margin-bottom:5px;
+  background:var(--_bckg4);
+  border:var(--_border-int) solid var(--_border-int-c);
+  padding:3px 10px;
+  font:var(--_tooltip-weight) var(--_tooltip-size) var(--_tooltip-family);
+  color:var(--_tooltip-color);
+  text-transform:uppercase;
+  transform:scaleY(0);
+  transform-origin:bottom;
+  transition:ease .5s;
+}
+
+.cd23-seasons input#cd23s-1:checked ~ [role="tabs"] label[for="cd23s-1"] b, .cd23-seasons input#cd23s-2:checked ~ [role="tabs"] label[for="cd23s-2"] b, .cd23-seasons input#cd23s-3:checked ~ [role="tabs"] label[for="cd23s-3"] b, .cd23-seasons input#cd23s-4:checked ~ [role="tabs"] label[for="cd23s-4"] b, .cd23-seasons [role="tabs"] label:hover b {
+  transform:scaleY(1);
+}
+
+.cd23-seasons [role="tabs"] label:hover b {
+  z-index:5;
+}
+
+.cd23-seasons [role="main"] {
+  flex-grow:1;
+  align-items:stretch;
+  overflow:hidden;
+  min-height:0;
+  justify-content:flex-start;
+  pointer-events:none;
+  background:var(--_bckg1);
+}
+
+.cd23-seasons [role="box"] {
+  height:100%;
+  flex-shrink:0;
+  pointer-events:none;
+  display:grid;
+  gap:1px;
+  grid-template-columns:.9fr .5fr 1.1fr;
+  grid-template-rows:100px 1.5fr .75fr;
+  grid-template-areas:
+    'header header header'
+    'body body image'
+    'data extra extra';
+}
+
+.cd23-seasons [role="box"]:first-of-type {
+  margin-top:calc((var(--_height2) * var(--_tab)) * -1);
+  transition:ease 1s;
+}
+
+.cd23-seasons [role="box"] * {
+  pointer-events:all;
+  z-index:1;
+}
+
+.cd23-seasons [role="header"] {
+  height:99px;
+  width:50%;
+  grid-area:header;
+  position:relative;
+  z-index:15;
+  box-sizing:border-box;
+  padding:10px;
+  gap:15px;
+}
+
+.cd23-seasons [role="icon"] {
+  height:100%;
+  aspect-ratio:1;
+  box-sizing:border-box;
+  padding:7px;
+  border:var(--_border-int) solid var(--_accent);
+  position:relative;
+  isolation:isolate;
+  flex-shrink:0;
+}
+
+.cd23-seasons [role="header"]>span {
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  flex-direction:column;
+  flex-grow:1;
+}
+
+.cd23-seasons [role="header"]>span b {
+  font:var(--_title-weight) var(--_title-size) var(--_title-family);
+  color:var(--_title-color);
+  line-height:1em;
+}
+
+.cd23-seasons [role="header"]>span i {
+  font:var(--_subtitle-weight) var(--_subtitle-size) var(--_subtitle-family);
+  color:var(--_subtitle-color);
+  line-height:1em;
+}
+
+.cd23-seasons [role="image"] {
+  grid-area:image;
+  background:var(--_bckg1);
+  outline:var(--_border-int) solid var(--_border-int-c);
+  position:relative;
+  isolation:isolate;
+  margin-top:calc(var(--_border-int) * -1);
+}
+
+.cd23-seasons [role="image"]:before, .cd23-seasons [role="image"]:after, .cd23-seasons [role="icon"]:before, .cd23-seasons [role="icon"]:after {
+  content:'';
+  position:absolute;
+  inset:0;
+}
+
+.cd23-seasons [role="icon"]:before, .cd23-seasons [role="icon"]:after {
+  inset:7px;
+}
+
+.cd23-seasons [role="image"]:before, .cd23-seasons [role="icon"]:before {
+  z-index:-1;
+  background:var(--_effect-c1);
+  mix-blend-mode:var(--_effect-b1);
+}
+
+.cd23-seasons [role="image"]:after, .cd23-seasons [role="icon"]:after {
+  z-index:-2;
+  background:var(--_effect-c2);
+  mix-blend-mode:var(--_effect-b2);
+}
+
+.cd23-seasons [role="image"] img, .cd23-seasons [role="icon"] img {
+  z-index:-3;
+  position:relative;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+}
+
+.cd23-seasons [role="data"] {
+  grid-area:data;
+  background:var(--_bckg3);
+}
+
+.cd23-seasons [role="data"] b {
+  background:var(--_bold-data1);
+  color:var(--_bold-data2);
+  text-transform:uppercase;
+  font:var(--_bold-data-weight) var(--_bold-data-size) var(--_bold-data-family);
+  text-transform:uppercase;
+  line-height:1em;
+  padding:.3em .25em .23em;
+  margin-right:.15em;
+  display:inline-block;
+  vertical-align:top;
+}
+
+.cd23-seasons [role="body"] {
+  grid-area:body;
+  background:var(--_bckg2);
+  margin-top:calc(var(--_border-int) * -1);
+  border:15px solid transparent;
+  border-right-width:8px;
+  padding-right:7px;
+  text-align:var(--_text-align);
+  text-align-last:var(--_text-align-last);
+  line-height:1.25em;
+  outline:var(--_border-int) solid var(--_border-int-c);
+  overflow:auto;
+}
+
+.cd23-seasons [role="body"] [role="deco"] {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  text-align-last:center;
+  flex-direction:column;
+  width:60%;
+  margin:0 auto;
+  border-block:var(--_border-int) solid var(--_accent);
+  padding:15px;
+}
+
+.cd23-seasons [role="body"] [role="deco"]+br {
+  display:none;
+}
+
+.cd23-seasons [role="body"] [role="deco"] b {
+  font:var(--_title-weight) var(--_title-size) var(--_title-family);
+  color:var(--_title-color);
+  line-height:1em;
+  text-transform:lowercase;  
+}
+
+.cd23-seasons [role="body"] [role="deco"] i {
+  font:var(--_subtitle-weight) var(--_subtitle-size) var(--_subtitle-family);
+  color:var(--_subtitle-color);
+  line-height:1em;
+  text-transform:uppercase;  
+}
+
+.cd23-seasons [role="extra"] {
+  grid-area:extra;
+  background:var(--_bckg4);
+}
+
+.cd23-seasons :where([role="extra"], [role="data"]) {
+  border:10px solid transparent;
+  border-right-width:5px;
+  padding-right:5px;
+  text-align:var(--_text-align);
+  text-align-last:var(--_text-align-last);
+  line-height:1.25em;
+  outline:var(--_border-int) solid var(--_border-int-c);
+  overflow:auto;
+}
+
+.cd23-seasons :where([role="extra"], [role="data"], [role="body"]) br {
+  display:inline;
+}
+
+.cd23-seasons :where([role="extra"], [role="body"]) :where(b, i[class], strong) {
+  color:var(--_accent);
+}
+
+.cd23-seasons :where([role="extra"], [role="body"]) :where(i:not([class], em, u)) {
+  color:color-mix(in srgb, var(--_title-color) 50%, var(--_text-color));
+  text-decoration-color:var(--_accent)
+}
+
+.cd23-seasons *::-webkit-scrollbar {
+  width:1px;
+}
+
+.cd23-seasons *::-webkit-scrollbar-thumb {
+  background:color-mix(in srgb, var(--_accent) 50%, transparent);
+}
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: -10px auto 15px;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color: #888;
+}
+.cd23-seasons + br + .ncredit {
+  margin-top: -33px;
+}
+.ncredit:before {
+  content: "©";
+}

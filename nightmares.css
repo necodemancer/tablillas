@@ -1,0 +1,434 @@
+.cd23-nightmares {
+  width:500px;
+  margin:15px auto;
+  position:relative;
+  font:var(--_body-weight) var(--_body-size) var(--_body-family);
+  color:var(--_body-color);
+}
+
+.cd23-nightmares br {
+   display:none;
+}
+
+.cd23-nightmares [data-flex] {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.cd23-nightmares [data-flex="column"] {
+  flex-direction:column;
+}
+
+.cd23-nightmares [role="casette"] {
+  height:300px;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  filter:drop-shadow(0px 1px 5px var(--_border)) drop-shadow(0px -1px 5px var(--_border)) drop-shadow(1px 0px 5px var(--_border)) drop-shadow(-1px 0px 5px var(--_border));
+  z-index:1;
+}
+
+.cd23-nightmares [role="casette-back"] {
+  position:absolute;
+  inset:0;
+  clip-path: polygon(0% 0%, 0% 100%, 25% 100%, 25% 40%, 75% 40%, 75% 60%, 15% 60%, 15% 100%, 100% 100%, 100% 0%);
+  z-index:-5;
+}
+
+.cd23-nightmares [role="casette-back"]:before {
+  content:'';
+  position:absolute;
+  background:var(--_casette);
+  inset:0;
+  clip-path: polygon(calc(0% + var(--_bevel)) 0%, calc(100% - var(--_bevel)) 0%, 100% calc(0% + var(--_bevel)), 100% calc(100% - var(--_bevel)), calc(100% - var(--_bevel)) 100%, calc(0% + var(--_bevel)) 100%, 0% calc(100% - var(--_bevel)), 0% calc(0% + var(--_bevel)));
+}
+
+.cd23-nightmares [role="casette"]:before, .cd23-nightmares [role="casette"]:after {
+  content:'';
+  clip-path: polygon(0 20%, 100% 0, 100% 100%, 0 80%);
+  position:absolute;
+  bottom:calc(var(--_bevel) + 20px);
+  background:var(--_casette);
+  height:120px;
+  width:17px;
+  display:block;
+}
+
+.cd23-nightmares [role="casette"]:before {
+  left:-15px;
+}
+
+.cd23-nightmares [role="casette"]:after {
+  right:-15px;
+  clip-path: polygon(0 0, 100% 20%, 100% 80%, 0 100%);
+}
+
+.cd23-nightmares [role="screws"] {
+  justify-content:space-between;
+  align-items:stretch;
+  position:absolute;
+  inset:var(--_bevel);
+  z-index:-4;
+}
+
+.cd23-nightmares [role="screws"] span {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.cd23-nightmares [role="screws"] span:before, .cd23-nightmares [role="screws"] span:after {
+  content: "\eddb";
+  font:17px 'phosphor-bold';
+  background:var(--_screws);
+  --_ridges:color-mix(in srgb, var(--_screws) 80%, black);
+  color:var(--_ridges);
+  text-shadow:0 1px var(--_ridges), 0 -1px var(--_ridges), 1px 0 var(--_ridges), -1px 0 var(--_ridges);
+  width:15px;
+  height:15px;
+  display:block;
+  border-radius:100%;
+  box-sizing:border-box;
+  padding-left:1px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+}
+
+.cd23-nightmares [role="box"] {
+  border-radius:10px;
+  width:calc(100% - 80px);
+  height:calc(100% - 80px);
+  align-items:stretch;
+}
+
+.cd23-nightmares [role="box"] [role="title"] {
+  display:flex;
+  justify-content:flex-end;
+  text-align:right;
+  align-items:center;
+  height:50px;
+  padding:0 20px;
+  background:var(--_title-bckg);
+  font:var(--_title-weight) var(--_title-size) var(--_title-family);
+  color:var(--_title-color);
+  border-radius:var(--_border-radius);
+}
+
+.cd23-nightmares [role="innerbox"] {
+  flex-grow:1;
+  margin-top:5px;
+  position:relative;
+  isolation:isolate;
+}
+
+.cd23-nightmares [role="innerboxbckg"] {
+  background:var(--_box);
+  clip-path: polygon(0% 0%, 0% 100%, 25% 100%, 25% 30%, 75% 30%, 75% 70%, 25% 70%, 25% 100%, 100% 100%, 100% 0%);
+  position:absolute;
+  z-index:-3;
+  inset:0;
+  border-radius:var(--_border-radius) var(--_border-radius) 0 0;
+}
+
+.cd23-nightmares [role="innerbox"]:before, .cd23-nightmares [role="innerbox"]:after {
+  content: "\eb43";
+  overflow:hidden;
+  font:var(--_gear) 'phosphor-fill';
+  color:var(--_gear-color);
+  width:30px;
+  height:30px;
+  background:var(--_tapes-white);
+  border-radius:100%;
+  position:absolute;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.cd23-nightmares [role="innerbox"]:before {
+  left:100px;
+}
+
+.cd23-nightmares [role="innerbox"]:after {
+  right:100px;
+}
+
+.cd23-nightmares [role="tapes"] {
+  border:15px solid var(--_casette);
+  border-inline-width:65px;
+  position:absolute;
+  inset:20px;
+  left:80px;
+  right:80px;
+  z-index:-1;
+  border-radius:var(--_border-radius);
+  overflow:hidden;
+}
+
+.cd23-nightmares [role="tapes"]:before, .cd23-nightmares [role="tapes"]:after {
+  content: "\eb43";
+  overflow:hidden;
+  font:var(--_gear) 'phosphor-fill';
+  width:160px;
+  aspect-ratio:1;
+  border-radius:100%;
+  background:var(--_tapes-white);
+  border:50px solid var(--_tapes-black);
+  color:var(--_gear-color);
+  box-sizing:border-box;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-shrink:0;
+  position:absolute;
+}
+
+.cd23-nightmares [role="tapes"]:before {
+  left:-95px;
+}
+
+.cd23-nightmares [role="tapes"]:after {
+  right:-95px;
+}
+
+.cd23-nightmares [role="lines"] {
+  position:absolute;
+  inset:0;
+  gap:5px;
+  align-items:stretch;
+  z-index:-2;
+  clip-path: polygon(0% 0%, 0% 100%, 25% 100%, 25% 30%, 75% 30%, 75% 70%, 25% 70%, 25% 100%, 100% 100%, 100% 0%);
+}
+
+.cd23-nightmares [role="lines"] span {
+  height:20px;
+  background:var(--_accent2);
+}
+
+.cd23-nightmares [role="lines"] span:not(:nth-of-type(2)) {
+  height:10px;
+}
+
+.cd23-nightmares [role="lines"] span:first-of-type {
+  background:var(--_accent1);
+}
+
+.cd23-nightmares [role="lines"] span:last-of-type {
+  background:var(--_accent3);
+}
+
+.cd23-nightmares [role="subtitle"] {
+  justify-content:space-between;
+  height:50px;
+  padding:0 20px;
+  background:var(--_subtitle-bckg);
+  font:var(--_subtitle-weight) var(--_subtitle-size) var(--_subtitle-family);
+  color:var(--_subtitle-color);
+  border-radius:0 0 var(--_border-radius) var(--_border-radius);  
+}
+
+.cd23-nightmares [role="transcript"] {
+  position:relative;
+  isolation:isolate;
+  border:30px solid transparent;
+  border-top-width:15px;
+  border-right-width:23px;
+  background:var(--_tape);
+  margin-inline:calc(var(--_bevel) + 80px);
+}
+
+.cd23-nightmares [role="transcript"]:before {
+  content:'';
+  background:var(--_message);
+  position:absolute;
+  inset:-15px;
+  right:-8px;
+  z-index:-1;
+}
+
+.cd23-nightmares [role="transcript"] [role="title"] {
+  font:var(--_text-title-weight) var(--_text-title-size) var(--_text-title-family);
+  color:var(--_text-title-color);
+  text-align:right;
+  margin-bottom:.5em;
+  padding-right:.25em;
+}
+
+.cd23-nightmares [role="transcript"] [role="text"] {
+  max-height:320px;
+  overflow:auto;
+  text-align:justify;
+  padding-right:7px;
+}
+
+.cd23-nightmares [role="transcript"] [role="text"]::-webkit-scrollbar {
+  width:var(--_scroll-size);
+}
+
+.cd23-nightmares [role="transcript"] [role="text"]::-webkit-scrollbar-thumb {
+  background:var(--_scroll);
+}
+
+.cd23-nightmares [role="transcript"] [role="text"] br {
+  display:inline;
+}
+
+.cd23-nightmares [role="transcript"] [role="text"] d {
+  text-align:center;
+  display:block;
+  line-height:1em;
+  margin-top:.25em;
+  margin-bottom:-.25em;
+  font-weight:700;
+  color:var(--_accent1);
+  font-size:calc(var(--_body-size) + 2px);
+}
+
+.cd23-nightmares [role="transcript"] [role="text"] m {
+  text-align:center;
+  font-size:calc(var(--_body-size) - 1px);
+  display:block;
+  line-height:1em;
+  margin-top:.25em;
+  margin-bottom:-.25em;
+  font-weight:700;
+  font-style:italic;
+  opacity:.5;
+}
+
+.cd23-nightmares [role="transcript"] [role="text"] i {
+  filter:brightness(1.25);
+}
+
+.cd23-nightmares [role="transcript"] [role="text"] hr {
+  all:unset!important;
+  display:block!important;
+  height:1px!important;
+  background:var(--_body-color)!important;
+  width:100%!important;
+  opacity:.1!important;
+  margin-bottom:-19px!important;
+}
+
+.cd23-nightmares:hover [role="tapes"]:before, .cd23-nightmares:hover [role="innerbox"]:before, .cd23-nightmares:hover [role="innerbox"]:after {
+animation:var(--_tape-duration) rotate 0s forwards;
+}
+
+.cd23-nightmares:hover [role="tapes"]:after {
+animation:var(--_tape-duration) tape 0s forwards, var(--_tape-duration) rotate 0s forwards;
+}
+
+.cd23-nightmares [role="transcriptenv"] {
+  max-height:0;
+  overflow:hidden;
+  transition:var(--_transcript-duration) ease;
+  margin-top:-1px;
+}
+
+.cd23-nightmares:hover [role="transcriptenv"] {
+  max-height:500px;
+}
+
+.cd23-nightmares::selection, .cd23-nightmares *::selection {
+  background:var(--_accent2);
+  color:var(--_title-color);
+}
+
+.cd23-nightmares [role="bottombox"] {
+  width:53%;
+  height:70px;
+  position:absolute;
+  z-index:10;
+  bottom:0px;
+  background:color-mix(in srgb, var(--_casette) 98%, #fff);
+  box-shadow:inset 0 2px 5px 0px var(--_border), inset 0 5px 10px 0px var(--_border);
+  clip-path: polygon(5% 0%, 95% 0%, 100% 100%, 0% 100%);
+  border-radius:50px 50px 0 0 / 150px 150px 0 0;
+}
+
+.cd23-nightmares [role="bottombox"]:before {
+  content:'';
+  background:color-mix(in srgb, var(--_casette) 95%, #000);
+  width:15px;
+  height:15px;
+  border-radius:100%;
+  position:absolute;
+  top:15px;
+}
+
+.cd23-nightmares [role="bottombox"] span:first-of-type {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:absolute;
+  bottom:15px;
+  width:85%;
+}
+
+.cd23-nightmares [role="bottombox"] span:first-of-type:before, .cd23-nightmares [role="bottombox"] span:first-of-type:after {
+  content:'';
+  background:color-mix(in srgb, var(--_casette) 95%, #000);
+  width:15px;
+  height:15px;
+  border-radius:100%;
+}
+
+.cd23-nightmares [role="bottombox"] span:last-of-type {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:absolute;
+  bottom:20px;
+  width:45%;
+}
+
+.cd23-nightmares [role="bottombox"] span:last-of-type:before, .cd23-nightmares [role="bottombox"] span:last-of-type:after {
+  content:'';
+  background:color-mix(in srgb, var(--_casette) 95%, #000);
+  width:15px;
+  height:15px;
+  border-radius:4px;
+}
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: -10px auto 15px;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color: #888;
+}
+.cd23-nightmares + br + .ncredit {
+  margin-top: -33px;
+}
+.ncredit:before {
+  content: "©";
+}
+
+@keyframes rotate {
+  from{
+    rotate:0deg;
+  }
+  to {
+    rotate:6000deg;
+  }
+}
+
+@keyframes tape {
+  from {
+  width:160px;
+  border-width:50px;
+  margin-right:0;
+  }
+  to {
+    width:65px;
+    border-width:0px;
+    margin-right:50px;
+  }
+}

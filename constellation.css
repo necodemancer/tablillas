@@ -1,0 +1,285 @@
+.cd23-constellation {
+  --_width2:calc(var(--_width) + 1px);
+  background:var(--_bckg);
+  width:var(--_width);
+  height:var(--_height);
+  margin:15px auto;
+  border:var(--_border);
+  position:relative;
+  font:var(--_body-weight) var(--_body-size) var(--_body-family);
+  color:var(--_body-color);
+}
+
+.cd23-constellation br {
+  display:none;
+}
+
+.cd23-constellation [data-flex] {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.cd23-constellation [data-flex="column"] {
+  flex-direction:column;
+}
+
+.cd23-constellation input {
+  display:none!important;
+}
+
+.cd23-constellation [role="tabs"] {
+  background:var(--_bckg);
+  border-left:var(--_border);
+  position:absolute;
+  inset:0;
+  top:calc(var(--_icon1) + 11px + 30px);
+  z-index:1;
+  left:unset;
+  width:calc(var(--_icon3) + 10px);
+  gap:15px;
+  padding:25px 15px;
+}
+
+.cd23-constellation [role="tabs"] label {
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  flex-direction:column;
+  position:relative;
+  cursor:pointer;
+}
+
+.cd23-constellation [role="tabs"] label b {
+  position:absolute;
+  margin-bottom:115%;
+  transform:scaleY(0);
+  transform-origin:bottom;
+  transition:ease .5s;
+  background:var(--_tooltip1);
+  color:var(--_tooltip2);
+  font:var(--_tooltip-weight) var(--_tooltip-size) var(--_tooltip-family);
+  text-transform:uppercase;
+  line-height:1em;
+  padding:3px 4px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.cd23-constellation [role="tabs"] label b:before {
+  content:'';
+  position:absolute;
+  background:var(--_tooltip1);
+  clip-path: polygon(50% 100%, 0 0, 100% 0);
+  width:5px;
+  height:5px;
+  bottom:-5px;
+}
+
+.cd23-constellation [role="tabs"] label:hover b {
+  transform:scaleY(1);
+}
+
+.cd23-constellation [role="tabs"] label i {
+  font-size:var(--_icon2);
+  color:var(--_icon2-color);
+}
+
+.cd23-constellation [role="tabs"] > b {
+  flex-grow:1;
+  width:1px;
+  background:var(--_border-color);
+}
+
+.cd23-constellation [role="tabs"] > i {
+  font-size:var(--_icon3);
+  color:var(--_icon3-color);
+}
+
+.cd23-constellation [role="main"] {
+  height:100%;
+  justify-content:flex-start;
+  overflow:hidden;
+}
+
+.cd23-constellation [role="box"] {
+  width:100%;
+  height:100%;
+  flex-shrink:0;
+  display:flex;
+  justify-content:center;
+  align-items:stretch;
+  flex-direction:column;
+  border-right:var(--_border);
+}
+
+.cd23-constellation [role="box"]:first-of-type {
+  margin-left:calc(var(--_width2) * var(--_tab) * -1);
+  transition:ease-in 1.25s;
+}
+
+.cd23-constellation [role="header"] {
+  height:calc(var(--_icon1) + 11px + 30px);
+  box-sizing:border-box;
+  border-bottom:var(--_border);
+  padding:15px 30px 15px 20px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:15px;
+  flex-shrink:0;
+}
+
+.cd23-constellation [role="header"] i {
+  font-size:var(--_icon1);
+  color:var(--_icon1-color);
+  margin-right:5px;
+}
+
+.cd23-constellation [role="header"] u {
+  flex-grow:1;
+  height:1px;
+  background:var(--_border-color);
+}
+
+.cd23-constellation [role="header"] b {
+  font:var(--_title-weight) var(--_title-size) var(--_title-family);
+  color:var(--_title-color);
+  line-height:1em;
+}
+
+.cd23-constellation [role="body"] {
+  margin-right:calc(var(--_icon3) + 10px + 31px);
+  box-sizing:border-box;
+  height:100%;
+  border:20px solid transparent;
+  border-right-width:10px;
+  padding-right:10px;
+  overflow:auto;
+  min-height:0;
+  text-align:justify;
+}
+
+.cd23-constellation [role="body"]::-webkit-scrollbar {
+  width:1px;
+}
+
+.cd23-constellation [role="body"]::-webkit-scrollbar-thumb {
+  background:transparent;
+}
+
+.cd23-constellation [role="body"]:hover::-webkit-scrollbar-thumb {
+  background:var(--_border-color);
+}
+
+.cd23-constellation [role="body"]>img {
+  float:left;
+  margin:25px;
+}
+
+.cd23-constellation [role="body"] h {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  flex-direction:column;
+  margin:15px 0;
+}
+
+.cd23-constellation [role="body"] h b {
+  font:var(--_subtitle-weight) var(--_subtitle-size) var(--_subtitle-family);
+  line-height:1em;
+  color:var(--_subtitle-color);
+  text-transform:uppercase;
+}
+
+.cd23-constellation [role="body"] h span {
+  font:var(--_data-weight) var(--_data-size) var(--_data-family);
+  line-height:1em;
+  color:var(--_data-color);
+  text-transform:uppercase;
+}
+
+.cd23-constellation [role="body"] h span i {
+  font:inherit;  
+}
+
+.cd23-constellation [role="body"] h span i:not(:last-of-type):after {
+  content:' - ';
+  font-weight:normal;
+  font-style:normal;
+}
+
+.cd23-constellation [role="text"] br {
+  display:inline;
+}
+
+.cd23-constellation input#cd23-c1:checked ~ [role="main"] * {
+  --_tab:0;
+}
+
+.cd23-constellation input#cd23-c2:checked ~ [role="main"] * {
+  --_tab:1;
+}
+
+.cd23-constellation input#cd23-c3:checked ~ [role="main"] * {
+  --_tab:2;
+}
+
+.cd23-constellation input#cd23-c4:checked ~ [role="main"] * {
+  --_tab:3;
+}
+
+.cd23-constellation input#cd23-c5:checked ~ [role="main"] * {
+  --_tab:4;
+}
+
+.cd23-constellation input#cd23-c6:checked ~ [role="main"] * {
+  --_tab:5;
+}
+
+.cd23-constellation input#cd23-c7:checked ~ [role="main"] * {
+  --_tab:6;
+}
+
+.cd23-constellation input#cd23-c8:checked ~ [role="main"] * {
+  --_tab:7;
+}
+
+.cd23-constellation input#cd23-c9:checked ~ [role="main"] * {
+  --_tab:8;
+}
+
+.cd23-constellation input#cd23-c10:checked ~ [role="main"] * {
+  --_tab:9;
+}
+
+.cd23-constellation input#cd23-c11:checked ~ [role="main"] * {
+  --_tab:10;
+}
+
+.cd23-constellation input#cd23-c12:checked ~ [role="main"] * {
+  --_tab:11;
+}
+
+.cd23-constellation :is(input#cd23-c1:checked ~ [role="tabs"] label[for="cd23-c1"] i, input#cd23-c2:checked ~ [role="tabs"] label[for="cd23-c2"] i, input#cd23-c3:checked ~ [role="tabs"] label[for="cd23-c3"] i, input#cd23-c4:checked ~ [role="tabs"] label[for="cd23-c4"] i, input#cd23-c5:checked ~ [role="tabs"] label[for="cd23-c5"] i, input#cd23-c6:checked ~ [role="tabs"] label[for="cd23-c6"] i, input#cd23-c7:checked ~ [role="tabs"] label[for="cd23-c7"] i, input#cd23-c8:checked ~ [role="tabs"] label[for="cd23-c8"] i, input#cd23-c9:checked ~ [role="tabs"] label[for="cd23-c9"] i, input#cd23-c10:checked ~ [role="tabs"] label[for="cd23-c10"] i, input#cd23-c11:checked ~ [role="tabs"] label[for="cd23-c11"] i, input#cd23-c12:checked ~ [role="tabs"] label[for="cd23-c12"] i) {
+  color:var(--_icon2-color-active);
+}
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: -10px auto 15px;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color: #888;
+}
+.cd23-constellation + br + .ncredit {
+  margin-top: -33px;
+}
+.ncredit:before {
+  content: "©";
+}

@@ -1,0 +1,230 @@
+.traitor {
+  width:var(--w);
+  height:var(--h);
+  margin:15px auto;
+  overflow:hidden;
+  border:var(--b1);
+  font:700 var(--s2) var(--f2);
+  color:var(--t2);
+}
+
+.traitor br {
+  display:none;
+}
+
+.traitor .cp {font-family:'cappuccicons'!important;speak:never;font-style:normal;font-weight:normal;font-variant:normal;text-transform:none;line-height:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
+
+.traitor [role="t0"] {
+  border:var(--b2);
+  width:100%;
+  height:100%;
+  box-sizing:border-box;
+  overflow:hidden;
+  position:relative;
+  isolation:isolate;
+  display:flex;
+  justify-content:flex-start;
+  align-items:center;
+  flex-direction:column;
+}
+
+.traitor [role="t1"] {
+  border:var(--b3);
+  width:100%;
+  height:100%;
+  box-sizing:border-box;
+  overflow:hidden;
+  position:absolute;
+  isolation:isolate;
+  inset:0;
+  z-index:-1;
+}
+
+.traitor [role="t1"] img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  position:relative;
+  z-index:-3;
+}
+
+.traitor [role="t1"]:before, .traitor [role="t1"]:after {
+  content:'';
+  position:absolute;
+  inset:0;
+}
+
+.traitor [role="t1"]:before {
+  z-index:-1;
+  background:var(--ec1);
+  mix-blend-mode:var(--ef);
+  transition:ease 1s;
+}
+
+.traitor:hover [role="t1"]:before {
+  background:var(--ec2);
+}
+
+.traitor [role="t1"]:after {
+  z-index:-2;
+  background:#000;
+  mix-blend-mode:color;  
+}
+
+.traitor [role="t2"] {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:50%;
+  margin-top:calc((var(--h) / 2) - 3%);
+  flex-shrink:0;
+  transition:ease 1s;
+  padding: 6%;
+  box-sizing:border-box;
+  width:100%;
+}
+
+.traitor:hover [role="t2"] {
+  margin-top:0;
+}
+
+.traitor [role="t2"]>span {
+  flex-grow:1;
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  flex-direction:column;
+}
+
+.traitor [role="t2"]>span>* {
+  max-width:40%;
+  transition:ease 1s;
+}
+
+.traitor:hover [role="t2"]>span>* {
+  max-width:100%;
+}
+
+.traitor [role="t2"]>span>*>br {
+  display:inline;
+}
+
+.traitor [role="t2"]>span>b {
+  font:var(--s1) var(--f1);
+  padding-left:1.5em;
+  line-height:1em;
+  color:var(--t1);
+}
+
+.traitor [role="t2"]>span>b:first-letter {
+  font-size:2.5em;
+  float:left;
+  margin-left:-.6em;
+  font-style:normal;
+  margin-top:.25em;
+  margin-bottom:-.25em;
+}
+
+.traitor [role="t2"]>span>i {
+  line-height:1em;
+  text-align:justify;
+  margin-top:.2em;
+}
+
+.traitor [role="t2"]>b {
+  max-width:0;
+  overflow:hidden;
+  transition:ease 1s;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-shrink:0;
+  gap:10px;
+  margin-left:0%;
+}
+
+.traitor:hover [role="t2"]>b {
+  max-width:100%;
+  margin-left:10%;
+}
+
+.traitor [role="t2"]>b a {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  width:25px;
+  height:25px;
+  background:var(--a1);
+  color:var(--t3);
+  font-size:var(--s3);
+  border-radius:var(--br);
+  flex-shrink:0;
+  text-decoration:none;
+}
+
+.traitor [role="t3"] {
+  display:flex;
+  justify-content:flex-start;
+  align-items:stretch;
+  flex-direction:column;
+  height:50%;
+  width:100%;
+  box-sizing:border-box;
+  border:15px solid transparent;
+  border-right-width:8px;
+  padding-right:7px;
+  overflow:auto;
+  text-align:justify;
+}
+
+.traitor [role="t3"] br {
+  display:inline;
+}
+
+.traitor [role="t3"]::-webkit-scrollbar {
+  width:1px;
+}
+
+.traitor [role="t3"]::-webkit-scrollbar-thumb {
+  background:var(--a1);
+}
+
+.traitor [role="t0"]>b {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:5%;
+  align-self:stretch;
+}
+
+.traitor [role="t0"]>b i {
+  font-size:calc(var(--s3) * 1.5);
+  color:var(--t1);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.traitor [role="t0"]>b:before, .traitor [role="t0"]>b:after {
+  content:'';
+  flex-grow:1;
+  border-top:var(--b3);
+}
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: -10px auto 15px;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color: #888;
+}
+.cd23-poetry + br + .ncredit {
+  margin-top: -33px;
+}
+.ncredit:before {
+  content: "©";
+}

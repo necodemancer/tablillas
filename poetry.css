@@ -1,0 +1,325 @@
+.cd23-poetry {
+  width:var(--_width);
+  height:var(--_height);
+  margin:calc(var(--_border1-w) + var(--_border2-w) + 15px) auto;
+  --_border3:var(--_border3-w) solid var(--_border3-c);
+  box-shadow:0 0 0 var(--_border1-w) var(--_border1-c);
+  border:var(--_border2-w) solid var(--_border2-c);
+  outline:var(--_border3-w) solid var(--_border3-c);
+  outline-offset:calc((var(--_border3-w) + var(--_border2-w)) * -1);
+  font:var(--_body-weight) var(--_body-size) var(--_body-family);
+  color:var(--_body-color);
+  display:flex;
+  justify-content:center;
+  align-items:stretch;
+  position:relative;
+  isolation:isolate;
+}
+
+.cd23-poetry br {
+  display:none;
+}
+
+.cd23-poetry * {
+  position:relative;
+  z-index:-1;
+}
+
+.cd23-poetry *::-webkit-scrollbar {
+  width:var(--_scroll-w);
+}
+
+.cd23-poetry *::-webkit-scrollbar-thumb {
+  background:var(--_scroll-c);
+}
+
+.cd23-poetry [role="side"] {
+  background:var(--_bckg1);
+  padding:7px;
+}
+
+.cd23-poetry [role="side"] b {
+  width:1px;
+  height:100%;
+  display:block;
+  background:linear-gradient(to top, var(--_accent1), var(--_accent2));
+  opacity:.75;
+}
+
+.cd23-poetry [role="side"]:last-of-type b {
+  background:linear-gradient(to bottom, var(--_accent1), var(--_accent2));
+}
+
+.cd23-poetry [role="body"] {
+  border-inline:var(--_border3);
+  display:grid;
+  grid-template-columns:calc(var(--_icon-w) + 12px) 1fr 2fr;
+  grid-template-rows:auto 1fr 1fr calc(var(--_icon-h) + 12px - 31px) 30px;
+  grid-template-areas:
+    'header header header'
+    'data data text'
+    'family family text'
+    'icon stats stats'
+    'icon links links';
+  gap:1px;
+  background:var(--_border3-c);
+}
+
+.cd23-poetry [role="header"] {
+  grid-area:header;
+  background:var(--_header);
+  padding:10px 20px 10px 15px;
+  gap:10px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.cd23-poetry [role="header"] i {
+  font-size:var(--_icon-size);
+  color:var(--_icon-color);
+}
+
+.cd23-poetry [role="header"] span {
+  color:var(--_header-color);
+  font:var(--_header-weight) var(--_header-size) var(--_header-family);
+  text-transform:var(--_header-transform);
+  line-height:1em;
+  flex-grow:1;
+  text-align:right;
+}
+
+.cd23-poetry [role="header"] span br {
+  display:inline;
+}
+
+.cd23-poetry :where([role="data"], [role="text"], [role="family"]) b {
+  color:var(--_quote-color);
+  background:var(--_accent2);
+  text-transform:uppercase;
+  line-height:1em;
+  padding:3px 3px 2px;
+  display:inline-block;
+  vertical-align:center;
+  font-size:calc(var(--_body-size) - 2px);
+  font-weight:700;
+}
+
+.cd23-poetry :where([role="data"], [role="family"]) i {
+  font-style:normal;
+}
+
+.cd23-poetry :where([role="data"], [role="family"]) span {
+  display:block;
+}
+
+.cd23-poetry :where([role="data"], [role="family"]) span:not(:last-of-type) {
+  margin-bottom:5px;
+}
+
+.cd23-poetry [role="data"] {
+  grid-area:data;
+  overflow:auto;
+  background:var(--_data);
+  border:15px solid transparent;
+  border-right-width:8px;
+  padding-right:7px;
+}
+
+.cd23-poetry [role="text"] {
+  grid-area:text;
+  overflow:auto;
+  background:var(--_text);
+  border:20px solid transparent;
+  border-right-width:10px;
+  padding-right:10px;
+  text-align:justify;
+  line-height:1.25em;
+}
+
+.cd23-poetry [role="text"] br {
+  display:inline;
+}
+
+.cd23-poetry [role="family"] {
+  grid-area:family;
+  overflow:auto;
+  background:var(--_family);
+  border:15px solid transparent;
+  border-right-width:8px;
+  padding-right:7px;
+}
+
+.cd23-poetry [role="icon"] {
+  grid-area:icon;
+  box-sizing:border-box;
+  padding:10px;
+  background:var(--_icon);
+}
+
+.cd23-poetry [role="icon"] span {
+  display:block;
+  overflow:hidden;
+  outline:var(--_icon-border-w) solid var(--_icon-border-c);
+  outline-offset:calc(var(--_icon-border-w) * -1);
+  width:100%;
+  height:100%;
+  border-radius:var(--_icon-border-radius);
+}
+
+.cd23-poetry [role="icon"] span:before, .cd23-poetry [role="icon"] span:after {
+  content:'';
+  position:absolute;
+  inset:0;
+}
+
+.cd23-poetry [role="icon"] span:before {
+  background:var(--_icon-filter-c1);
+  mix-blend-mode:var(--_icon-filter-e1);
+  z-index:-1;
+}
+
+.cd23-poetry [role="icon"] span:after {
+  background:var(--_icon-filter-c2);
+  mix-blend-mode:var(--_icon-filter-e2);
+  z-index:-2;
+}
+
+.cd23-poetry [role="icon"] span img {
+  object-fit:cover;
+  object-position:center;
+  width:100%;
+  height:100%;
+  position:relative;
+  z-index:-3;
+  inset:0;
+  filter:var(--_icon-filter-f);
+}
+
+.cd23-poetry [role="stats"] {
+  grid-area:stats;
+  background:var(--_stats);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.cd23-poetry [role="stats"] span {
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+}
+
+.cd23-poetry [role="stats"] b {
+  font:var(--_numbers-weight) var(--_numbers-size) var(--_numbers-family);
+  color:var(--_numbers-color);
+  line-height:1em;
+}
+
+.cd23-poetry [role="stats"] i {
+  font:var(--_mini-weight) var(--_mini-size) var(--_mini-family);
+  text-transform:var(--_mini-transform);
+  line-height:1em;
+  color:var(--_accent2);
+}
+
+.cd23-poetry [role="links"] {
+  grid-area:links;
+  gap:1px;
+  display:flex;
+  justify-content:center;
+  align-items:stretch;
+}
+
+.cd23-poetry [role="links"] a {
+  background:var(--_links);
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-decoration:none;
+  color:var(--_accent2);
+  font-size:var(--_links-size);
+}
+
+.cd23-poetry [role="links"] a:hover {
+  color:var(--_accent1);  
+}
+
+.cd23-poetry [role="image"] {
+  border-right:var(--_border3);
+  width:var(--_img-w);
+  flex-shrink:0;
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+}
+
+.cd23-poetry [role="image"]:before, .cd23-poetry [role="image"]:after {
+  content:'';
+  position:absolute;
+  inset:0;
+}
+
+.cd23-poetry [role="image"]:before {
+  background:var(--_img-filter-c1);
+  mix-blend-mode:var(--_img-filter-e1);
+  z-index:-1;
+}
+
+.cd23-poetry [role="image"]:after {
+  background:var(--_img-filter-c2);
+  mix-blend-mode:var(--_img-filter-e2);
+  z-index:-2;
+}
+
+.cd23-poetry [role="image"] img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  position:absolute;
+  inset:0;
+  z-index:-3;
+  filter:var(--_img-filter-f);
+}
+
+.cd23-poetry [role="quote"] {
+  background:var(--_box-bckg);
+  backdrop-filter:var(--_box-backdrop);
+  outline:var(--_box-border-w) solid var(--_box-border-c);
+  outline-offset:calc(var(--_box-border-w) * -1);
+  border:calc(15px + var(--_box-border-w)) solid transparent;
+  border-right-width:calc(8px + var(--_box-border-w));
+  padding-right:7px;
+  position:absolute;
+  inset:0;
+  margin:auto 20px 20px;
+  text-align:justify;
+  height:fit-content;
+  max-height:20%;
+  overflow:auto;
+  font:var(--_mini-weight) var(--_mini-size) var(--_mini-family);
+  color:var(--_quote-color);
+  text-transform:var(--_quote-transform);
+  line-height:1.25em;
+}
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: -10px auto 15px;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color: #888;
+}
+.cd23-poetry + br + .ncredit {
+  margin-top: -33px;
+}
+.ncredit:before {
+  content: "©";
+}
