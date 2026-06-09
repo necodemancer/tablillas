@@ -1,0 +1,255 @@
+.vecna {
+  background:red;
+  width:var(--w);
+  height:var(--h);
+  overflow:clip;
+  outline:var(--border2);
+  outline-offset:calc(var(--border2-w) * -1);
+  position:relative;
+  isolation:isolate;
+  margin:20px auto;
+  color:var(--text);
+  font:var(--fs-body) var(--f-body);
+  & br {
+    display:none;
+  }
+  & r {
+    background:var(--border1-c);
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    width:var(--square);
+    aspect-ratio:1;
+  }
+  & [data-section="image"] {
+    position:absolute;
+    isolation:isolate;
+    inset:0;
+    z-index:-1;
+    &::before, &::after {
+      content:'';
+      position:absolute;
+      inset:0;
+    }
+    &::before {
+      background:var(--image-c1);
+      mix-blend-mode:var(--image-e1);
+      z-index:-1;
+    }
+    &::after {
+      background:var(--image-c2);
+      mix-blend-mode:var(--image-e2);
+      z-index:-2;
+    }
+    & img {
+      position:absolute;
+      inset:0;
+      object-fit:cover;
+      object-position:center;
+      z-index:-3;
+      width:100%;
+      height:100%;
+      filter:var(--image-f);
+    }
+  }
+  & [data-section="icon"] {
+    position:relative;
+    isolation:isolate;
+    width:var(--icon-w);
+    height:var(--icon-h);
+    margin-inline:auto;
+    flex-shrink:0;
+    margin-top:calc(var(--icon-h) / 1.25);
+    &::before, &::after {
+      content:'';
+      position:absolute;
+      inset:0;
+      clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    }
+    &::before {
+      background:var(--image-c1);
+      mix-blend-mode:var(--image-e1);
+      z-index:-1;
+    }
+    &::after {
+      background:var(--image-c2);
+      mix-blend-mode:var(--image-e2);
+      z-index:-2;
+    }
+    & img {
+      position:absolute;
+      inset:0;
+      object-fit:cover;
+      object-position:center;
+      z-index:-3;
+      width:100%;
+      height:100%;
+      filter:var(--image-f);
+      clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    }
+    & b {
+      background:var(--border1-c);
+      inset:calc(var(--border1-w) * -2);
+      position:absolute;
+      z-index:-4;
+      clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    }
+  }
+  & [data-section="body"] {
+    position:absolute;
+    inset:0;
+    width:var(--body);
+    margin:var(--margin);
+    margin-left:auto;
+    height:calc(var(--h) - (var(--margin) * 2));
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+  }
+  & [data-section="main"] {
+    border-inline:var(--border1);
+    flex-grow:1;
+    margin-top:calc(var(--margin) + var(--fs-body));
+    padding:var(--padding);
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    min-height:0;
+    & [data-section="header"] {
+      position:absolute;
+      inset:0;
+      bottom:unset;
+      top:calc(-.5em + (var(--square) * -1) - (var(--border1-w) * 1));
+      font:var(--fs-title) var(--f-title);
+      color:var(--title);
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding-inline:calc((var(--square) * .5) + var(--border1-w));
+      gap:.3em;
+      &::before, &::after {
+        content:'';
+        height:var(--border1-w);
+        background:var(--border1-c);
+        flex-grow:1;
+      }
+      & r:first-of-type {
+        position:absolute;
+        left:calc((var(--square) * -.5) - var(--border1-w));
+      }
+      & r:last-of-type {
+        position:absolute;
+        right:calc((var(--square) * -.5) - var(--border1-w));
+      }
+    }
+    & [data-section="text"] {
+      overflow:auto;
+      min-height:0;
+      margin-right:calc(var(--padding) * -.5);
+      padding-right:calc(var(--padding) * .5);
+      text-align:justify;
+      line-height:1.3em;
+      & br {
+        display:inline;
+      }
+      &::-webkit-scrollbar {
+        width:var(--border1-w);
+      }
+      &::-webkit-scrollbar-thumb {
+        background:var(--border1-c);
+      }
+      & :where(b, strong, a) {
+        color:var(--accent1);
+      }
+      & :where(em, i, u) {
+        color:var(--subtitle);
+        text-decoration-color:var(--accent1);
+      }
+      & strike {
+        text-decoration-color:color-mix(in srgb, var(--accent1) 50%, transparent);
+        color:color-mix(in srgb, var(--text) 50%, transparent);
+      }
+    }
+    & [data-section="footer"] {
+      position:absolute;
+      inset:0;
+      top:unset;
+      bottom:calc(-.5em + (var(--square) * -1) - (var(--border1-w) * 1));
+      font:var(--fs-title) var(--f-title);
+      color:var(--title);
+      padding-inline:calc((var(--square) * .5) + var(--border1-w));
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      gap:.3em;
+      &::before, &::after {
+        content:'';
+        height:var(--border1-w);
+        background:var(--border1-c);
+        flex-grow:1;
+      }
+      & r:first-of-type {
+        position:absolute;
+        left:calc((var(--square) * -.5) - var(--border1-w));
+      }
+      & r:last-of-type {
+        position:absolute;
+        right:calc((var(--square) * -.5) - var(--border1-w));
+      }
+    }
+    & [data-section="separator"] {
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      gap:.3em;
+      margin-block:var(--padding);
+      &::before, &::after {
+        content:'';
+        height:var(--border1-w);
+        background:var(--border1-c);
+        flex-grow:1;
+      }
+    }
+    & [data-section="data"] {
+      gap:var(--padding);
+      display:grid;
+      grid-template-columns:1fr;
+      & span {
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        text-transform:var(--data-tt);
+        & > i {
+          font-size:var(--data-i);
+          color:var(--accent1);
+          line-height:1em;
+          margin-right:.3em;
+        }
+        & > b {
+          font:var(--data-b);
+          line-height:1em;
+          flex-grow:1;
+          text-align:justify;
+          text-align-last:left;
+        }
+      }
+    }
+  }
+}
+
+.ncredit {
+  width: 400px;
+  text-align: center;
+  margin: 0 auto;
+  display: block;
+  font-size: 10px;
+  text-decoration: none;
+  font: 8px verdana;
+  color:#aaa;
+  margin-top:-15px;
+}
+.vecna + br + .ncredit {
+  margin-top: -30px;
+}
+.ncredit:before {
+  content: "©";
+}
