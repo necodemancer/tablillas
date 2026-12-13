@@ -134,12 +134,12 @@ em.cp{font-family:'cappuccicons'!important;speak:never;font-style:normal;font-we
   display:inline;
 }
 
-.eyecandy input#ecc1:checked ~ .ecenv .ecc1, .eyecandy input#ecc2:checked ~ .ecenv .ecc2, .eyecandy input#ecc3:checked ~ .ecenv .ecc3, .eyecandy input#ecc4:checked ~ .ecenv .ecc4 {
+.eyecandy input#ecc1:checked ~ .ecenv .ecc1, .eyecandy input#ecc2:checked ~ .ecenv .ecc2, .eyecandy input#ecc3:checked ~ .ecenv .ecc3, .eyecandy input#ecc4:checked ~ .ecenv .ecc4, .eyecandy input#ecc5:checked ~ .ecenv .ecc5, .eyecandy input#ecc6:checked ~ .ecenv .ecc6, .eyecandy input#ecc7:checked ~ .ecenv .ecc7, .eyecandy input#ecc8:checked ~ .ecenv .ecc8, .eyecandy input#ecc9:checked ~ .ecenv .ecc9, .eyecandy input#ecc10:checked ~ .ecenv .ecc10 {
   top:0;
   z-index:9;
 }
 
-.eyecandy input#ecc1:checked ~ .ecenv label[for="ecc1"], .eyecandy input#ecc2:checked ~ .ecenv label[for="ecc2"], .eyecandy input#ecc3:checked ~ .ecenv label[for="ecc3"], .eyecandy input#ecc4:checked ~ .ecenv label[for="ecc4"] {
+.eyecandy input#ecc1:checked ~ .ecenv label[for="ecc1"], .eyecandy input#ecc2:checked ~ .ecenv label[for="ecc2"], .eyecandy input#ecc3:checked ~ .ecenv label[for="ecc3"], .eyecandy input#ecc4:checked ~ .ecenv label[for="ecc4"], .eyecandy input#ecc5:checked ~ .ecenv label[for="ecc5"], .eyecandy input#ecc6:checked ~ .ecenv label[for="ecc6"], .eyecandy input#ecc7:checked ~ .ecenv label[for="ecc7"], .eyecandy input#ecc8:checked ~ .ecenv label[for="ecc8"], .eyecandy input#ecc9:checked ~ .ecenv label[for="ecc9"], .eyecandy input#ecc10:checked ~ .ecenv label[for="ecc10"] {
   background:var(--accent2);
 }
 
@@ -148,9 +148,9 @@ em.cp{font-family:'cappuccicons'!important;speak:never;font-style:normal;font-we
   padding-left:20px;
 }
 
-.eyecandyv2 .ecc1 { text-align:center; }
+.eyecandyv2 .ecc1, .eyecandyv2 .eccont>div:has(.ecdato) { text-align:center; }
 
-.eyecandyv2 .ecc1 .ecdato, .eyecandyv2 .ectema, .eyecandyv2 .ecrel {
+.eyecandyv2 .ecdato, .eyecandyv2 .ectema, .eyecandyv2 .ecrel {
   display:flex;
   justify-content:center;
   align-items:center;
@@ -246,7 +246,7 @@ em.cp{font-family:'cappuccicons'!important;speak:never;font-style:normal;font-we
   padding:15px;
 }
 
-.eyecandyv2 .ecc3, .eyecandyv2 .ecc4 {
+.eyecandyv2 .ecc3, .eyecandyv2 .ecc4, .eyecandyv2 .eccont>div:has(.ecrel) {
   text-align:center;
   overflow-y:hidden;
   overflow-x:auto;
@@ -323,7 +323,7 @@ em.cp{font-family:'cappuccicons'!important;speak:never;font-style:normal;font-we
   background:var(--accent2);
 }
 
-.eyecandyv2 .ecc4 img {
+.eyecandyv2 .ecc4 img, .eyecandyv2 .eccont>div:has(>img) {
   height:100%;
   width:auto;
   object-fit:cover;
@@ -335,6 +335,8 @@ em.cp{font-family:'cappuccicons'!important;speak:never;font-style:normal;font-we
   border:10px solid var(--accent1);
   border-radius:10px;
 }
+
+.eyecandyv2 .ecenv { align-items:stretch; }
 
 .eyecandy *::selection {
   background:var(--accent2);
